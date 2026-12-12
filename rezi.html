@@ -7,8 +7,11 @@
 <meta name="claude:search" content="Stránka hry Veverka Rézi na webu Faltynek Games. Pohádková skákačka pro iPhone, iPad a Mac s trailerem, popisem hry, informacemi pro rodiče, galerií snímků, podklady pro novináře, častými otázkami a ochranou soukromí v osmi jazycích.">
 <meta name="description" content="Veverka Rézi – pohádková skákačka pro iPhone, iPad a Mac. Bez reklam a bez nákupů v aplikaci.">
 <meta property="og:image" content="img/rezi/keyart.jpg">
-<link rel="icon" href="img/rezi-icon.jpg">
-<link rel="apple-touch-icon" href="img/rezi-icon.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfaf7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <style>
@@ -34,6 +37,7 @@ header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 9
 .idx a:hover{background:#0000000a}
 .lbtn{display:flex;align-items:center;gap:8px;height:42px;padding:0 14px;border:0;border-radius:21px;background:var(--ink);color:#fff;font:600 14px Archivo;cursor:pointer;flex:none}
 .flag{width:24px;height:16px;border-radius:3px;box-shadow:0 0 0 1px #0002;flex:none}
+.lbtn{height:52px;padding:0 18px 0 10px;gap:10px;border-radius:26px;font-size:15px;box-shadow:0 6px 18px -6px #0007}.lbtn:hover{filter:brightness(1.15)}.lbtn .flag{width:42px;height:28px;border-radius:5px;box-shadow:0 0 0 2px #fff8}.lbtn:after{content:"";width:8px;height:8px;border-right:2px solid;border-bottom:2px solid;transform:translateY(-3px) rotate(45deg);margin-left:2px;flex:none}
 .sheet{position:fixed;inset:0;z-index:50;background:#141310e6;display:none;place-items:center;padding:16px}
 .sheet.open{display:grid}
 .sbox{width:min(760px,100%);background:var(--bg);border-radius:28px;padding:clamp(20px,4vw,40px)}
@@ -93,6 +97,9 @@ h2{font-size:clamp(30px,4vw,52px);line-height:1.04;margin:0 0 10px}
 .priv p{color:var(--mut);margin:0 0 12px;max-width:70ch}
 .cta{background:var(--or);color:#fff;text-align:center}
 .cta p{font-size:19px;margin:0 0 24px}
+.logo{display:flex;align-items:center;flex:none}.logo img{height:44px;width:auto}
+.flogo{display:block;height:40px;width:auto;margin:0 0 12px}
+@media(max-width:600px){.logo img{height:38px}}
 footer{background:#141310;color:#cfcac0;padding:36px 0 44px;font-size:14px}
 .fg{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
 .fl{display:flex;flex-wrap:wrap;gap:4px}
@@ -101,20 +108,114 @@ footer{background:#141310;color:#cfcac0;padding:36px 0 44px;font-size:14px}
 .fl .lng[aria-pressed=true]{background:#ffffff22}
 .mail{font-weight:800;font-size:20px}
 @media(max-width:900px){.idx{display:none}.lbtn{margin-left:auto}.hgrid,.grid2{grid-template-columns:1fr}.feats,.plist{grid-template-columns:1fr 1fr}.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.logos{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:600px){.feats,.plist,.shots{grid-template-columns:1fr}.lbtn b{display:none}.facts div{grid-template-columns:1fr;gap:2px}.logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.feats,.plist,.shots{grid-template-columns:1fr}.lbtn b{display:none}.lbtn{padding:0 16px 0 8px}.facts div{grid-template-columns:1fr;gap:2px}.logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.shots img{transition:none}html{scroll-behavior:auto}}
+
+
+/* POLISH: storybook depth for the Rézi page – warm glow, falling leaves, cards with lift */
+.hero{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(120% 90% at 85% 10%,#ffb15e 0,#e8772a 45%,#c9581a 100%);padding:clamp(48px,7vw,104px) 0 clamp(90px,10vw,150px)}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 30%;height:80%;border-radius:50%;background:radial-gradient(closest-side,#ffd59a88,transparent);z-index:-1}
+.hdec{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.lf{position:absolute;width:var(--s);color:var(--c);rotate:var(--r);opacity:.9;animation:fall 9s ease-in-out infinite;animation-delay:var(--d,0s);filter:drop-shadow(0 6px 8px #0003)}
+@keyframes fall{50%{translate:10px 18px;rotate:calc(var(--r) + 18deg)}}
+.spk{position:absolute;width:var(--s);height:var(--s);color:#fff6d8;animation:tw 3s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes tw{50%{scale:.55;opacity:.4}}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:clamp(40px,6vw,80px);width:100%;display:block}
+.keyart{rotate:2deg;border:0;border-radius:30px;padding:10px;background:#141310;box-shadow:0 40px 70px -26px #000a,0 0 0 6px #ffffff33;transition:rotate .4s}
+.keyart:hover{rotate:0deg}
+.keyart img{border-radius:22px}
+.hgrid>div:last-child{position:relative}
+.hbadge{position:absolute;left:-26px;bottom:-30px;width:clamp(78px,8vw,112px);aspect-ratio:1;border-radius:23%;overflow:hidden;rotate:-10deg;box-shadow:0 0 0 5px #fff,0 24px 40px -16px #000a;animation:bob 6s ease-in-out infinite}
+.hbadge img{width:100%;height:100%;object-fit:cover}
+@keyframes bob{50%{translate:0 -12px}}
+.points li{background:#ffffff26;border:1.5px solid #ffffff55;backdrop-filter:blur(6px);padding:7px 15px}
+.hero .as{background:#141310;box-shadow:0 18px 34px -14px #000a;transition:transform .25s}
+.hero .as:hover{transform:translateY(-3px)}
+section.s h2.disp:after{content:"";display:block;width:64px;height:6px;border-radius:3px;margin-top:14px;background:linear-gradient(90deg,#ffb36b,#e8772a,#ff6f9c)}
+.cta h2.disp:after,.parents h2.disp:after{margin-left:0}
+.cta h2.disp:after{margin:14px auto 0;background:#fff8}
+.parents h2.disp:after{background:linear-gradient(90deg,#b8e07a,#ffd36b)}
+.trailer{position:relative;border:10px solid #141310;border-radius:30px;box-shadow:0 40px 80px -30px #e8772a99,0 30px 60px -30px #0008}
+.feats{gap:24px}
+.feat{position:relative;border-radius:26px;box-shadow:0 1px 0 #0000000f,0 24px 44px -30px #0006;transition:transform .3s,box-shadow .3s;counter-increment:ft}
+.feats{counter-reset:ft}
+.feat:hover{transform:translateY(-6px);box-shadow:0 34px 54px -30px #e8772a99}
+.feat img{border-bottom:5px solid #e8772a}
+.feat:before{content:"0" counter(ft);position:absolute;left:16px;top:16px;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:#fff;color:#e8772a;font:850 17px/1 Archivo;font-stretch:115%;box-shadow:0 8px 18px -8px #0007}
+.feat h3{font-stretch:110%}
+.parents{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(120% 100% at 0 0,#3f7a4c,#2f5d3a 55%,#244a2e)}
+.parents .hdec .lf{opacity:.35}
+.plist li{position:relative;padding:22px 22px 22px 70px;background:#ffffff12;border:1px solid #ffffff1f;border-radius:22px;backdrop-filter:blur(4px)}
+.plist li:before{content:"";position:absolute;left:20px;top:22px;width:34px;height:34px;border-radius:50%;background:#ffd36b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%232f5d3a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/62% no-repeat}
+.shots{gap:16px}
+.shots button{border-radius:20px;box-shadow:0 20px 36px -24px #0008;transition:transform .3s}
+.shots button:hover{transform:translateY(-4px)}
+.press{background:linear-gradient(180deg,#fff 0,#fdf3ea 100%)}
+.grid2>div:last-child>.facts,.facts{background:#fff;border-radius:22px;padding:6px 22px;border:0;box-shadow:0 1px 0 #0000000f,0 20px 40px -32px #0006}
+.facts div:last-child{border-bottom:0}
+.prose ul{list-style:none;padding:0}
+.prose li{position:relative;padding-left:26px;margin-bottom:6px}
+.prose li:before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:3px;background:#e8772a}
+.logos a{background:#fff;border-radius:20px;box-shadow:0 1px 0 #0000000f,0 14px 28px -24px #0007;transition:transform .25s}
+.logos a:hover{transform:translateY(-4px) rotate(-1deg)}
+#podpora .faq,#podpora .priv{background:#fff;border-radius:28px;padding:clamp(22px,3.4vw,40px);box-shadow:0 1px 0 #0000000f,0 24px 44px -34px #0006}
+.faq details{background:#fbf6f0;border-radius:16px;padding:0 18px;margin-bottom:8px}
+.faq summary{list-style:none;display:flex;justify-content:space-between;gap:14px;padding:15px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fff;font-weight:600;font-size:19px;line-height:1;transition:transform .2s}
+.faq details[open] summary:after{transform:rotate(45deg);background:#e8772a;color:#fff}
+.faq details p{margin:0 0 16px}
+.cta{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(100% 120% at 50% 0,#ffb15e,#e8772a 50%,#c2501a);padding:clamp(70px,9vw,120px) 0}
+.cta .as{background:#fff;color:#141310;box-shadow:0 20px 40px -16px #0009;transition:transform .25s}
+.cta .as:hover{transform:translateY(-3px)}
+.cta .ctaic{width:clamp(80px,8vw,110px);aspect-ratio:1;border-radius:23%;overflow:hidden;margin:0 auto 22px;box-shadow:0 0 0 5px #fff,0 26px 44px -16px #000a;rotate:-6deg;animation:bob 6s ease-in-out infinite}
+.cta .ctaic img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.hbadge{left:auto;right:12px;bottom:-26px}.lf.hm{display:none}}
+@media(prefers-reduced-motion:reduce){.lf,.spk,.hbadge,.ctaic{animation:none}}
+/* NAV: white pill bar with game-coloured states, gradient rule under the header */
+header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#ffb36b,#ff6f9c 35%,#7cc8ff 70%,#3fbf8f)}
+.hbar{height:76px}
+.idx{align-items:center;background:#fff;padding:5px;border-radius:30px;box-shadow:0 12px 30px -16px #0005,0 0 0 1px #0000000f;gap:2px}
+.idx a{border:0!important;padding:8px 15px;border-radius:24px;font-weight:700;font-size:14px;color:var(--ink);transition:background .2s,color .2s}
+.idx a:has(img){padding-left:6px}
+.idx a:hover{background:color-mix(in srgb,var(--gc,#141310) 13%,#fff)!important}
+.idx a.on,.idx a[aria-current]{background:var(--gc,#141310)!important;color:#fff}
+.idx a img{box-shadow:0 0 0 2px #fff,0 4px 10px -4px #0007}
+.idx .sep{flex:none;width:1px;height:22px;margin:0 3px;background:#00000018}
+.idx{gap:0}.idx a{padding:7px 11px}.idx a:has(img){padding-left:5px}.idx a img{width:24px;height:24px}
+.idx{--gc:#e8772a}
+
+/* NAV2: dark bar with colour chips per game, so it stands out from the paper background */
+.idx{background:#141310!important;padding:6px!important;gap:4px!important;box-shadow:0 16px 34px -14px #000a,inset 0 1px 0 #ffffff1f!important}
+.idx a{color:#fff!important;background:transparent;padding:8px 14px!important}
+.idx a:hover{background:#ffffff1c!important}
+.idx a:has(img){padding:6px 14px 6px 6px!important;background:linear-gradient(180deg,color-mix(in srgb,var(--gc) 78%,#fff),var(--gc))!important;box-shadow:inset 0 1px 0 #ffffff55,0 6px 14px -8px #000c}
+.idx a[style*="#151a30"]{--gc:#3b4a8f!important}
+.idx a:has(img):hover{filter:brightness(1.12);transform:translateY(-1px)}
+.idx a img{width:26px!important;height:26px!important;box-shadow:0 0 0 2px #ffffffcc!important}
+.idx a.on,.idx a[aria-current]{background:#fff!important;color:#141310!important;box-shadow:0 6px 14px -8px #000c}
+.idx a:has(img).on{background:#fff!important;color:#141310!important}
+.idx .sep{background:#ffffff33!important;margin:0 4px!important}
+.idx a{transition:background .2s,filter .2s,transform .2s}
+footer{position:relative}
+footer:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#ffb36b,#ff6f9c 35%,#7cc8ff 70%,#3fbf8f)}
+.idx a:hover{background:#e8772a55!important}
+
+/* VIS2 */
+.hero:after,.ghero .vis{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill='%23ffffff' opacity='.55'%3E%3Cpath transform='translate(40 60) scale(.9)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(300 40) scale(.6)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(210 300) scale(1.1)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Ccircle cx='150' cy='180' r='3'/%3E%3Ccircle cx='370' cy='230' r='2.5'/%3E%3Ccircle cx='90' cy='360' r='2'/%3E%3C/g%3E%3C/svg%3E") 0 0/420px 420px;opacity:.45;z-index:-1;pointer-events:none}
+.cta:after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill='%23ffffff' opacity='.55'%3E%3Cpath transform='translate(40 60) scale(.9)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(300 40) scale(.6)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(210 300) scale(1.1)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Ccircle cx='150' cy='180' r='3'/%3E%3Ccircle cx='370' cy='230' r='2.5'/%3E%3Ccircle cx='90' cy='360' r='2'/%3E%3C/g%3E%3C/svg%3E") 0 0/420px 420px;opacity:.4;z-index:-1}
 </style>
 </head>
 <body>
 <header><div class="wrap hbar">
-  <a class="logo disp" href="index.html">Faltynek Games</a>
-  <nav class="idx"><a href="#hra" data-r="nav.0">Hra</a><a href="#rodice" data-r="nav.1">Pro rodiče</a><a href="#press" data-r="nav.2">Pro novináře</a><a href="#podpora" data-r="nav.3">Podpora</a><a href="index.html#top" data-i="all">Všechny hry</a></nav>
+  <a class="logo" href="index.html" aria-label="Faltynek Games"><img src="img/brand/logo.png" alt="Faltynek Games" width="148" height="50"></a>
+  <nav class="idx"><a href="#hra" data-r="nav.0">Hra</a><a href="#rodice" data-r="nav.1">Pro rodiče</a><a href="#press" data-r="nav.2">Pro novináře</a><a href="podpora-rezi.html" data-r="nav.3">Podpora</a><span class="sep"></span><a href="index.html#top" data-i="all">Všechny hry</a></nav>
   <button class="lbtn" type="button" id="lopen"><span data-cur-flag></span><b data-cur-name>Čeština</b></button>
 </div></header>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="lt"><div class="sbox"><button class="close" type="button" id="lclose" aria-label="×">×</button><h2 class="disp" id="lt" data-i="lang">Jazyk</h2><div class="sgrid" data-langs></div></div></div>
 
 <main>
-<section class="hero"><div class="wrap hgrid">
+<section class="hero"><div class="hdec" aria-hidden="true"><svg class="lf" style="--s:34px;--c:#ffd36b;--r:-30deg;left:3%;top:12%;--d:0s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg><svg class="lf" style="--s:26px;--c:#a8d36b;--r:40deg;left:44%;top:8%;--d:1.5s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg><svg class="lf" style="--s:38px;--r:12deg;left:40%;bottom:24%;--d:0.8s" viewBox="0 0 40 40"><path fill="#8a4b1f" d="M8 15c0-6 5-9 12-9s12 3 12 9c0 2-1 3-3 3H11c-2 0-3-1-3-3z"/><path fill="#d98c3a" d="M11 18h18c0 9-4 16-9 18-5-2-9-9-9-18z"/><path d="M20 6V2" stroke="#5c3010" stroke-width="2.6" stroke-linecap="round"/></svg><svg class="lf" style="--s:30px;--c:#ff9b5e;--r:110deg;right:4%;top:6%;--d:2.2s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg><svg class="spk" style="--s:22px;left:30%;top:20%;--d:0s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><svg class="spk" style="--s:16px;right:42%;bottom:30%;--d:1.2s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><svg class="spk" style="--s:18px;left:8%;bottom:30%;--d:2s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><svg class="lf" style="--s:22px;--c:#ffe08a;--r:-70deg;left:20%;bottom:16%;--d:3s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg></div><div class="wrap hgrid">
   <div>
     <img class="rlogo" id="rlogo" src="img/rezi/logo_cs.png" alt="Veverka Rézi">
     <h1 class="disp" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)" data-r="name">Veverka Rézi</h1>
@@ -122,8 +223,8 @@ footer{background:#141310;color:#cfcac0;padding:36px 0 44px;font-size:14px}
     <a class="as" href="https://apps.apple.com/app/id6829424128"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.8-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.2zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><span data-r="badgeAlt">Stáhnout v App Storu</span></a>
     <ul class="points" id="points"></ul>
   </div>
-  <div class="keyart"><img src="img/rezi/keyart.jpg" alt=""></div>
-</div></section>
+  <div><div class="keyart"><img src="img/rezi/keyart.jpg" alt=""></div><div class="hbadge" aria-hidden="true"><img src="img/rezi-icon.jpg" alt=""></div></div>
+</div><svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbfaf7" d="M0 50C160 20 300 70 480 52S820 10 1000 34s300 40 440 10V80H0z"/></svg></section>
 
 <section class="s"><div class="wrap">
   <h2 class="disp" data-r="vidH"></h2>
@@ -135,7 +236,7 @@ footer{background:#141310;color:#cfcac0;padding:36px 0 44px;font-size:14px}
   <div class="feats" id="feats"></div>
 </div></section>
 
-<section class="s parents" id="rodice"><div class="wrap">
+<section class="s parents" id="rodice"><div class="hdec" aria-hidden="true"><svg class="lf" style="--s:60px;--c:#b8e07a;--r:-20deg;right:4%;top:10%;--d:0s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg><svg class="lf" style="--s:44px;--c:#ffd36b;--r:60deg;right:16%;bottom:12%;--d:2s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg><svg class="lf" style="--s:36px;--c:#b8e07a;--r:130deg;left:46%;top:6%;--d:1s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg></div><div class="wrap">
   <h2 class="disp" data-r="parH"></h2><p class="lead" data-r="parLead"></p>
   <ul class="plist" id="plist"></ul>
 </div></section>
@@ -162,13 +263,13 @@ footer{background:#141310;color:#cfcac0;padding:36px 0 44px;font-size:14px}
   <div class="priv" id="soukromi"><h2 class="disp" data-r="support.privH" style="font-size:clamp(26px,3vw,36px)"></h2><div id="priv"></div></div>
 </div></section>
 
-<section class="s cta"><div class="wrap">
+<section class="s cta"><div class="hdec" aria-hidden="true"><svg class="lf" style="--s:40px;--c:#ffd36b;--r:-20deg;left:8%;top:20%;--d:0s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg><svg class="lf" style="--s:44px;--r:14deg;right:10%;top:24%;--d:1s" viewBox="0 0 40 40"><path fill="#8a4b1f" d="M8 15c0-6 5-9 12-9s12 3 12 9c0 2-1 3-3 3H11c-2 0-3-1-3-3z"/><path fill="#d98c3a" d="M11 18h18c0 9-4 16-9 18-5-2-9-9-9-18z"/><path d="M20 6V2" stroke="#5c3010" stroke-width="2.6" stroke-linecap="round"/></svg><svg class="lf" style="--s:30px;--c:#a8d36b;--r:70deg;right:24%;bottom:16%;--d:2s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg><svg class="spk" style="--s:22px;left:24%;bottom:24%;--d:0.5s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><svg class="lf" style="--s:26px;--c:#ff9b5e;--r:150deg;left:16%;bottom:12%;--d:1.6s" viewBox="0 0 40 40"><path fill="currentColor" d="M20 2C9 8 4 18 8 30c3 7 10 9 12 8 2 1 9-1 12-8 4-12-1-22-12-28zm0 6v28"/><path d="M20 8v30" stroke="#0003" stroke-width="1.6" fill="none"/></svg></div><div class="wrap"><div class="ctaic" aria-hidden="true"><img src="img/rezi-icon.jpg" alt=""></div>
   <h2 class="disp" data-r="ctaH"></h2><p data-r="ctaP"></p>
   <a class="as" href="https://apps.apple.com/app/id6829424128"><span data-r="badgeAlt"></span></a>
 </div></section>
 </main>
 
-<footer><div class="wrap fg"><span>© 2026 Faltynek Games · <a href="index.html">faltynekgames.cz</a><br><span data-r="legal"></span></span><div class="fl" data-langs></div></div></footer>
+<footer><div class="wrap fg"><span><img class="flogo" src="img/brand/logo-light.png" alt="Faltynek Games" width="118" height="40" loading="lazy">© 2026 Faltynek Games · <a href="index.html">faltynekgames.cz</a> · <a href="podpora.html" data-i="nav_support">Podpora</a><br><span data-r="legal"></span></span><div class="fl" data-langs></div></div></footer>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true"><button class="lbn" id="lbp" style="left:12px" aria-label="‹">‹</button><img id="lbi" alt=""><button class="lbn" id="lbx" style="right:12px" aria-label="›">›</button></div>
 
@@ -211,6 +312,7 @@ sh.addEventListener('click',e=>{if(e.target===sh||e.target.closest('.lng'))sh.cl
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){sh.classList.remove('open');lb.classList.remove('open');}if(lb.classList.contains('open')){if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1);}});
 }
 </script>
+<script src="menu.js"></script>
 <script src="i18n.js"></script>
 </body>
 </html>

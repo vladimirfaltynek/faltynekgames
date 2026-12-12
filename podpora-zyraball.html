@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZYRABALL: Výstup Svatyní · Podpora · Faltynek Games</title>
+<meta name="description" content="Podpora, časté otázky a zásady ochrany soukromí hry ZYRABALL: Výstup Svatyní pro iPhone a iPad.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: calm, helpful, same system as the studio home page
+   IDEA the home-screen dock again, but each icon opens a help desk painted in the game's colour
+   COLOUR paper #fbfaf7, game colour per card and per game hero band
+   TYPE Archivo wide 850 for display, Archivo for text */
+:root{color-scheme:light;--bg:#fbfaf7;--ink:#141310;--mut:#5f5b53}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.disp{font-stretch:118%;font-weight:850;letter-spacing:-.025em}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px)}
+.hbar{display:flex;align-items:center;gap:16px;height:64px}
+.logo{display:flex;align-items:center;flex:none}.logo img{height:44px;width:auto}
+.idx{display:flex;gap:6px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.idx a{flex:none;padding:8px 14px;border-radius:22px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid #0001}
+.idx a:hover{background:#0000000a}
+.idx a.on{background:var(--ink);color:#fff}
+.lbtn{display:flex;align-items:center;border:0;background:var(--ink);color:#fff;font:600 15px Archivo;cursor:pointer;flex:none;height:52px;padding:0 18px 0 10px;gap:10px;border-radius:26px;box-shadow:0 6px 18px -6px #0007}.lbtn:hover{filter:brightness(1.15)}
+.flag{width:24px;height:16px;border-radius:3px;box-shadow:0 0 0 1px #0002;flex:none}
+.lbtn .flag{width:42px;height:28px;border-radius:5px;box-shadow:0 0 0 2px #fff8}.lbtn:after{content:"";width:8px;height:8px;border-right:2px solid;border-bottom:2px solid;transform:translateY(-3px) rotate(45deg);margin-left:2px;flex:none}
+.sheet{position:fixed;inset:0;z-index:50;background:#141310e6;display:none;place-items:center;padding:16px}
+.sheet.open{display:grid}
+.sbox{width:min(760px,100%);background:var(--bg);border-radius:28px;padding:clamp(20px,4vw,40px)}
+.sbox h2{margin:0 0 18px;font-size:clamp(26px,3vw,36px)}
+.sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.sgrid .lng{display:flex;flex-direction:column;align-items:flex-start;gap:10px;width:100%;padding:16px;border-radius:18px;background:#fff;border:2px solid transparent;font:600 15px Archivo;color:var(--ink);cursor:pointer;text-align:left}
+.sgrid .lng .flag{width:48px;height:32px;border-radius:5px}
+.sgrid .lng[aria-pressed=true]{border-color:var(--ink)}
+.close{float:right;width:44px;height:44px;border-radius:22px;border:0;background:#0000000d;font-size:22px;cursor:pointer}
+.mail{font-weight:800;font-stretch:112%;text-decoration-thickness:3px;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 24px;border-radius:27px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700}
+.btn svg{width:20px;height:20px}
+footer{background:#141310;color:#cfcac0;padding:36px 0 44px;font-size:14px}
+.flogo{display:block;height:40px;width:auto;margin:0 0 12px}
+.fg{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+.fl{display:flex;flex-wrap:wrap;gap:4px}
+.fl .lng{display:flex;padding:8px;border:0;border-radius:10px;background:none;cursor:pointer}
+.fl .lng span{display:none}
+.fl .lng[aria-pressed=true]{background:#ffffff22}
+.flinks{display:flex;gap:18px;margin-top:6px}
+.flinks a{color:#fff;font-weight:600}
+.ghero{background:var(--c);color:#fff;padding:clamp(28px,4vw,48px) 0 clamp(48px,7vw,88px);position:relative;overflow:hidden}
+.ghero:after{content:"";position:absolute;right:-8%;top:-30%;width:min(520px,60vw);aspect-ratio:1;border-radius:50%;background:#ffffff12}
+.back{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;padding:8px 16px 8px 12px;border-radius:22px;background:#ffffff26;color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.back:hover{background:#ffffff3d}
+.back svg{width:14px;height:14px}
+.gh{position:relative;z-index:1;display:flex;align-items:center;gap:clamp(18px,3vw,32px);margin-top:clamp(24px,4vw,44px)}
+.gh .ic{flex:none;width:clamp(84px,11vw,140px);aspect-ratio:1;border-radius:23%;overflow:hidden;box-shadow:0 22px 40px -16px #0009}
+.gh .ic img{width:100%;height:100%;object-fit:cover}
+.gh small{display:block;font-weight:700;font-size:16px;opacity:.85;margin-bottom:6px}
+h1{font-size:clamp(32px,5.4vw,72px);line-height:1;margin:0;text-wrap:balance}
+.jump{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(24px,3vw,36px)}
+.jump a{padding:8px 16px;border-radius:22px;border:2px solid #ffffff66;color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.jump a:hover{background:#ffffff1f}
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,4vw,56px);align-items:start;padding:clamp(40px,6vw,72px) 0 clamp(56px,8vw,104px)}
+.card{background:#fff;border-radius:26px;padding:clamp(22px,3.4vw,40px);box-shadow:0 1px 0 #0000000f;margin-bottom:20px}
+h2{font-size:clamp(26px,3.2vw,40px);line-height:1.05;margin:0 0 14px}
+.card p{margin:0 0 14px}
+.card p:last-child{margin-bottom:0}
+.card a{font-weight:700;text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:3px}
+.askp{font-weight:700}
+.ask{list-style:none;padding:0;margin:0 0 4px;display:grid;gap:8px}
+.ask li{position:relative;padding:12px 16px 12px 44px;border-radius:14px;background:#f4f1eb}
+.ask li:before{content:"";position:absolute;left:16px;top:19px;width:12px;height:12px;border-radius:4px;background:var(--c)}
+.note{display:flex;gap:14px;align-items:flex-start;margin-top:18px;padding:16px 18px;border-radius:16px;background:color-mix(in srgb,var(--c) 10%,#fff);border:1px solid color-mix(in srgb,var(--c) 25%,#fff)}
+.note b{flex:none;display:inline-block;padding:2px 10px;border-radius:10px;background:var(--c);color:#fff;font-size:13px;line-height:1.7}
+.note span{font-size:16px}
+.faq details{border-top:1px solid #0000001a}
+.faq details:last-child{border-bottom:1px solid #0000001a}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font-weight:700;font-size:18px;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#f4f1eb;font-weight:600;font-size:20px;line-height:1;transition:transform .2s}
+.faq details[open] summary:after{transform:rotate(45deg);background:var(--c);color:#fff}
+.faq details p{margin:0 0 18px;color:var(--mut);max-width:62ch}
+.priv h2{font-size:clamp(24px,2.8vw,34px)}
+.priv h2 .gn{display:block;font-size:.62em;color:var(--mut);font-stretch:105%;letter-spacing:0;margin-top:6px}
+.date{display:inline-block;margin:0 0 18px;padding:4px 12px;border-radius:12px;background:#f4f1eb;font-size:14px;font-weight:600;color:var(--mut)}
+.priv p{color:#3b3832;max-width:70ch}
+.priv p b{color:var(--ink)}
+aside{position:sticky;top:88px}
+.side{background:var(--ink);color:#fff;border-radius:26px;padding:28px}
+.side h3{margin:0 0 6px;font-size:22px;font-stretch:115%}
+.side p{margin:0 0 18px;color:#cfcac0;font-size:16px}
+.side .btn{background:var(--c);width:100%;justify-content:center}
+.side .addr{display:block;margin-top:12px;text-align:center;color:#cfcac0;font-size:14px;word-break:break-all}
+.pl{margin-top:16px;background:#fff;border-radius:26px;padding:24px 28px;box-shadow:0 1px 0 #0000000f}
+.pl h3{margin:0 0 8px;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.pl p{margin:0;font-size:16px}
+.pl a{display:inline-block;margin-top:14px;font-weight:700}
+@media(max-width:900px){.idx{display:none}.lbtn{margin-left:auto}.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.body{grid-template-columns:1fr}aside{position:static}}
+@media(max-width:600px){.logo img{height:38px}.lbtn b{display:none}.lbtn{padding:0 16px 0 8px}.gh{flex-direction:column;align-items:flex-start}}
+
+/* NAV: white pill bar with game-coloured states, gradient rule under the header */
+header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#ffb36b,#ff6f9c 35%,#7cc8ff 70%,#3fbf8f)}
+.hbar{height:76px}
+.idx{align-items:center;background:#fff;padding:5px;border-radius:30px;box-shadow:0 12px 30px -16px #0005,0 0 0 1px #0000000f;gap:2px}
+.idx a{border:0!important;padding:8px 15px;border-radius:24px;font-weight:700;font-size:14px;color:var(--ink);transition:background .2s,color .2s}
+.idx a:has(img){padding-left:6px}
+.idx a:hover{background:color-mix(in srgb,var(--gc,#141310) 13%,#fff)!important}
+.idx a.on,.idx a[aria-current]{background:var(--gc,#141310)!important;color:#fff}
+.idx a img{box-shadow:0 0 0 2px #fff,0 4px 10px -4px #0007}
+.idx .sep{flex:none;width:1px;height:22px;margin:0 3px;background:#00000018}
+.idx{gap:0}.idx a{padding:7px 11px}.idx a:has(img){padding-left:5px}.idx a img{width:24px;height:24px}
+
+/* NAV2: dark bar with colour chips per game, so it stands out from the paper background */
+.idx{background:#141310!important;padding:6px!important;gap:4px!important;box-shadow:0 16px 34px -14px #000a,inset 0 1px 0 #ffffff1f!important}
+.idx a{color:#fff!important;background:transparent;padding:8px 14px!important}
+.idx a:hover{background:#ffffff1c!important}
+.idx a:has(img){padding:6px 14px 6px 6px!important;background:linear-gradient(180deg,color-mix(in srgb,var(--gc) 78%,#fff),var(--gc))!important;box-shadow:inset 0 1px 0 #ffffff55,0 6px 14px -8px #000c}
+.idx a[style*="#151a30"]{--gc:#3b4a8f!important}
+.idx a:has(img):hover{filter:brightness(1.12);transform:translateY(-1px)}
+.idx a img{width:26px!important;height:26px!important;box-shadow:0 0 0 2px #ffffffcc!important}
+.idx a.on,.idx a[aria-current]{background:#fff!important;color:#141310!important;box-shadow:0 6px 14px -8px #000c}
+.idx a:has(img).on{background:#fff!important;color:#141310!important}
+.idx .sep{background:#ffffff33!important;margin:0 4px!important}
+.idx a{transition:background .2s,filter .2s,transform .2s}
+footer{position:relative}
+footer:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#ffb36b,#ff6f9c 35%,#7cc8ff 70%,#3fbf8f)}
+.ghero{background:radial-gradient(120% 110% at 88% 0,color-mix(in srgb,var(--c) 70%,#fff) 0,var(--c) 50%,color-mix(in srgb,var(--c) 80%,#000) 100%);padding-bottom:clamp(80px,9vw,130px)}
+.ghero .wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(40px,6vw,80px);display:block}
+.ghero .spk{position:absolute;width:var(--s);height:var(--s);color:#fff;opacity:.85;animation:tw 3s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes tw{50%{scale:.55;opacity:.35}}
+.gh .ic{box-shadow:0 0 0 5px #fff,0 26px 44px -16px #000a!important;rotate:-6deg}
+.body{padding-top:clamp(20px,3vw,40px)!important}
+
+/* VIS2 */
+.hero:after,.ghero .vis{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill='%23ffffff' opacity='.55'%3E%3Cpath transform='translate(40 60) scale(.9)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(300 40) scale(.6)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(210 300) scale(1.1)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Ccircle cx='150' cy='180' r='3'/%3E%3Ccircle cx='370' cy='230' r='2.5'/%3E%3Ccircle cx='90' cy='360' r='2'/%3E%3C/g%3E%3C/svg%3E") 0 0/420px 420px;opacity:.45;z-index:-1;pointer-events:none}
+.ghero{isolation:isolate}
+</style>
+</head>
+<body style="--c:#c22a62">
+<header><div class="wrap hbar">
+  <a class="logo" href="index.html" aria-label="Faltynek Games"><img src="img/brand/logo.png" alt="Faltynek Games" width="148" height="50"></a>
+  <nav class="idx"><a href="index.html#top" data-i="all">Všechny hry</a><a href="index.html#studio" data-i="nav_studio">O studiu</a><span class="sep"></span><a href="podpora.html" class="on" data-i="nav_support">Podpora</a></nav>
+  <button class="lbtn" type="button" id="lopen"><span data-cur-flag></span><b data-cur-name>Čeština</b></button>
+</div></header>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="lt"><div class="sbox"><button class="close" type="button" id="lclose" aria-label="×">×</button><h2 class="disp" id="lt" data-i="lang">Jazyk</h2><div class="sgrid" data-langs></div></div></div>
+
+<main>
+<section class="ghero"><span class="vis" aria-hidden="true"></span><svg class="spk" aria-hidden="true" style="--s:26px;right:12%;top:24%;--d:0s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><svg class="spk" aria-hidden="true" style="--s:16px;right:30%;top:58%;--d:1s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><svg class="spk" aria-hidden="true" style="--s:20px;left:48%;top:14%;--d:2s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><div class="wrap">
+  <a class="back" href="podpora.html"><svg viewBox="0 0 16 16"><path d="M11 3L6 8l5 5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span data-i="sup_back">Podpora všech her</span></a>
+  <div class="gh"><div class="ic"><img src="img/zyra-icon.jpg" alt=""></div><div><small data-i="sup_sub">Podpora a ochrana soukromí</small><h1 class="disp" id="gname">ZYRABALL: Výstup Svatyní</h1></div></div>
+  <nav class="jump"><a href="#podpora" data-i="nav_support">Podpora</a><a href="#faqs" data-i="sup_faq">Časté otázky</a><a href="#soukromi" data-i="sup_priv">Zásady ochrany soukromí</a></nav>
+</div><svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbfaf7" d="M0 50C160 20 300 70 480 52S820 10 1000 34s300 40 440 10V80H0z"/></svg></section>
+
+<div class="wrap body">
+  <div>
+    <section class="card" id="podpora"><h2 class="disp" data-i="nav_support">Podpora</h2><div id="sup"></div><div id="ask"></div><div class="note" id="note" hidden><b data-i="sup_tip">Tip</b><span id="notet"></span></div></section>
+    <section class="card faq" id="faqs" hidden><h2 class="disp" data-i="sup_faq">Časté otázky</h2><div id="faq"></div></section>
+    <section class="card priv" id="soukromi"><h2 class="disp"><span data-i="sup_priv">Zásady ochrany soukromí</span><span class="gn" id="privn"></span></h2><p class="date" id="privd" hidden></p><div id="priv"></div><p><b data-i="sup_contact">Kontakt</b>: <a href="mailto:faltynekgames@icloud.com">faltynekgames@icloud.com</a></p></section>
+  </div>
+  <aside>
+    <div class="side"><h3 data-i="sup_more_t">Nenašli jste odpověď?</h3><p data-i="sup_more_p">Napište nám, rádi poradíme.</p><a class="btn" href="mailto:faltynekgames@icloud.com?subject=ZYRABALL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg><span data-i="sup_mail">Napsat e-mail</span></a><span class="addr">faltynekgames@icloud.com</span></div>
+    <div class="pl"><h3 data-i="sup_plat">Platformy</h3><p id="plat"></p><a href="index.html#zyraball" data-i="sup_game">Stránka hry</a></div>
+  </aside>
+</div>
+</main>
+
+<footer><div class="wrap fg"><span><img class="flogo" src="img/brand/logo-light.png" alt="Faltynek Games" width="118" height="40" loading="lazy">© 2026 Faltynek Games · <a href="index.html">faltynekgames.cz</a><br><span data-i="tm"></span></span><div class="fl" data-langs></div></div></footer>
+
+<script src="podpora-data.js"></script>
+<script>document.addEventListener('fg-lang',e=>renderSupport('zyraball',e.detail));</script>
+<script src="menu.js"></script>
+<script src="i18n.js"></script>
+<script>
+{
+const sh=document.getElementById('sheet');
+document.getElementById('lopen').addEventListener('click',()=>sh.classList.add('open'));
+document.getElementById('lclose').addEventListener('click',()=>sh.classList.remove('open'));
+sh.addEventListener('click',e=>{if(e.target===sh||e.target.closest('.lng'))sh.classList.remove('open');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')sh.classList.remove('open');});
+}
+</script>
+</body>
+</html>
