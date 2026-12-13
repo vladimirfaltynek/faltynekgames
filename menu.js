@@ -39,7 +39,7 @@ if (bar && idx) {
   btn.type = 'button'; btn.className = 'mbtn'; btn.setAttribute('aria-label', 'Menu'); btn.setAttribute('aria-expanded', 'false');
   btn.innerHTML = '<span></span>';
   bar.appendChild(btn);
-  const logo = (bar.querySelector('.logo img') || {}).getAttribute ? bar.querySelector('.logo img').getAttribute('src') : '';
+  const lgi = bar.querySelector('.logo img'); const logo = lgi ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'img/brand/logo-light.png' : lgi.getAttribute('src')) : '';
   const home = (bar.querySelector('.logo') || {}).getAttribute ? bar.querySelector('.logo').getAttribute('href') : 'index.html';
   const sh = document.createElement('div');
   sh.className = 'msheet'; sh.setAttribute('role', 'dialog'); sh.setAttribute('aria-modal', 'true');

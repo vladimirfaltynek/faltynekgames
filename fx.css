@@ -1,0 +1,187 @@
+/* Faltynek Games – sdílené doplňky všech stránek:
+   1) odznak „Stáhnout v App Storu“
+   2) jemné animace při posouvání (jen když systém nechce omezit pohyb)
+   3) tmavý režim podle nastavení systému / telefonu */
+
+/* ---------- 1) Odznak App Store ---------- */
+.asb,a.asb{display:inline-flex;margin:0;align-items:center;gap:10px;height:58px;padding:0 22px 0 16px;border-radius:14px;background:#000;color:#fff!important;text-decoration:none;line-height:1;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Archivo,Arial,sans-serif;box-shadow:inset 0 0 0 1.5px #a6a6a6,0 18px 34px -16px #000b;transition:transform .25s,box-shadow .25s;vertical-align:middle}
+.asb:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1.5px #d0d0d0,0 24px 40px -16px #000c}
+.asb:focus-visible{outline:3px solid #7cc8ff;outline-offset:3px}
+.asb svg{flex:none;width:30px;height:30px;margin-top:-4px}
+.asb span{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.asb small{font-size:12px;font-weight:500;letter-spacing:.01em;white-space:nowrap}
+.asb b{font-size:24px;font-weight:600;letter-spacing:-.025em;white-space:nowrap}
+.asb.sm{height:48px;padding:0 18px 0 13px;border-radius:12px;gap:8px}
+.asb.sm svg{width:24px;height:24px}
+.asb.sm small{font-size:10px}
+.asb.sm b{font-size:19px}
+[data-slot]:empty{display:none}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.asb{transition:none}.asb:hover{transform:none}}
+
+/* ---------- 2) Animace při posouvání ---------- */
+@media(prefers-reduced-motion:no-preference){
+  .fx .rv{transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--fxd,0s),translate .9s cubic-bezier(.2,.7,.2,1) var(--fxd,0s),scale .9s cubic-bezier(.2,.7,.2,1) var(--fxd,0s)}
+  .fx .rv:not(.in){opacity:0;translate:0 34px}
+  .fx .rv.rv-r:not(.in){translate:56px 0}
+  .fx .rv.rv-l:not(.in){translate:-56px 0}
+  .fx .rv.rv-s:not(.in){translate:0 18px;scale:.94}
+}
+
+/* ---------- 3) Tmavý režim ---------- */
+@media(prefers-color-scheme:dark){
+  :root{color-scheme:dark;--bg:#13120f;--ink:#f3efe7;--mut:#b5afa4;--card:#1e1c19;--card2:#2a2723;--line:#ffffff1c}
+  :root body{background:var(--bg);color:var(--ink)}
+  :root header{background:color-mix(in srgb,var(--bg) 86%,transparent)}
+  :root .idx{box-shadow:0 16px 34px -14px #000,inset 0 0 0 1px #ffffff1f!important}
+  :root .lbtn{background:var(--card2);color:#fff;box-shadow:0 6px 18px -6px #000,inset 0 0 0 1px #ffffff1f}
+  :root .sheet{background:#000000d9}
+  :root .sbox{background:var(--card)}
+  :root .sgrid .lng{background:var(--card2);color:var(--ink)}
+  :root .close{background:#ffffff14;color:var(--ink)}
+
+  /* úvodní stránka */
+  :root .blob{opacity:.28}
+  :root .fic{box-shadow:0 26px 44px -18px #000,0 0 0 4px #f3efe7d9}
+  :root .bub{background:var(--card2)}
+  :root .dockf{box-shadow:0 40px 80px -40px #ff6f9c55}
+  :root .studio .stc{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+  :root .stack img{box-shadow:0 0 0 4px var(--card),0 14px 24px -12px #000}
+  :root .world{box-shadow:inset 0 1px 0 #ffffff14}
+
+  /* stránka Rézi */
+  :root .wave path{fill:var(--bg)}
+  :root .feat{background:var(--card);box-shadow:0 1px 0 var(--line),0 24px 44px -30px #000}
+  :root .feat:before{background:var(--card2)}
+  :root .press{background:linear-gradient(180deg,#191714 0,#1f1813 100%)}
+  :root .facts,:root .grid2>div:last-child>.facts{background:var(--card);box-shadow:0 1px 0 var(--line)}
+  :root .facts,:root .facts div{border-color:var(--line)}
+  :root .logos a{background:#f6f1e9}
+  :root #podpora .faq,:root #podpora .priv{background:var(--card);box-shadow:0 1px 0 var(--line)}
+  :root .faq details{background:var(--card2)}
+  :root .faq summary:after{background:#3a3631;color:var(--ink)}
+
+  /* podpora */
+  :root .kick{background:#ffffff14}
+  :root .more{color:#141310}
+  :root .more h2{color:#141310}
+  :root .card,:root .pl{background:var(--card);box-shadow:0 1px 0 var(--line)}
+  :root .ask li,:root .date{background:var(--card2)}
+  :root .note{background:color-mix(in srgb,var(--c) 16%,var(--card));border-color:color-mix(in srgb,var(--c) 40%,var(--card))}
+  :root .card.faq details{background:none;border-color:var(--line)}
+  :root .card.faq summary:after{background:var(--card2)}
+  :root .priv p{color:#d2ccc2}
+  :root .side{background:var(--card2);box-shadow:inset 0 0 0 1px var(--line)}
+  :root .btn{background:var(--ink);color:#141310}
+  :root .side .btn{background:var(--c);color:#fff}
+
+  /* mobilní menu (menu.js) */
+  :root .mbtn{background:var(--card2);box-shadow:0 10px 24px -12px #000,inset 0 0 0 1px #ffffff1f}
+  :root .mbtn span{background:#fff;box-shadow:0 -6px 0 #fff,0 6px 0 #fff}
+  :root .msheet{background:var(--bg)}
+  :root .mi{background:var(--card);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+  :root .mi.game{background:var(--gc);color:#fff}
+  :root .mi.cur{outline-color:var(--ink)}
+  :root .mclose{background:var(--card2)}
+  :root .mfoot{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+}
+
+/* ---------- 4) 3D náklon herních karet (jen myš, ne dotyk) ---------- */
+.tilt{position:relative;transform-style:preserve-3d;will-change:transform}
+.tilt.tilting{transform:perspective(900px) translateY(var(--lift,-6px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1))!important;transition:transform .12s ease-out,box-shadow .3s!important}
+.tilt.tilt-out{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .3s!important}
+.glare{position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:inherit;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),#ffffffa0 0,#ffffff38 22%,transparent 58%);mix-blend-mode:soft-light;opacity:0;transition:opacity .35s}
+.tilting>.glare{opacity:1}
+@media(prefers-color-scheme:dark){.glare{background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),#ffffff70 0,#ffffff24 24%,transparent 58%)}}
+
+/* ---------- 5) Animované logo při načtení (bez masek, aby fungovalo i v Safari z disku) ---------- */
+@media(prefers-reduced-motion:no-preference){
+  .logo img{animation:logoIn 1.1s cubic-bezier(.2,1.25,.4,1) .15s both,logoGlow 1.6s ease-in-out 1.15s both;transform-origin:22% 70%}
+  .logo:hover img{animation:logoWiggle .7s ease-in-out both}
+}
+@keyframes logoIn{0%{opacity:0;transform:translateY(-36px) scale(.55) rotate(-14deg);filter:blur(8px)}55%{opacity:1;filter:blur(0)}75%{transform:translateY(4px) scale(1.06) rotate(3deg)}100%{opacity:1;transform:none;filter:none}}
+@keyframes logoGlow{0%,100%{filter:none}40%{filter:brightness(1.25) drop-shadow(0 0 10px #ffc94dcc) drop-shadow(0 0 22px #ff9f3a88)}}
+@keyframes logoWiggle{0%,100%{transform:none}25%{transform:rotate(-6deg) scale(1.06)}50%{transform:rotate(4deg) scale(1.06)}75%{transform:rotate(-2deg) scale(1.03)}}
+
+/* ---------- Létající ikony všech her v úvodu: na mobilu jako rozházená řada nad nadpisem ---------- */
+@media(max-width:900px){
+  .htop{padding-top:86px}
+  .htop .fic[data-m]{display:block!important;--s:56px!important;right:auto!important;box-shadow:0 14px 24px -12px #0008,0 0 0 3px #fff}
+  .htop .fic[data-m="1"]{left:0;top:62px!important}
+  .htop .fic[data-m="2"]{left:calc((100% - 56px)*.25);top:80px!important}
+  .htop .fic[data-m="3"]{left:calc((100% - 56px)*.5);top:58px!important}
+  .htop .fic[data-m="4"]{left:calc((100% - 56px)*.75);top:78px!important}
+  .htop .fic[data-m="5"]{left:calc(100% - 56px);top:60px!important}
+}
+
+/* ---------- Plynulé přechody mezi stránkami ---------- */
+@media(prefers-reduced-motion:no-preference){
+  body{animation:pgIn .5s ease-out both}
+  html.pg-out body{animation:pgOut .22s ease-in both}
+}
+@keyframes pgIn{from{opacity:0}}
+@keyframes pgOut{to{opacity:0}}
+
+/* ---------- Sezónní sníh (prosinec – 6. ledna) ---------- */
+.snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:25}
+
+/* ---------- Galerie screenshotů v rámečku iPhonu (na šířku) ---------- */
+.iph{--fw:clamp(7px,1.1vw,13px);position:relative;width:100%;max-width:980px;margin:0 auto;user-select:none;-webkit-user-select:none}
+.iph-frame{position:relative;padding:var(--fw);border-radius:clamp(26px,4.2vw,54px);background:linear-gradient(145deg,#3a3936,#141310 38%,#0b0a09 62%,#2c2b28);box-shadow:inset 0 0 0 1.5px #5a5853,inset 0 0 0 3px #0b0a09,0 40px 70px -28px #000b,0 0 0 1px #00000040}
+.iph-frame:before,.iph-frame:after{content:"";position:absolute;top:-3px;height:4px;border-radius:3px 3px 0 0;background:#2a2926}
+.iph-frame:before{left:16%;width:9%}.iph-frame:after{left:28%;width:5%}
+.iph-scr{position:relative;overflow:hidden;border-radius:clamp(19px,3.2vw,42px);aspect-ratio:2.174;background:#000;touch-action:pan-y;cursor:grab;outline:none}
+.iph-scr:focus-visible{box-shadow:0 0 0 3px #7cc8ff}
+.iph-scr.drag{cursor:grabbing}
+.iph-isl{position:absolute;z-index:2;left:clamp(8px,1.4vw,16px);top:50%;width:clamp(9px,1.5vw,18px);height:27%;translate:0 -50%;border-radius:20px;background:#000;box-shadow:0 0 0 1px #ffffff12;pointer-events:none}
+.iph-trk{display:flex;height:100%;transition:transform .55s cubic-bezier(.2,.75,.2,1)}
+.iph-scr.drag .iph-trk{transition:none}
+.iph-trk img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.iph-nav{position:absolute;top:calc(50% - 16px);z-index:3;display:grid;place-items:center;width:46px;height:46px;margin-top:-23px;border:0;border-radius:50%;background:#fffffff0;color:#141310;cursor:pointer;box-shadow:0 10px 24px -10px #000a;transition:transform .2s,opacity .2s}
+.iph-nav:hover{transform:scale(1.08)}
+.iph-nav svg{width:20px;height:20px}
+.iph-prev{left:-23px}.iph-next{right:-23px}
+.iph-dots{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:18px}
+.iph-dots button{width:9px;height:9px;padding:0;border:0;border-radius:6px;background:currentColor;opacity:.32;cursor:pointer;transition:width .3s,opacity .3s}
+.iph-dots button[aria-current=true]{width:28px;opacity:1}
+.iph-dots button:before{content:"";display:block;margin:-10px;height:29px}
+@media(max-width:900px){.iph-nav{width:40px;height:40px;margin-top:-20px}.iph-prev{left:-12px}.iph-next{right:-12px}}
+@media(max-width:600px){.iph-nav{display:none}.iph-dots{gap:6px;margin-top:14px}}
+@media(hover:none){.iph-nav{display:none}}
+@media(prefers-reduced-motion:reduce){.iph-trk{transition:none}}
+@media(prefers-color-scheme:dark){.iph-frame{box-shadow:inset 0 0 0 1.5px #6a6862,inset 0 0 0 3px #0b0a09,0 40px 70px -28px #000,0 0 0 1px #ffffff1f}.iph-nav{background:#2a2723;color:#fff}}
+/* celá obrazovka */
+.iplb{position:fixed;inset:0;z-index:70;display:none;place-items:center;background:#0b0a09f2;padding:clamp(12px,3vw,40px);touch-action:pan-y}
+.iplb.open{display:grid;animation:pgIn .25s ease-out}
+.iplb img{max-width:100%;max-height:calc(100vh - 110px);border-radius:clamp(12px,2vw,22px);box-shadow:0 30px 80px -20px #000}
+.iplb button{position:absolute;display:grid;place-items:center;width:50px;height:50px;border:0;border-radius:50%;background:#ffffff1f;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.iplb button:hover{background:#ffffff38}
+.iplb .x{top:16px;right:16px}.iplb .p{left:16px;top:50%;margin-top:-25px}.iplb .n{right:16px;top:50%;margin-top:-25px}
+.iplb .c{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#cfcac0;font:600 14px Archivo,sans-serif}
+@media(max-width:600px){.iplb .p,.iplb .n{top:auto;bottom:10px;margin:0}.iplb .p{left:16px}.iplb .n{right:16px}}
+
+/* video ve rámečku iPhonu */
+.iph-vid .iph-trk video{flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.iph-vid .iph-scr{cursor:pointer}
+
+/* telefon na výšku (video Driftholmu) přes velký obrázek hry */
+.iph.port{max-width:none}
+.iph.port .iph-frame{border-radius:clamp(22px,3.4vw,44px)}
+.iph.port .iph-scr{aspect-ratio:540/1168;border-radius:clamp(16px,2.6vw,34px)}
+.iph.port .iph-isl{left:50%;top:1.4%;width:28%;height:auto;aspect-ratio:3.6;translate:-50% 0}
+.iph.port .iph-frame:before{left:auto;right:-3px;top:22%;width:4px;height:12%;border-radius:0 3px 3px 0}
+.iph.port .iph-frame:after{left:-3px;top:18%;width:4px;height:7%;border-radius:3px 0 0 3px}
+.dev .dphone{position:absolute;right:-3%;bottom:-22%;width:30%;z-index:2}
+@media(max-width:900px){.dev:has(.dphone){margin-bottom:26%}.dev .dphone{right:2%;width:32%}}
+.dev .dphone.wk{width:23%;right:-8%;bottom:-34%}
+@media(max-width:900px){.dev .dphone.wk{width:25%;right:-1%;bottom:-30%}.dev:has(.dphone.wk){margin-bottom:30%}}
+
+/* Sjednocený tvar iPhonu: zaoblení a rámeček podle velikosti telefonu, ne podle šířky okna */
+.iph{container-type:inline-size;--fw:1.5cqi}
+.iph .iph-frame{padding:var(--fw);border-radius:6.4cqi}
+.iph .iph-scr{border-radius:calc(6.4cqi - var(--fw))}
+.iph .iph-isl{left:1.5cqi;width:1.9cqi;height:27%}
+.iph.port{--fw:3.4cqi}
+.iph.port .iph-frame{border-radius:15cqi}
+.iph.port .iph-scr{border-radius:calc(15cqi - var(--fw))}
+.iph.port .iph-isl{left:50%;top:2.4cqi;width:30%;height:8.4cqi;aspect-ratio:auto;translate:-50% 0}
