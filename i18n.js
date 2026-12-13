@@ -110,7 +110,7 @@ function apply(l){
   document.querySelectorAll('[data-alt]').forEach(e => { const r = T[e.dataset.alt]; if (r) e.alt = r[i]; });
   document.querySelectorAll('[data-al]').forEach(e => { const r = T[e.dataset.al]; if (r) e.setAttribute('aria-label', r[i]); });
   document.querySelectorAll('[data-cur-flag]').forEach(e => e.innerHTML = flag(l));
-  document.querySelectorAll('[data-cur-name]').forEach(e => e.textContent = LANGS[i][1]);
+  document.querySelectorAll('[data-cur-name]').forEach(e => e.textContent = LANGS.find(x => x[0] === l)[1]);
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
   try { localStorage.setItem('fg-lang', l); } catch(e) {}
   document.dispatchEvent(new CustomEvent('fg-lang', {detail: l}));
