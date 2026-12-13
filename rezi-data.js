@@ -1,6 +1,7 @@
 /* Data hry Rézi převzatá z podkladů původního webu (site_texts.py) */
 window.REZI={
 "cs": {
+"title": "Veverka Rézi – pohádková skákačka pro iPhone, iPad a Mac",
 "desc": "Pohádková skákačka pro celou rodinu. 44 kol, dva roky v lese, souboje vyhrané pomocí. Bez reklam a bez nákupů v aplikaci, pro iPhone, iPad a Mac.",
 "nav": [
 "Hra",
@@ -174,6 +175,7 @@ window.REZI={
 "shot": "CZ"
 },
 "sk": {
+"title": "Veverička Rézi – rozprávková plošinovka pre iPhone, iPad a Mac",
 "desc": "Rozprávková plošinovka pre celú rodinu. 44 kôl, dva roky v lese a súboje, v ktorých sa vyhráva pomocou. Bez reklám a bez nákupov v aplikácii, pre iPhone, iPad a Mac.",
 "nav": [
 "Hra",
@@ -347,6 +349,7 @@ window.REZI={
 "shot": "SK"
 },
 "de": {
+"title": "Eichhörnchen Rézi – märchenhaftes Jump ’n’ Run für iPhone, iPad und Mac",
 "desc": "Ein märchenhaftes Jump ’n’ Run für die ganze Familie. 44 Level, zwei Jahre im Wald und Bosskämpfe, die man mit Helfen gewinnt. Ohne Werbung, ohne In-App-Käufe. Für iPhone, iPad und Mac.",
 "nav": [
 "Spiel",
@@ -520,6 +523,7 @@ window.REZI={
 "shot": "DE"
 },
 "it": {
+"title": "Lo scoiattolo Rézi – platform da fiaba per iPhone, iPad e Mac",
 "desc": "Un platform da fiaba per tutta la famiglia. 44 livelli, due anni nel bosco e sfide contro i boss che si vincono aiutando. Niente pubblicità né acquisti in-app. Per iPhone, iPad e Mac.",
 "nav": [
 "Il gioco",
@@ -693,6 +697,7 @@ window.REZI={
 "shot": "IT"
 },
 "es": {
+"title": "La ardilla Rézi: plataformas de cuento para iPhone, iPad y Mac",
 "desc": "Un juego de plataformas de cuento para toda la familia. 44 niveles, dos años en el bosque y duelos que se ganan ayudando. Sin anuncios ni compras dentro de la app. Para iPhone, iPad y Mac.",
 "nav": [
 "El juego",
@@ -866,6 +871,7 @@ window.REZI={
 "shot": "ES"
 },
 "pl": {
+"title": "Wiewiórka Rézi – bajkowa platformówka na iPhone’a, iPada i Maca",
 "desc": "Bajkowa platformówka dla całej rodziny. 44 poziomy, dwa lata w lesie i pojedynki, które wygrywa się pomaganiem. Bez reklam i bez zakupów w aplikacji. Na iPhone’a, iPada i Maca.",
 "nav": [
 "Gra",
@@ -1039,6 +1045,7 @@ window.REZI={
 "shot": "PL"
 },
 "en": {
+"title": "Rézi the Squirrel – storybook platformer for iPhone, iPad and Mac",
 "desc": "A storybook platformer for the whole family. 44 levels, two years in the forest, boss fights won by helping. No ads, no in-app purchases. iPhone, iPad and Mac.",
 "nav": [
 "Game",
@@ -1211,7 +1218,182 @@ window.REZI={
 "logo": "en",
 "shot": "EN"
 },
+"fr": {
+"title": "Rézi l’écureuil – jeu de plateforme féerique pour iPhone, iPad et Mac",
+"desc": "Un jeu de plateforme féerique pour toute la famille. 44 niveaux, deux années en forêt et des combats de boss que l’on gagne en aidant. Sans publicité ni achats intégrés. Pour iPhone, iPad et Mac.",
+"nav": [
+"Le jeu",
+"Pour les parents",
+"Presse",
+"Assistance"
+],
+"name": "Rézi l’écureuil",
+"sub": "Contes de la forêt",
+"heroP": "Aidez la petite Rézi à rassembler les provisions d’hiver que l’orage a dispersées dans la forêt, avant l’arrivée de la neige. Un jeu de plateforme féerique pour toute la famille.",
+"points": [
+"Sans publicité",
+"Aucun achat intégré",
+"Se joue hors connexion",
+"iPhone · iPad · Mac"
+],
+"badgeAlt": "Télécharger dans l’App Store",
+"vidH": "Un coup d’œil dans la forêt",
+"gameH": "Deux années dans une forêt de conte",
+"gameLead": "44 niveaux au fil du printemps, de l’été, de l’automne et de l’hiver. Chaque niveau a sa propre carte postale peinte et son conte.",
+"feats": [
+[
+"La deuxième année : 20 nouveaux niveaux",
+"Des roues de moulin, une chevauchée sur Rosa la chevrette et l’histoire d’un faon perdu."
+],
+[
+"Noël avec le Père Noël",
+"Décorez le grand épicéa, allumez l’étoile et volez avec le Père Noël au-dessus de la forêt enneigée."
+],
+[
+"Des combats sans violence",
+"On ne bat pas les boss, on les aide. Chaque ennemi finit simplement par s’enfuir."
+]
+],
+"parH": "Pour les parents",
+"parLead": "Rézi a été conçue comme un jeu que parents et enfants partagent ensemble. En toute tranquillité.",
+"par": [
+[
+"Sans publicité",
+"Aucune pub, jamais."
+],
+[
+"Aucun achat intégré",
+"Un seul paiement pour le jeu complet."
+],
+[
+"Aucune collecte de données",
+"Le jeu ne collecte rien sur vous ni sur vos enfants."
+],
+[
+"Se joue hors connexion",
+"En voiture, en avion, en vacances."
+],
+[
+"Mode assistance",
+"Pour les plus jeunes : plus de feuilles, un jeu plus lent et aucune défaite."
+],
+[
+"Un achat, tous les appareils",
+"iPhone, iPad et Mac, avec le Partage familial."
+]
+],
+"shotsH": "Images du jeu",
+"ctaH": "Rézi vous attend sur l’App Store",
+"ctaP": "Achat unique. Pour iPhone, iPad et Mac.",
+"privacy": "Confidentialité",
+"langLabel": "Langue",
+"legal": "Apple, le logo Apple, iPhone, iPad et Mac sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.",
+"support": {
+"h": "Assistance",
+"lead": "Besoin d’aide, ou quelque chose ne fonctionne pas ? Écrivez-moi, je réponds en général sous deux jours.",
+"faq": [
+[
+"Comment accéder à la deuxième année ?",
+"La deuxième année s’ouvre une fois le niveau 20 terminé. Vous pouvez ensuite y passer depuis la carte."
+],
+[
+"Où sont les niveaux de Noël ?",
+"La Forêt de Noël (niveau 22) s’ouvre après le niveau 20, Chez le Père Noël (niveau 44) après le niveau 42."
+],
+[
+"Ma progression est-elle conservée sur plusieurs appareils ?",
+"Oui. La progression se synchronise via iCloud entre l’iPhone, l’iPad et le Mac connectés au même compte Apple."
+],
+[
+"Le jeu est trop difficile pour mon enfant.",
+"Activez le Mode assistance dans les réglages : plus de feuilles de vie, un jeu plus lent et aucune défaite."
+],
+[
+"Puis-je jouer avec une manette ?",
+"Oui, le jeu prend en charge les manettes PlayStation, Xbox et Nintendo, ainsi que le clavier sur Mac."
+]
+],
+"privH": "Politique de confidentialité",
+"priv": [
+"Rézi l’écureuil ne collecte aucune donnée personnelle. Le jeu ne contient ni publicité, ni outil d’analyse, ni suivi, et n’envoie rien au développeur ni à des tiers.",
+"Votre progression est enregistrée sur votre appareil. Si iCloud est activé, elle est synchronisée via iCloud entre vos appareils ; ces données sont gérées par Apple et le développeur n’y a pas accès.",
+"Les succès et les classements passent par Game Center d’Apple si vous y êtes connecté. Ces données sont elles aussi gérées par Apple selon sa politique de confidentialité.",
+"Le jeu ne contient ni achats intégrés, ni chat, ni liens vers les réseaux sociaux.",
+"Pour toute question sur la confidentialité, écrivez à l’adresse ci-dessous."
+],
+"home": "Retour à l’accueil",
+"contactH": "Contact",
+"faqH": "Questions fréquentes"
+},
+"press": {
+"h": "Espace presse",
+"lead": "Tout ce qu’il vous faut pour parler de Rézi l’écureuil. Toutes les images peuvent être utilisées librement dans vos articles sur le jeu. J’envoie volontiers un code promo.",
+"about": [
+"Un orage a dispersé les provisions d’hiver des écureuils dans toute la forêt, et la petite Rézi doit les rassembler avant l’arrivée de la neige. Au fil de 44 niveaux, elle traverse le printemps, l’été, l’automne et l’hiver de deux années entières : elle saute, grimpe, plane grâce à sa queue touffue et rencontre les animaux de la forêt.",
+"Ici, on gagne les combats en aidant, pas en faisant du mal : Rézi bouche les trous du barrage des castors, rend les objets volés et recouche un ours mal réveillé. Chaque niveau a sa propre carte postale peinte et son conte, et entre les saisons, un livre vivant raconte l’histoire.",
+"<strong>Nouveautés de la version 1.2 :</strong> une deuxième année complète (20 nouveaux niveaux avec l’histoire d’un faon perdu), deux niveaux de Noël, dont le grand niveau Chez le Père Noël, et le nid secret de la pie."
+],
+"bullets": [
+"sans publicité, sans achats intégrés, sans collecte de données",
+"mode assistance pour les plus jeunes, texte agrandi, mode sans flashs",
+"manettes de jeu, commandes tactiles personnalisables, VoiceOver dans les menus",
+"Game Center (26 succès) et synchronisation de la progression via iCloud"
+],
+"facts": [
+[
+"Titre",
+"Rézi l’écureuil : Contes de la forêt (en tchèque : Veverka Rézi: Příběhy z lesa)"
+],
+[
+"Auteur",
+"Vladimír Faltýnek, République tchèque"
+],
+[
+"Plateformes",
+"iPhone, iPad, Mac"
+],
+[
+"Genre",
+"jeu de plateforme féerique et familial"
+],
+[
+"Contenu",
+"44 niveaux, 2 années, 2 niveaux secrets"
+],
+[
+"Version",
+"1.2, sortie le 19 novembre 2026"
+],
+[
+"Prix",
+"achat unique (2,99 € en France)"
+],
+[
+"Âge",
+"9+"
+],
+[
+"Langues",
+"tchèque, slovaque, anglais, allemand, français, espagnol, italien, polonais, portugais"
+]
+],
+"aboutH": "À propos du jeu",
+"factsH": "Fiche technique",
+"vidH": "Bande-annonce",
+"vid": "Rezi_trailer_FR.mp4",
+"poster": "poster_FR.jpg",
+"shotsH": "Images du jeu",
+"shotsNote": "Cliquez sur une image pour l’ouvrir en pleine résolution (2868 × 1320).",
+"shots": "FR",
+"artH": "Logo et visuels principaux",
+"contactH": "Contact",
+"contact": "J’envoie volontiers un code promo. Écrivez-moi à :"
+},
+"logo": "fr",
+"shot": "FR"
+},
 "pt-BR": {
+"title": "Esquilo Rézi – plataforma de conto de fadas para iPhone, iPad e Mac",
 "desc": "Um jogo de plataforma de conto de fadas para toda a família. 44 fases, dois anos na floresta e batalhas que se vencem ajudando. Sem anúncios e sem compras dentro do app. Para iPhone, iPad e Mac.",
 "nav": [
 "O jogo",

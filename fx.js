@@ -39,7 +39,31 @@ document.addEventListener('fg-lang', e => {
     }
     if (d) md.content = d;
   }
+  const tt = document.querySelector('title[data-tt]');
+  if (tt && window.FG && FG.t(tt.dataset.tt)) document.title = FG.t(tt.dataset.tt);
+  if (window.FG) schema(l);
 });
+/* strukturovaná data (schema.org): názvy a popisy her v jazyce stránky + drobečková navigace */
+const schema = l => {
+  const el = document.getElementById('ld'); if (!el) return;
+  let d; try { d = JSON.parse(el.textContent); } catch (x) { return; }
+  const K = { rezi:'rezi_d', zyraball:'zyra_d', driftholm:'drift_d', wickstorm:'wick_d', septarium:'sept_d' };
+  const site = 'https://faltynekgames.cz/', has = new URL(location.href).searchParams.has('lang'), u = p => site + p + (has ? '?lang=' + l : '');
+  d['@graph'] = d['@graph'].filter(n => n['@type'] !== 'BreadcrumbList');
+  d['@graph'].forEach(n => { const k = (n['@id'] || '').split('#')[1]; if (K[k]) n.description = FG.t(K[k]); if (k === 'rezi') n.name = FG.t('rezi_n'); if (k === 'zyraball' && window.PODPORA) n.name = (PODPORA.zyraball[l] || PODPORA.zyraball.en).name; });
+  const page = base.slice(site.length), C = [['Faltynek Games', '']];
+  if (/^podpora/.test(page)) C.push([FG.t('nav_support'), 'podpora.html']);
+  if (page === 'podpora-rezi.html' || page === 'rezi.html') C.push([FG.t('rezi_n'), page]);
+  if (page === 'podpora-zyraball.html') C.push(['Zyraball', page]);
+  if (C.length > 1) d['@graph'].push({ '@type': 'BreadcrumbList', itemListElement: C.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c[0], item: u(c[1]) })) });
+  el.textContent = JSON.stringify(d);
+};
+/* spustit, až když se prvek blíží k obrazovce (odložené načítání) */
+const near = (el, fn) => {
+  if (!('IntersectionObserver' in window)) { fn(); return; }
+  const o = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { o.disconnect(); fn(); } }, { rootMargin: '600px 0px' });
+  o.observe(el.closest('section') || el); /* sekce, ne prvek: ten může být před animací vysunutý mimo okraj */
+};
 
 /* ===== Jemné animace při posouvání ===== */
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -174,12 +198,12 @@ if (motionOK && (mo === 11 || (mo === 0 && day <= 6))) {
 
 /* ===== Galerie v rámečku iPhonu ===== */
 {
-  const SH = {cs:'CZ',sk:'SK',de:'DE',it:'IT',es:'ES',pl:'PL',en:'EN','pt-BR':'PT'};
+  const SH = {cs:'CZ',sk:'SK',de:'DE',it:'IT',es:'ES',pl:'PL',en:'EN','pt-BR':'PT',fr:'FR'};
   const ARR = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="' + (d < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>';
   const tr = k => (window.FG && FG.t(k)) || '';
-  let lb = null, lbList = [], lbK = 0;
-  const lbShow = k => { lbK = (k + lbList.length) % lbList.length; lb.querySelector('img').src = lbList[lbK]; lb.querySelector('.c').textContent = (lbK + 1) + ' / ' + lbList.length; };
-  const lbOpen = (list, k) => {
+  let lb = null, lbList = [], lbAlt = [], lbK = 0;
+  const lbShow = k => { lbK = (k + lbList.length) % lbList.length; lb.querySelector('img').src = lbList[lbK]; lb.querySelector('img').alt = lbAlt[lbK] || ''; lb.querySelector('.c').textContent = (lbK + 1) + ' / ' + lbList.length; };
+  const lbOpen = (list, k, alts) => {
     if (!list.length) return;
     if (!lb) {
       lb = document.createElement('div'); lb.className = 'iplb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
@@ -191,38 +215,43 @@ if (motionOK && (mo === 11 || (mo === 0 && day <= 6))) {
       let sx = null; lb.addEventListener('pointerdown', e => sx = e.clientX); lb.addEventListener('pointerup', e => { if (sx !== null && Math.abs(e.clientX - sx) > 50) lbShow(lbK + (e.clientX < sx ? 1 : -1)); sx = null; });
     }
     lb.querySelector('.x').setAttribute('aria-label', tr('g_close')); lb.querySelector('.p').setAttribute('aria-label', tr('g_prev')); lb.querySelector('.n').setAttribute('aria-label', tr('g_next'));
-    lbList = list; lbShow(k); lb.classList.add('open'); document.documentElement.style.overflow = 'hidden';
+    lbList = list; lbAlt = alts || []; lbShow(k); lb.classList.add('open'); document.documentElement.style.overflow = 'hidden';
   };
   document.querySelectorAll('[data-iph]').forEach(box => {
     box.classList.add('iph'); if (box.hasAttribute('data-port')) box.classList.add('port');
     box.innerHTML = '<div class="iph-frame"><div class="iph-scr" tabindex="0" role="region" aria-roledescription="carousel"><span class="iph-isl"></span><div class="iph-trk"></div></div></div>'
       + '<button type="button" class="iph-nav iph-prev">' + ARR(-1) + '</button><button type="button" class="iph-nav iph-next">' + ARR(1) + '</button><div class="iph-dots"></div>';
     const scr = box.querySelector('.iph-scr'), trk = box.querySelector('.iph-trk'), dots = box.querySelector('.iph-dots');
-    let list = [], k = 0, timer = 0, hover = false;
+    let list = [], alts = [], k = 0, timer = 0, hover = false, close = false, ready = !!box.dataset.video;
+    /* stáhnout jen zobrazený snímek a jeho sousedy, zbytek až při zájmu o galerii */
+    const load = all => { if (!close || !ready) return; const n = list.length; trk.querySelectorAll('img[data-src]').forEach(im => { const d = Math.abs(im.dataset.n - k); if (all || d < 2 || d === n - 1) { im.src = im.dataset.src; im.removeAttribute('data-src'); } }); };
     const auto = +box.dataset.auto || 0;
     const go = (n, user) => {
       if (!list.length) return;
       k = (n + list.length) % list.length; trk.style.transform = 'translateX(' + (-k * 100) + '%)';
       [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === k));
+      load(user);
       if (user) restart();
     };
     const restart = () => { clearInterval(timer); if (auto && motionOK) timer = setInterval(() => { if (!hover && !document.hidden && inView) go(k + 1); }, auto); };
     const build = () => {
       if (box.dataset.video) {
         if (trk.querySelector('video')) return;
-        trk.innerHTML = '<video muted loop playsinline preload="metadata" poster="' + (box.dataset.poster || '') + '" src="' + box.dataset.video + '"></video>';
+        trk.innerHTML = '<video muted loop playsinline preload="none"></video>';
         dots.hidden = true; box.querySelectorAll('.iph-nav').forEach(b => b.hidden = true); box.classList.add('iph-vid');
         const v = trk.querySelector('video'); v.muted = true;
-        const play = () => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+        const attach = () => { if (v.getAttribute('src')) return; if (box.dataset.poster) v.poster = box.dataset.poster; v.preload = 'metadata'; v.src = box.dataset.video; };
+        near(box, attach);
+        const play = () => { attach(); const p = v.play(); if (p && p.catch) p.catch(() => {}); };
         if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && motionOK) play(); else v.pause(); }), { threshold: .25 }).observe(box);
         else if (motionOK) play();
         scr.addEventListener('click', () => v.paused ? play() : v.pause());
         return;
       }
       const l = (window.FG && FG.lang) || 'cs';
-      list = box.dataset.iph === 'rezi' ? Array.from({ length: 10 }, (_, i) => 'img/rezi/Rezi_' + SH[l] + '_' + String(i + 1).padStart(2, '0') + '.jpg') : (box.dataset.shots || '').split(',').filter(Boolean);
-      trk.innerHTML = list.map((s, i) => '<img src="' + s + '" alt="" ' + (i > 1 ? 'loading="lazy"' : '') + ' draggable="false">').join('');
-      trk.querySelectorAll('img').forEach(im => im.loading = 'eager');
+      list = box.dataset.iph === 'rezi' ? Array.from({ length: 10 }, (_, i) => 'img/rezi/Rezi_' + SH[l] + '_' + String(i + 1).padStart(2, '0') + '.webp') : (box.dataset.shots || '').split(',').filter(Boolean);
+      alts = box.dataset.iph === 'rezi' ? list.map((_, i) => tr('alt_s' + (i + 1))) : (box.dataset.alts || '').split(',').map(a => a && tr(a));
+      trk.innerHTML = list.map((s, i) => '<img data-src="' + s + '" data-n="' + i + '" alt="' + (alts[i] || '') + '" draggable="false">').join('');
       dots.innerHTML = list.map((_, i) => '<button type="button" aria-label="' + tr('g_shot') + ' ' + (i + 1) + '"></button>').join('');
       box.querySelector('.iph-prev').setAttribute('aria-label', tr('g_prev')); box.querySelector('.iph-next').setAttribute('aria-label', tr('g_next'));
       box.querySelector('.iph-nav.iph-prev').hidden = box.querySelector('.iph-nav.iph-next').hidden = list.length < 2;
@@ -234,7 +263,7 @@ if (motionOK && (mo === 11 || (mo === 0 && day <= 6))) {
     box.querySelector('.iph-prev').addEventListener('click', () => go(k - 1, true));
     box.querySelector('.iph-next').addEventListener('click', () => go(k + 1, true));
     dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) go([...dots.children].indexOf(b), true); });
-    scr.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { go(k - 1, true); e.preventDefault(); } if (e.key === 'ArrowRight') { go(k + 1, true); e.preventDefault(); } if (e.key === 'Enter') lbOpen(list, k); });
+    scr.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { go(k - 1, true); e.preventDefault(); } if (e.key === 'ArrowRight') { go(k + 1, true); e.preventDefault(); } if (e.key === 'Enter') lbOpen(list, k, alts); });
     box.addEventListener('mouseenter', () => hover = true); box.addEventListener('mouseleave', () => hover = false);
     /* tažení prstem / myší */
     let sx = null, sy = 0, dx = 0, axis = '';
@@ -250,10 +279,12 @@ if (motionOK && (mo === 11 || (mo === 0 && day <= 6))) {
       if (sx === null) return;
       const was = axis; sx = null; scr.classList.remove('drag');
       if (was === 'x') { const w = scr.offsetWidth; go(Math.abs(dx) > Math.min(70, w * .15) ? k + (dx < 0 ? 1 : -1) : k, true); }
-      else if (!was && e.type === 'pointerup') lbOpen(list, k);
+      else if (!was && e.type === 'pointerup') lbOpen(list, k, alts);
     };
     scr.addEventListener('pointerup', end); scr.addEventListener('pointercancel', end);
-    document.addEventListener('fg-lang', () => setTimeout(build, 0));
+    document.addEventListener('fg-lang', () => { ready = true; setTimeout(build, 0); });
+    near(box, () => { close = true; load(); });
+    ['pointerenter', 'pointerdown', 'focusin'].forEach(n => box.addEventListener(n, () => load(true)));
     build(); restart();
   });
 }

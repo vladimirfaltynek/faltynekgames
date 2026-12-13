@@ -1,91 +1,102 @@
-/* Faltynek Games – texty stránek podpory jednotlivých her (8 jazyků).
+/* Faltynek Games – texty stránek podpory jednotlivých her (9 jazyků).
    {mail} se při zobrazení nahradí odkazem na kontaktní e-mail. */
 window.PODPORA = {
 rezi: {
-  color: '#e8772a', icon: 'img/rezi-icon.jpg', page: 'rezi.html',
+  color: '#e8772a', icon: 'img/rezi-icon.webp', page: 'rezi.html',
   cs: {
-    name: 'Veverka Rézi: Rok v lese',
+    name: 'Veverka Rézi: Příběhy z lesa',
     sup: ['Máte otázku, našli jste chybu nebo potřebujete poradit? Napište nám na {mail} – odpovíme co nejdříve. Uveďte prosím, na jakém zařízení hrajete (iPhone, iPad nebo Mac) a v jakém kole se problém objevil.'],
     plat: 'Hra je pro iPhone, iPad a Mac (iOS, iPadOS a macOS 27 nebo novější). Bez reklam, bez nákupů v aplikaci, bez sběru dat.',
     priv: [
-      ['', 'Hra „Veverka Rézi: Rok v lese“ nesbírá, neukládá na servery ani nesdílí žádné osobní údaje. Neobsahuje reklamy, analytiku ani sledování.'],
+      ['', 'Hra „Veverka Rézi: Příběhy z lesa“ nesbírá, neukládá na servery ani nesdílí žádné osobní údaje. Neobsahuje reklamy, analytiku ani sledování.'],
       ['', 'Postup ve hře se ukládá ve vašem zařízení. Pokud máte zapnutý iCloud, systém ho synchronizuje mezi vašimi zařízeními prostřednictvím služby Apple iCloud; vývojář k těmto datům nemá přístup.'],
       ['', 'Pokud jste přihlášeni do Game Center, hra odesílá úspěchy a časy kol do služby Apple Game Center, kde se zobrazují vám a vašim přátelům podle nastavení Game Center. Vývojář nezískává žádné údaje, které by vás identifikovaly.'],
       ['', 'Hra je vhodná pro děti a neobsahuje odkazy ven ani nákupy v aplikaci.']
     ]
   },
   sk: {
-    name: 'Veverička Rézi: Rok v lese',
+    name: 'Veverička Rézi: Príbehy z lesa',
     sup: ['Máte otázku, našli ste chybu alebo potrebujete poradiť? Napíšte nám na {mail} – odpovieme čo najskôr. Uveďte, prosím, na akom zariadení hráte (iPhone, iPad alebo Mac) a v ktorom kole sa problém objavil.'],
     plat: 'Hra je pre iPhone, iPad a Mac (iOS, iPadOS a macOS 27 alebo novší). Bez reklám, bez nákupov v aplikácii, bez zberu údajov.',
     priv: [
-      ['', 'Hra „Veverička Rézi: Rok v lese“ nezbiera, neukladá na servery ani nezdieľa žiadne osobné údaje. Neobsahuje reklamy, analytiku ani sledovanie.'],
+      ['', 'Hra „Veverička Rézi: Príbehy z lesa“ nezbiera, neukladá na servery ani nezdieľa žiadne osobné údaje. Neobsahuje reklamy, analytiku ani sledovanie.'],
       ['', 'Postup v hre sa ukladá vo vašom zariadení. Ak máte zapnutý iCloud, systém ho synchronizuje medzi vašimi zariadeniami prostredníctvom služby Apple iCloud; vývojár k týmto údajom nemá prístup.'],
       ['', 'Ak ste prihlásení do Game Center, hra odosiela úspechy a časy kôl do služby Apple Game Center, kde sa zobrazujú vám a vašim priateľom podľa nastavení Game Center. Vývojár nezískava žiadne údaje, ktoré by vás identifikovali.'],
       ['', 'Hra je vhodná pre deti a neobsahuje odkazy von ani nákupy v aplikácii.']
     ]
   },
   de: {
-    name: 'Eichhörnchen Rézi im Wald',
+    name: 'Eichhörnchen Rézi: Waldmärchen',
     sup: ['Du hast eine Frage, einen Fehler entdeckt oder brauchst Hilfe? Schreib uns an {mail} – wir antworten so schnell wie möglich. Gib bitte an, auf welchem Gerät du spielst (iPhone, iPad oder Mac) und in welchem Level das Problem aufgetreten ist.'],
     plat: 'Das Spiel gibt es für iPhone, iPad und Mac (iOS, iPadOS und macOS 27 oder neuer). Ohne Werbung, ohne In-App-Käufe, ohne Datensammlung.',
     priv: [
-      ['', 'Das Spiel „Eichhörnchen Rézi im Wald“ sammelt keine personenbezogenen Daten, speichert sie nicht auf Servern und gibt sie nicht weiter. Es enthält keine Werbung, keine Analyse und kein Tracking.'],
+      ['', 'Das Spiel „Eichhörnchen Rézi: Waldmärchen“ sammelt keine personenbezogenen Daten, speichert sie nicht auf Servern und gibt sie nicht weiter. Es enthält keine Werbung, keine Analyse und kein Tracking.'],
       ['', 'Dein Spielfortschritt wird auf deinem Gerät gespeichert. Ist iCloud aktiviert, synchronisiert das System ihn über Apple iCloud zwischen deinen Geräten; der Entwickler hat keinen Zugriff auf diese Daten.'],
       ['', 'Wenn du im Game Center angemeldet bist, sendet das Spiel Erfolge und Levelzeiten an Apple Game Center. Dort werden sie dir und deinen Freunden gemäß deinen Game-Center-Einstellungen angezeigt. Der Entwickler erhält keine Daten, mit denen du identifiziert werden könntest.'],
       ['', 'Das Spiel ist für Kinder geeignet und enthält weder Links nach außen noch In-App-Käufe.']
     ]
   },
   it: {
-    name: 'Lo scoiattolo Rézi nel bosco',
+    name: 'Lo scoiattolo Rézi: Fiabe del bosco',
     sup: ['Hai una domanda, hai trovato un errore o ti serve un consiglio? Scrivici a {mail}: ti risponderemo il prima possibile. Indica per favore su quale dispositivo giochi (iPhone, iPad o Mac) e in quale livello si è presentato il problema.'],
     plat: 'Il gioco è disponibile per iPhone, iPad e Mac (iOS, iPadOS e macOS 27 o successivi). Senza pubblicità, senza acquisti in-app, senza raccolta di dati.',
     priv: [
-      ['', 'Il gioco “Lo scoiattolo Rézi nel bosco” non raccoglie, non salva su server e non condivide alcun dato personale. Non contiene pubblicità, strumenti di analisi né tracciamento.'],
+      ['', 'Il gioco “Lo scoiattolo Rézi: Fiabe del bosco” non raccoglie, non salva su server e non condivide alcun dato personale. Non contiene pubblicità, strumenti di analisi né tracciamento.'],
       ['', 'I progressi di gioco vengono salvati sul tuo dispositivo. Se hai attivato iCloud, il sistema li sincronizza tra i tuoi dispositivi tramite Apple iCloud; lo sviluppatore non ha accesso a questi dati.'],
       ['', 'Se hai effettuato l’accesso a Game Center, il gioco invia i traguardi e i tempi dei livelli ad Apple Game Center, dove vengono mostrati a te e ai tuoi amici secondo le impostazioni di Game Center. Lo sviluppatore non riceve alcun dato che possa identificarti.'],
       ['', 'Il gioco è adatto ai bambini e non contiene link esterni né acquisti in-app.']
     ]
   },
   es: {
-    name: 'La ardilla Rézi en el bosque',
+    name: 'La ardilla Rézi: Cuentos del bosque',
     sup: ['¿Tienes una pregunta, has encontrado un error o necesitas ayuda? Escríbenos a {mail} y te responderemos lo antes posible. Indícanos, por favor, en qué dispositivo juegas (iPhone, iPad o Mac) y en qué nivel apareció el problema.'],
     plat: 'El juego está disponible para iPhone, iPad y Mac (iOS, iPadOS y macOS 27 o posterior). Sin anuncios, sin compras dentro de la app y sin recopilación de datos.',
     priv: [
-      ['', 'El juego «La ardilla Rézi en el bosque» no recopila, no guarda en servidores ni comparte ningún dato personal. No incluye anuncios, analíticas ni seguimiento.'],
+      ['', 'El juego «La ardilla Rézi: Cuentos del bosque» no recopila, no guarda en servidores ni comparte ningún dato personal. No incluye anuncios, analíticas ni seguimiento.'],
       ['', 'Tu progreso se guarda en tu dispositivo. Si tienes iCloud activado, el sistema lo sincroniza entre tus dispositivos a través de Apple iCloud; el desarrollador no tiene acceso a estos datos.'],
       ['', 'Si has iniciado sesión en Game Center, el juego envía los logros y los tiempos de cada nivel a Apple Game Center, donde se muestran a ti y a tus amigos según tu configuración de Game Center. El desarrollador no recibe ningún dato que pueda identificarte.'],
       ['', 'El juego es apto para niños y no contiene enlaces externos ni compras dentro de la app.']
     ]
   },
   pl: {
-    name: 'Wiewiórka Rézi: Rok w lesie',
+    name: 'Wiewiórka Rézi: Leśne bajki',
     sup: ['Masz pytanie, coś nie działa albo potrzebujesz porady? Napisz do nas na {mail} – odpowiemy najszybciej, jak to możliwe. Podaj, proszę, na jakim urządzeniu grasz (iPhone, iPad czy Mac) i na którym poziomie pojawił się problem.'],
     plat: 'Gra jest dostępna na iPhone’a, iPada i Maca (iOS, iPadOS i macOS 27 lub nowszy). Bez reklam, bez zakupów w aplikacji, bez zbierania danych.',
     priv: [
-      ['', 'Gra „Wiewiórka Rézi: Rok w lesie” nie zbiera, nie zapisuje na serwerach ani nie udostępnia żadnych danych osobowych. Nie zawiera reklam, analityki ani śledzenia.'],
+      ['', 'Gra „Wiewiórka Rézi: Leśne bajki” nie zbiera, nie zapisuje na serwerach ani nie udostępnia żadnych danych osobowych. Nie zawiera reklam, analityki ani śledzenia.'],
       ['', 'Postępy w grze są zapisywane na Twoim urządzeniu. Jeśli masz włączoną usługę iCloud, system synchronizuje je między Twoimi urządzeniami za pośrednictwem Apple iCloud; twórca gry nie ma dostępu do tych danych.'],
       ['', 'Jeśli jesteś zalogowany w Game Center, gra wysyła osiągnięcia i czasy poziomów do Apple Game Center, gdzie są widoczne dla Ciebie i Twoich znajomych zgodnie z ustawieniami Game Center. Twórca gry nie otrzymuje żadnych danych, które mogłyby Cię zidentyfikować.'],
       ['', 'Gra jest odpowiednia dla dzieci i nie zawiera linków zewnętrznych ani zakupów w aplikacji.']
     ]
   },
   en: {
-    name: 'Rézi the Squirrel',
+    name: 'Rézi the Squirrel: Forest Tales',
     sup: ['Got a question, found a bug or need some help? Write to us at {mail} and we’ll get back to you as soon as we can. Please let us know which device you play on (iPhone, iPad or Mac) and in which level the problem happened.'],
     plat: 'The game is available for iPhone, iPad and Mac (iOS, iPadOS and macOS 27 or later). No ads, no in-app purchases, no data collection.',
     priv: [
-      ['', '“Rézi the Squirrel” does not collect any personal data, store it on servers or share it with anyone. It contains no ads, analytics or tracking.'],
+      ['', '“Rézi the Squirrel: Forest Tales” does not collect any personal data, store it on servers or share it with anyone. It contains no ads, analytics or tracking.'],
       ['', 'Your game progress is saved on your device. If iCloud is turned on, the system syncs it across your devices through Apple iCloud; the developer has no access to this data.'],
       ['', 'If you are signed in to Game Center, the game sends achievements and level times to Apple Game Center, where they are shown to you and your friends according to your Game Center settings. The developer receives no data that could identify you.'],
       ['', 'The game is suitable for children and contains no external links or in-app purchases.']
     ]
   },
+  fr: {
+    name: 'Rézi l’écureuil : Contes de la forêt',
+    sup: ['Une question, un bug à signaler ou besoin d’aide ? Écrivez-nous à {mail}, nous vous répondrons dès que possible. Merci de préciser sur quel appareil vous jouez (iPhone, iPad ou Mac) et dans quel niveau le problème est apparu.'],
+    plat: 'Le jeu est disponible sur iPhone, iPad et Mac (iOS, iPadOS et macOS 27 ou version ultérieure). Sans publicité, sans achats intégrés, sans collecte de données.',
+    priv: [
+      ['', 'Le jeu « Rézi l’écureuil : Contes de la forêt » ne collecte aucune donnée personnelle, n’en stocke aucune sur des serveurs et n’en partage aucune. Il ne contient ni publicité, ni outil d’analyse, ni suivi.'],
+      ['', 'Votre progression est enregistrée sur votre appareil. Si iCloud est activé, le système la synchronise entre vos appareils via Apple iCloud ; le développeur n’a pas accès à ces données.'],
+      ['', 'Si vous êtes connecté à Game Center, le jeu envoie vos succès et vos temps par niveau à Apple Game Center, où ils sont visibles par vous et vos amis selon vos réglages Game Center. Le développeur ne reçoit aucune donnée permettant de vous identifier.'],
+      ['', 'Le jeu convient aux enfants et ne contient ni liens externes ni achats intégrés.']
+    ]
+  },
   'pt-BR': {
-    name: 'Esquilo Rézi na floresta',
+    name: 'Esquilo Rézi: Contos da floresta',
     sup: ['Tem alguma dúvida, encontrou um erro ou precisa de ajuda? Escreva para {mail} e responderemos o quanto antes. Por favor, conte em qual aparelho você joga (iPhone, iPad ou Mac) e em qual fase o problema aconteceu.'],
     plat: 'O jogo está disponível para iPhone, iPad e Mac (iOS, iPadOS e macOS 27 ou posterior). Sem anúncios, sem compras dentro do app e sem coleta de dados.',
     priv: [
-      ['', 'O jogo “Esquilo Rézi na floresta” não coleta, não armazena em servidores e não compartilha nenhum dado pessoal. Não tem anúncios, análises nem rastreamento.'],
+      ['', 'O jogo “Esquilo Rézi: Contos da floresta” não coleta, não armazena em servidores e não compartilha nenhum dado pessoal. Não tem anúncios, análises nem rastreamento.'],
       ['', 'Seu progresso fica salvo no seu aparelho. Se o iCloud estiver ativado, o sistema o sincroniza entre seus aparelhos pelo Apple iCloud; o desenvolvedor não tem acesso a esses dados.'],
       ['', 'Se você estiver conectado ao Game Center, o jogo envia conquistas e tempos das fases para o Apple Game Center, onde eles aparecem para você e seus amigos de acordo com as configurações do Game Center. O desenvolvedor não recebe nenhum dado que possa identificar você.'],
       ['', 'O jogo é adequado para crianças e não contém links externos nem compras dentro do app.']
@@ -94,7 +105,7 @@ rezi: {
 },
 
 zyraball: {
-  color: '#c22a62', icon: 'img/zyra-icon.jpg', page: 'index.html#zyraball',
+  color: '#c22a62', icon: 'img/zyra-icon.webp', page: 'index.html#zyraball',
   cs: {
     name: 'ZYRABALL: Výstup Svatyní',
     sup: ['Máte otázku, našli jste chybu nebo potřebujete poradit? Napište na {mail}.'],
@@ -312,6 +323,37 @@ zyraball: {
       ['Changes.', 'If this policy changes, you will find the current version on this page.']
     ]
   },
+  fr: {
+    name: 'ZYRABALL : Ascension du Sanctuaire',
+    sup: ['Une question, un bug à signaler ou besoin d’aide ? Écrivez à {mail}.'],
+    askP: 'Pour que je puisse vous aider rapidement, merci d’indiquer :',
+    ask: [
+      'votre appareil (iPhone ou iPad) et la version d’iOS / iPadOS',
+      'la version du jeu (elle figure tout en bas des Réglages du jeu)',
+      'où le problème est apparu (Ascension du Sanctuaire – salle et chambre, Salles classiques – salle et étape, Ascension du jour ou tutoriel) et ce qui se passait à ce moment-là'
+    ],
+    note: 'Si le jeu plante ou saccade, vous pouvez joindre un rapport de l’appareil : Réglages → Rapports de l’appareil → Partager le dernier.',
+    faq: [
+      ['J’ai acheté le jeu complet, mais il est verrouillé sur un nouvel appareil (ou après une réinstallation).', 'Ouvrez Réglages → Jeu complet → Restaurer les achats. Vous devez être connecté avec le compte Apple utilisé pour l’achat.'],
+      ['Vais-je perdre le jeu complet si j’efface ma progression ou le jeu ?', 'Non. Apple conserve l’achat sur votre compte Apple. Le jeu se débloque automatiquement ou via Réglages → Jeu complet → Restaurer les achats. Vous n’aurez jamais à payer une deuxième fois.'],
+      ['Ma famille peut-elle aussi profiter du jeu complet ?', 'Oui. L’achat est partagé grâce au Partage familial.'],
+      ['Mon enfant veut acheter le jeu complet.', 'Sur un compte enfant, l’achat peut attendre l’accord d’un parent (Demander à acheter). Une fois l’achat approuvé, le jeu se débloque automatiquement.'],
+      ['Ma progression est-elle transférée sur un autre appareil ?', 'Oui, via iCloud. Les deux appareils doivent être connectés au même compte Apple, avec iCloud activé pour le jeu. La progression se synchronise alors automatiquement. Si vous supprimez puis réinstallez le jeu, elle revient depuis iCloud.'],
+      ['Je n’apparais pas dans le classement ou je ne reçois pas mes succès.', 'Vérifiez que vous êtes connecté à Game Center dans les Réglages de l’appareil.'],
+      ['Je souhaite être remboursé.', 'Les remboursements sont gérés par Apple sur reportaproblem.apple.com.']
+    ],
+    plat: 'ZYRABALL fonctionne sur iPhone et iPad (iOS et iPadOS 27 ou version ultérieure). Vous pouvez essayer le jeu gratuitement et débloquer le jeu complet par un achat intégré unique. La progression se synchronise via iCloud, les scores et les succès sont enregistrés dans Game Center. Le jeu ne contient ni publicité, ni abonnement, ni collecte de données.',
+    privDate: 'En vigueur à compter du 24 novembre 2026',
+    priv: [
+      ['Aucune donnée personnelle.', 'Le développeur du jeu ne collecte aucune donnée personnelle, n’en stocke aucune sur ses propres serveurs et n’en partage aucune. Le jeu n’a ni compte ni connexion propres, ni publicité, ni outil d’analyse, ni suivi. En dehors des services Apple décrits ci-dessous, il n’utilise aucun service tiers.'],
+      ['Stockage sur l’appareil et dans iCloud.', 'La progression et les réglages du jeu sont enregistrés sur votre appareil. Si iCloud est activé, le jeu synchronise la progression via votre iCloud entre vos appareils utilisant le même compte Apple. Les données dans iCloud vous appartiennent et le développeur n’y a pas accès. Vous pouvez les supprimer dans les Réglages du jeu → Effacer toute la progression, y compris dans iCloud. Vous pouvez aussi gérer les données du jeu dans les réglages iCloud. Effacer la progression ou le jeu ne vous fait pas perdre le jeu complet acheté : Apple conserve l’achat sur votre compte Apple.'],
+      ['Game Center.', 'Si vous êtes connecté à Game Center, le jeu y envoie vos scores pour les classements (par exemple l’Ascension du jour) et les succès obtenus. Game Center est exploité par Apple selon sa propre politique de confidentialité. Dans les classements, les autres joueurs voient votre pseudo selon vos réglages Game Center. Le développeur ne reçoit ni votre nom, ni votre adresse e-mail, ni aucune autre donnée permettant de vous identifier. Game Center est facultatif et peut être désactivé dans les Réglages de l’appareil.'],
+      ['Achat intégré.', 'Le jeu complet se débloque par un achat unique sur l’App Store. Le paiement est traité par Apple selon sa propre politique de confidentialité. Le développeur ne voit ni vos données de paiement ni votre identité. Apple indique seulement au jeu que l’achat est valide.'],
+      ['Rapports de l’appareil.', 'Une fois par jour, iOS peut transmettre au jeu un résumé anonyme des performances, par exemple les saccades, la mémoire, la consommation d’énergie et les éventuels plantages (MetricKit). Ce résumé reste sur votre appareil et le jeu ne l’envoie nulle part. Il ne parvient au développeur que si vous l’envoyez vous-même (Réglages → Rapports de l’appareil). Si vous avez activé le partage des données d’analyse avec les développeurs d’apps dans les Réglages de votre iPhone ou iPad, Apple peut transmettre au développeur des rapports de plantage anonymes. Ce réglage est géré par Apple et vous pouvez le désactiver à tout moment.'],
+      ['Enfants.', 'Le jeu convient aux enfants. Il ne contient ni publicité ni liens vers des sites web. Les achats sur l’App Store et Game Center sont soumis au contrôle parental (Demander à acheter, Temps d’écran).'],
+      ['Modifications.', 'Si cette politique change, vous trouverez la version à jour sur cette page.']
+    ]
+  },
   'pt-BR': {
     name: 'ZYRABALL: Ascensão pelo Santuário',
     sup: ['Tem alguma dúvida, encontrou um erro ou precisa de ajuda? Escreva para {mail}.'],
@@ -367,6 +409,6 @@ zyraball: {
     $('privn').textContent = d.name;
     $('privd').hidden = !d.privDate; $('privd').textContent = d.privDate || '';
     $('priv').innerHTML = d.priv.map(([b,t]) => '<p>' + (b ? '<b>' + esc(b) + '</b> ' : '') + rich(t) + '</p>').join('');
-    document.title = d.name + ' · ' + document.querySelector('[data-i="nav_support"]').textContent + ' · Faltynek Games';
+    document.title = d.name + ' · ' + FG.t('sup_go') + ' · Faltynek Games';
   };
 })();

@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Podpora · Faltynek Games</title>
+<title data-tt="t_sup">Podpora her, časté otázky a kontakt · Faltynek Games</title>
 <meta name="description" content="Podpora her studia Faltynek Games – časté otázky, kontakt a zásady ochrany soukromí." data-md="md_sup">
-<link rel="canonical" href="https://faltynekgames.cz/podpora.html">
+<script>/* kanonická adresa podle jazyka v odkazu (?lang=) */
+{const L=['cs','sk','de','it','es','pl','en','pt-BR','fr'],q=(new URLSearchParams(location.search).get('lang')||'').toLowerCase(),m=L.find(x=>x.toLowerCase()===q),c=document.createElement('link');c.rel='canonical';c.href='https://faltynekgames.cz/podpora.html'+(m?'?lang='+m:'');document.head.appendChild(c);}</script>
 <link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html?lang=cs">
 <link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/podpora.html?lang=sk">
 <link rel="alternate" hreflang="de" href="https://faltynekgames.cz/podpora.html?lang=de">
@@ -14,6 +15,7 @@
 <link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/podpora.html?lang=pl">
 <link rel="alternate" hreflang="en" href="https://faltynekgames.cz/podpora.html?lang=en">
 <link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/podpora.html?lang=pt-BR">
+<link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/podpora.html?lang=fr">
 <link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Faltynek Games">
@@ -32,11 +34,13 @@
 <meta property="og:locale:alternate" content="pl_PL">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Podpora · Faltynek Games">
 <meta name="twitter:description" content="Časté otázky, kontakt a zásady ochrany soukromí ke hrám Faltynek Games.">
 <meta name="twitter:image" content="https://faltynekgames.cz/img/og/og-home.jpg">
 <meta name="twitter:image:alt" content="Faltynek Games – ikony her">
+<script type="application/ld+json" id="ld">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://faltynekgames.cz/#org", "name": "Faltynek Games", "url": "https://faltynekgames.cz/", "logo": {"@type": "ImageObject", "url": "https://faltynekgames.cz/img/brand/icon-512.png", "width": 512, "height": 512}, "email": "faltynekgames@icloud.com", "founder": {"@type": "Person", "name": "Vladimír Faltýnek"}}]}</script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="img/brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="img/brand/favicon-192.png">
@@ -44,6 +48,7 @@
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#13120f" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: calm, helpful, same system as the studio home page
@@ -177,14 +182,14 @@ footer:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;backg
 </head>
 <body>
 <header><div class="wrap hbar">
-  <a class="logo" href="index.html" aria-label="Faltynek Games"><picture><source srcset="img/brand/logo-light.png" media="(prefers-color-scheme: dark)"><img src="img/brand/logo.png" alt="Faltynek Games" width="148" height="50"></picture></a>
+  <a class="logo" href="index.html" aria-label="Faltynek Games"><picture><source srcset="img/brand/logo-light.webp" media="(prefers-color-scheme: dark)"><img src="img/brand/logo.webp" alt="Faltynek Games" width="148" height="50"></picture></a>
   <nav class="idx"><a href="index.html#top" data-i="all">Všechny hry</a><a href="index.html#studio" data-i="nav_studio">O studiu</a><span class="sep"></span><a href="podpora.html" class="on" aria-current="page" data-i="nav_support">Podpora</a></nav>
   <button class="lbtn" type="button" id="lopen"><span data-cur-flag></span><b data-cur-name>Čeština</b></button>
 </div></header>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="lt"><div class="sbox"><button class="close" type="button" id="lclose" aria-label="×">×</button><h2 class="disp" id="lt" data-i="lang">Jazyk</h2><div class="sgrid" data-langs></div></div></div>
 
 <main>
-<section class="hero"><div class="wrap htop"><div class="deco" aria-hidden="true"><span class="blob o"></span><span class="blob p"></span><span class="blob s"></span><div class="fic" data-m="1" style="--s:92px;--r:8deg;right:22%;top:130px;--d:1s"><img src="img/rezi-icon.jpg" alt=""></div><div class="fic" data-m="2" style="--s:80px;--r:-10deg;right:2%;top:190px;--d:2s"><img src="img/zyra-icon.jpg" alt=""></div><div class="fic" data-m="3" style="--s:84px;--r:-8deg;right:34%;top:15px;--d:0.5s"><img src="img/drift-icon.jpg" alt=""></div><div class="fic" data-m="4" style="--s:70px;--r:10deg;right:13%;top:265px;--d:1.6s"><img src="img/wick-icon.jpg" alt=""></div><div class="fic" data-m="5" style="--s:76px;--r:6deg;right:33%;top:225px;--d:2.4s"><img src="img/sept-icon.jpg" alt=""></div><svg class="spk hide-m" style="--s:28px;--c:#ff6f9c;right:27%;top:-20px;--d:0s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><svg class="spk hide-m" style="--s:20px;--c:#4aa8ee;right:24%;top:300px;--d:1.4s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg></div>
+<section class="hero"><div class="wrap htop"><div class="deco" aria-hidden="true"><span class="blob o"></span><span class="blob p"></span><span class="blob s"></span><div class="fic" data-m="1" style="--s:92px;--r:8deg;right:22%;top:130px;--d:1s"><img src="img/rezi-icon.webp" alt=""></div><div class="fic" data-m="2" style="--s:80px;--r:-10deg;right:2%;top:190px;--d:2s"><img src="img/zyra-icon.webp" alt=""></div><div class="fic" data-m="3" style="--s:84px;--r:-8deg;right:34%;top:15px;--d:0.5s"><img src="img/drift-icon.webp" alt=""></div><div class="fic" data-m="4" style="--s:70px;--r:10deg;right:13%;top:265px;--d:1.6s"><img src="img/wick-icon.webp" alt=""></div><div class="fic" data-m="5" style="--s:76px;--r:6deg;right:33%;top:225px;--d:2.4s"><img src="img/sept-icon.webp" alt=""></div><svg class="spk hide-m" style="--s:28px;--c:#ff6f9c;right:27%;top:-20px;--d:0s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><svg class="spk hide-m" style="--s:20px;--c:#4aa8ee;right:24%;top:300px;--d:1.4s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg></div>
   <span class="kick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 0 1 5 .9c0 1.8-2.5 2.2-2.5 3.9"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/></svg><span data-i="nav_support">Podpora</span></span>
   <h1 class="disp" data-i="sup_t">Jak vám můžeme pomoct?</h1>
   <p class="lead-bar" data-i="sup_p">Vyberte hru a najdete u ní odpovědi na časté otázky, kontakt i zásady ochrany soukromí.</p>
@@ -192,11 +197,11 @@ footer:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;backg
 
 <div class="wrap">
   <div class="field"><div class="games">
-    <a class="g" href="podpora-rezi.html" style="--c:#e8772a"><div class="ic"><img src="img/rezi-icon.jpg" alt=""></div><b>Rézi</b><i data-i="rezi_g">Pohádková lesní plošinovka</i><span class="st"><span data-i="sup_go">Podpora a soukromí</span><svg viewBox="0 0 16 16"><path d="M5 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></span></a>
-    <a class="g" href="podpora-zyraball.html" style="--c:#c22a62"><div class="ic"><img src="img/zyra-icon.jpg" alt=""></div><b>Zyraball</b><i data-i="zyra_g">Krystalová arkáda</i><span class="st"><span data-i="sup_go">Podpora a soukromí</span><svg viewBox="0 0 16 16"><path d="M5 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></span></a>
-    <div class="g off" style="--c:#2b86c9" aria-disabled="true"><div class="ic"><img src="img/drift-icon.jpg" alt=""></div><b>Driftholm</b><i data-i="drift_g">Budování a obrana ostrovů</i><span class="st" data-i="sup_wait">Podporu připravujeme</span></div>
-    <div class="g off" style="--c:#151a30" aria-disabled="true"><div class="ic"><img src="img/wick-icon.jpg" alt=""></div><b>Wickstorm</b><i data-i="wick_g">Noční akce ve světle lamp</i><span class="st" data-i="sup_wait">Podporu připravujeme</span></div>
-    <div class="g off" style="--c:#16493d" aria-disabled="true"><div class="ic"><img src="img/sept-icon.jpg" alt=""></div><b>Septarium</b><i data-i="sept_g">Izometrická logická hra</i><span class="st" data-i="sup_wait">Podporu připravujeme</span></div>
+    <a class="g" href="podpora-rezi.html" style="--c:#e8772a"><div class="ic"><img src="img/rezi-icon.webp" alt=""></div><b>Rézi</b><i data-i="rezi_g">Pohádková lesní plošinovka</i><span class="st"><span data-i="sup_go">Podpora a soukromí</span><svg viewBox="0 0 16 16"><path d="M5 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></span></a>
+    <a class="g" href="podpora-zyraball.html" style="--c:#c22a62"><div class="ic"><img src="img/zyra-icon.webp" alt=""></div><b>Zyraball</b><i data-i="zyra_g">Krystalová arkáda</i><span class="st"><span data-i="sup_go">Podpora a soukromí</span><svg viewBox="0 0 16 16"><path d="M5 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></span></a>
+    <div class="g off" style="--c:#2b86c9" aria-disabled="true"><div class="ic"><img src="img/drift-icon.webp" alt=""></div><b>Driftholm</b><i data-i="drift_g">Budování a obrana ostrovů</i><span class="st" data-i="sup_wait">Podporu připravujeme</span></div>
+    <div class="g off" style="--c:#151a30" aria-disabled="true"><div class="ic"><img src="img/wick-icon.webp" alt=""></div><b>Wickstorm</b><i data-i="wick_g">Noční akce ve světle lamp</i><span class="st" data-i="sup_wait">Podporu připravujeme</span></div>
+    <div class="g off" style="--c:#16493d" aria-disabled="true"><div class="ic"><img src="img/sept-icon.webp" alt=""></div><b>Septarium</b><i data-i="sept_g">Izometrická logická hra</i><span class="st" data-i="sup_wait">Podporu připravujeme</span></div>
   </div></div>
 
   <div class="more">
@@ -207,9 +212,8 @@ footer:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;backg
 </div>
 </main>
 
-<footer><div class="wrap fg"><span><img class="flogo" src="img/brand/logo-light.png" alt="Faltynek Games" width="118" height="40" loading="lazy">© 2026 Faltynek Games · <a href="index.html">faltynekgames.cz</a><br><span data-i="tm"></span></span><div class="fl" data-langs></div></div></footer>
+<footer><div class="wrap fg"><span><img class="flogo" src="img/brand/logo-light.webp" alt="Faltynek Games" width="118" height="40" loading="lazy">© 2026 Faltynek Games · <a href="index.html">faltynekgames.cz</a><br><span data-i="tm"></span></span><div class="fl" data-langs></div></div></footer>
 
-<script>document.addEventListener('fg-lang',()=>{document.title=document.querySelector('[data-i="nav_support"]').textContent+' · Faltynek Games';});</script>
 <script src="fx.js"></script>
 <script src="menu.js"></script>
 <script src="i18n.js"></script>
