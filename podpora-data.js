@@ -410,7 +410,7 @@ sudoku: {
       ['Žádné osobní údaje.', 'Hra Sudoku Žalud neshromažďuje žádné osobní údaje, nic neodesílá na servery a s nikým nic nesdílí. Nemá účty ani přihlášení, reklamy, analytiku ani sledování a nepoužívá žádné služby třetích stran.'],
       ['Uložení v zařízení.', 'Rozehrané hry, statistiky a nastavení se ukládají jen ve vašem zařízení. Při aktualizaci hry zůstanou zachované. Když aplikaci smažete, smažou se s ní.'],
       ['Bez internetu.', 'Hra funguje celá offline a k internetu se nepřipojuje.'],
-      ['Děti.', 'Hra je vhodná pro děti. Nemá reklamy, nákupy v aplikaci ani odkazy ven.'],
+      ['Děti.', 'Hra je vhodná pro děti. Nemá reklamy ani nákupy v aplikaci. Jediný odkaz ve hře vede na náš web faltynekgames.cz.'],
       ['Změny.', 'Pokud se tyto zásady změní, aktuální znění najdete na této stránce.']
     ]
   },
@@ -435,7 +435,7 @@ sudoku: {
       ['Žiadne osobné údaje.', 'Hra Sudoku Žaluď nezhromažďuje žiadne osobné údaje, nič neodosiela na servery a s nikým nič nezdieľa. Nemá účty ani prihlásenie, reklamy, analytiku ani sledovanie a nepoužíva žiadne služby tretích strán.'],
       ['Uloženie v zariadení.', 'Rozohrané hry, štatistiky a nastavenia sa ukladajú len vo vašom zariadení. Pri aktualizácii hry zostanú zachované. Keď aplikáciu zmažete, zmažú sa s ňou.'],
       ['Bez internetu.', 'Hra funguje celá offline a na internet sa nepripája.'],
-      ['Deti.', 'Hra je vhodná pre deti. Nemá reklamy, nákupy v aplikácii ani odkazy von.'],
+      ['Deti.', 'Hra je vhodná pre deti. Nemá reklamy ani nákupy v aplikácii. Jediný odkaz v hre vedie na náš web faltynekgames.cz.'],
       ['Zmeny.', 'Ak sa tieto zásady zmenia, aktuálne znenie nájdete na tejto stránke.']
     ]
   },
@@ -460,7 +460,7 @@ sudoku: {
       ['Keine personenbezogenen Daten.', 'Sudoku Eichel erhebt keine personenbezogenen Daten, sendet nichts an Server und gibt nichts an Dritte weiter. Es gibt keine Konten oder Anmeldung, keine Werbung, keine Analyse und kein Tracking, und es werden keine Dienste von Drittanbietern genutzt.'],
       ['Speicherung auf dem Gerät.', 'Laufende Spiele, Statistiken und Einstellungen werden nur auf deinem Gerät gespeichert. Bei einem Update bleiben sie erhalten. Wenn du die App löschst, werden sie mit gelöscht.'],
       ['Ohne Internet.', 'Das Spiel funktioniert vollständig offline und stellt keine Internetverbindung her.'],
-      ['Kinder.', 'Das Spiel ist für Kinder geeignet. Es enthält keine Werbung, keine In-App-Käufe und keine Links nach außen.'],
+      ['Kinder.', 'Das Spiel ist für Kinder geeignet. Es enthält keine Werbung und keine In-App-Käufe. Der einzige Link im Spiel führt zu unserer Website faltynekgames.cz.'],
       ['Änderungen.', 'Falls sich diese Datenschutzerklärung ändert, findest du die aktuelle Fassung auf dieser Seite.']
     ]
   },
@@ -485,7 +485,7 @@ sudoku: {
       ['Nessun dato personale.', 'Sudoku Ghianda non raccoglie dati personali, non invia nulla a server e non condivide nulla con nessuno. Non ha account né login, pubblicità, analisi o tracciamento e non usa servizi di terze parti.'],
       ['Salvataggio sul dispositivo.', 'Partite in corso, statistiche e impostazioni vengono salvate solo sul tuo dispositivo. Con gli aggiornamenti restano intatte. Se elimini l’app, vengono eliminate insieme a lei.'],
       ['Senza internet.', 'Il gioco funziona completamente offline e non si collega a internet.'],
-      ['Bambini.', 'Il gioco è adatto ai bambini. Non contiene pubblicità, acquisti in-app né link esterni.'],
+      ['Bambini.', 'Il gioco è adatto ai bambini. Non contiene pubblicità né acquisti in-app. L’unico link nel gioco porta al nostro sito faltynekgames.cz.'],
       ['Modifiche.', 'Se questa informativa cambia, troverai la versione aggiornata in questa pagina.']
     ]
   },
@@ -510,7 +510,7 @@ sudoku: {
       ['Ningún dato personal.', 'Sudoku Bellota no recopila datos personales, no envía nada a ningún servidor y no comparte nada con nadie. No tiene cuentas ni inicio de sesión, anuncios, analíticas ni seguimiento, y no usa servicios de terceros.'],
       ['Almacenamiento en el dispositivo.', 'Las partidas en curso, las estadísticas y los ajustes se guardan solo en tu dispositivo. Se conservan al actualizar el juego. Si borras la app, se borran con ella.'],
       ['Sin internet.', 'El juego funciona totalmente sin conexión y no se conecta a internet.'],
-      ['Niños.', 'El juego es apto para niños. No tiene anuncios, compras dentro de la app ni enlaces externos.'],
+      ['Niños.', 'El juego es apto para niños. No tiene anuncios ni compras dentro de la app. El único enlace del juego lleva a nuestra web faltynekgames.cz.'],
       ['Cambios.', 'Si esta política cambia, encontrarás la versión actual en esta página.']
     ]
   },
@@ -535,7 +535,7 @@ sudoku: {
       ['Żadnych danych osobowych.', 'Sudoku Żołądź nie zbiera żadnych danych osobowych, niczego nie wysyła na serwery i niczego nikomu nie udostępnia. Nie ma kont ani logowania, reklam, analityki ani śledzenia i nie korzysta z usług stron trzecich.'],
       ['Zapis na urządzeniu.', 'Rozpoczęte gry, statystyki i ustawienia są zapisywane tylko na twoim urządzeniu. Po aktualizacji gry zostają zachowane. Gdy usuniesz aplikację, zostaną usunięte razem z nią.'],
       ['Bez internetu.', 'Gra działa całkowicie offline i nie łączy się z internetem.'],
-      ['Dzieci.', 'Gra jest odpowiednia dla dzieci. Nie zawiera reklam, zakupów w aplikacji ani linków zewnętrznych.'],
+      ['Dzieci.', 'Gra jest odpowiednia dla dzieci. Nie zawiera reklam ani zakupów w aplikacji. Jedyny link w grze prowadzi do naszej strony faltynekgames.cz.'],
       ['Zmiany.', 'Jeśli ta polityka się zmieni, aktualną wersję znajdziesz na tej stronie.']
     ]
   },
@@ -560,7 +560,7 @@ sudoku: {
       ['No personal data.', 'Sudoku Acorn does not collect any personal data, sends nothing to any server and shares nothing with anyone. It has no accounts or sign-in, no ads, no analytics and no tracking, and it uses no third-party services.'],
       ['Stored on your device.', 'Games in progress, statistics and settings are stored only on your device. They’re kept when the game updates. If you delete the app, they’re deleted along with it.'],
       ['No internet.', 'The game works fully offline and never connects to the internet.'],
-      ['Children.', 'The game is suitable for children. It has no ads, no in-app purchases and no external links.'],
+      ['Children.', 'The game is suitable for children. It has no ads and no in-app purchases. The only link in the game leads to our website, faltynekgames.cz.'],
       ['Changes.', 'If this policy changes, you’ll find the current version on this page.']
     ]
   },
@@ -585,7 +585,7 @@ sudoku: {
       ['Aucune donnée personnelle.', 'Sudoku Gland ne collecte aucune donnée personnelle, n’envoie rien à aucun serveur et ne partage rien avec personne. Il n’a ni compte ni connexion, ni publicité, ni outils d’analyse, ni suivi, et n’utilise aucun service tiers.'],
       ['Enregistrement sur l’appareil.', 'Les parties en cours, les statistiques et les réglages sont enregistrés uniquement sur votre appareil. Ils sont conservés lors des mises à jour. Si vous supprimez l’app, ils sont supprimés avec elle.'],
       ['Sans Internet.', 'Le jeu fonctionne entièrement hors ligne et ne se connecte jamais à Internet.'],
-      ['Enfants.', 'Le jeu convient aux enfants. Il ne contient ni publicité, ni achats intégrés, ni liens externes.'],
+      ['Enfants.', 'Le jeu convient aux enfants. Il ne contient ni publicité ni achats intégrés. Le seul lien du jeu mène à notre site faltynekgames.cz.'],
       ['Modifications.', 'Si cette politique change, vous trouverez la version à jour sur cette page.']
     ]
   },
@@ -610,7 +610,7 @@ sudoku: {
       ['Nenhum dado pessoal.', 'O Sudoku Bolota não coleta nenhum dado pessoal, não envia nada para servidores e não compartilha nada com ninguém. Não tem contas nem login, anúncios, análises ou rastreamento e não usa serviços de terceiros.'],
       ['Armazenamento no aparelho.', 'Jogos em andamento, estatísticas e ajustes ficam salvos só no seu aparelho. Eles continuam salvos quando o jogo é atualizado. Se você apagar o app, eles são apagados junto.'],
       ['Sem internet.', 'O jogo funciona totalmente offline e não se conecta à internet.'],
-      ['Crianças.', 'O jogo é adequado para crianças. Não tem anúncios, compras no app nem links externos.'],
+      ['Crianças.', 'O jogo é adequado para crianças. Não tem anúncios nem compras no app. O único link do jogo leva ao nosso site faltynekgames.cz.'],
       ['Alterações.', 'Se esta política mudar, você encontrará a versão atual nesta página.']
     ]
   }
