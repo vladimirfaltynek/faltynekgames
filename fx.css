@@ -185,3 +185,16 @@
 .iph.port .iph-frame{border-radius:15cqi}
 .iph.port .iph-scr{border-radius:calc(15cqi - var(--fw))}
 .iph.port .iph-isl{left:50%;top:2.4cqi;width:30%;height:8.4cqi;aspect-ratio:auto;translate:-50% 0}
+
+/* tlačítko „Připravujeme“ místo odznaku App Store (vymění ho fx.js, až bude hra venku) */
+.asb.soon{cursor:default;box-shadow:inset 0 0 0 1.5px #ffffff55,0 18px 34px -16px #000b}
+.asb.soon:hover{transform:none;box-shadow:inset 0 0 0 1.5px #ffffff55,0 18px 34px -16px #000b}
+.asb.soon svg{margin-top:0}
+.asb.soon b{font-size:21px}
+
+/* jazykové verze: přepínač jazyků jsou odkazy na statické stránky (/de/, /en/ …) */
+a.lng{text-decoration:none;color:inherit}
+.sgrid a.lng{color:var(--ink)}
+.sgrid .lng[aria-current=true]{border-color:var(--ink)}
+.fl .lng[aria-current=true]{background:#ffffff22}
+.mfoot .lng[aria-current=true]{background:#ffffff26}

@@ -105,7 +105,7 @@ rezi: {
 },
 
 zyraball: {
-  color: '#c22a62', icon: 'img/zyra-icon.webp', page: 'index.html#zyraball',
+  color: '#c22a62', icon: 'img/zyra-icon.webp', page: 'zyraball.html',
   cs: {
     name: 'ZYRABALL: Výstup Svatyní',
     sup: ['Máte otázku, našli jste chybu nebo potřebujete poradit? Napište na {mail}.'],
@@ -138,7 +138,7 @@ zyraball: {
     ]
   },
   sk: {
-    name: 'ZYRABALL: Výstup Svätyňou',
+    name: 'ZYRABALL: Výstup Svätyňami',
     sup: ['Máte otázku, našli ste chybu alebo potrebujete poradiť? Napíšte na {mail}.'],
     askP: 'Aby som vám mohol rýchlo pomôcť, uveďte, prosím:',
     ask: [
@@ -169,7 +169,7 @@ zyraball: {
     ]
   },
   de: {
-    name: 'ZYRABALL: Aufstieg durchs Heiligtum',
+    name: 'ZYRABALL: Der Aufstieg',
     sup: ['Du hast eine Frage, einen Fehler entdeckt oder brauchst Hilfe? Schreib an {mail}.'],
     askP: 'Damit ich dir schnell helfen kann, gib bitte Folgendes an:',
     ask: [
@@ -200,7 +200,7 @@ zyraball: {
     ]
   },
   it: {
-    name: 'ZYRABALL: Ascesa nel Santuario',
+    name: 'ZYRABALL: Ascesa del Santuario',
     sup: ['Hai una domanda, hai trovato un errore o ti serve un consiglio? Scrivi a {mail}.'],
     askP: 'Per aiutarti più in fretta, indica per favore:',
     ask: [
@@ -231,7 +231,7 @@ zyraball: {
     ]
   },
   es: {
-    name: 'ZYRABALL: Ascenso por el Santuario',
+    name: 'ZYRABALL: El Ascenso',
     sup: ['¿Tienes una pregunta, has encontrado un error o necesitas ayuda? Escribe a {mail}.'],
     askP: 'Para poder ayudarte rápido, indícanos, por favor:',
     ask: [
@@ -262,7 +262,7 @@ zyraball: {
     ]
   },
   pl: {
-    name: 'ZYRABALL: Wspinaczka przez Sanktuarium',
+    name: 'ZYRABALL: Wspinaczka',
     sup: ['Masz pytanie, coś nie działa albo potrzebujesz porady? Napisz na {mail}.'],
     askP: 'Żebym mógł szybko pomóc, podaj, proszę:',
     ask: [
@@ -293,7 +293,7 @@ zyraball: {
     ]
   },
   en: {
-    name: 'ZYRABALL: Sanctuary Ascent',
+    name: 'ZYRABALL: Sanctum Ascent',
     sup: ['Got a question, found a bug or need some help? Write to {mail}.'],
     askP: 'So I can help you quickly, please include:',
     ask: [
@@ -324,7 +324,7 @@ zyraball: {
     ]
   },
   fr: {
-    name: 'ZYRABALL : Ascension du Sanctuaire',
+    name: 'ZYRABALL : L’Ascension',
     sup: ['Une question, un bug à signaler ou besoin d’aide ? Écrivez à {mail}.'],
     askP: 'Pour que je puisse vous aider rapidement, merci d’indiquer :',
     ask: [
@@ -355,7 +355,7 @@ zyraball: {
     ]
   },
   'pt-BR': {
-    name: 'ZYRABALL: Ascensão pelo Santuário',
+    name: 'ZYRABALL: A Ascensão',
     sup: ['Tem alguma dúvida, encontrou um erro ou precisa de ajuda? Escreva para {mail}.'],
     askP: 'Para eu poder ajudar rapidinho, informe, por favor:',
     ask: [
@@ -385,10 +385,239 @@ zyraball: {
       ['Alterações.', 'Se esta política mudar, você encontrará a versão atual nesta página.']
     ]
   }
+},
+
+sudoku: {
+  color: '#2f7a3e', icon: 'img/sudoku-icon.webp', page: 'sudoku-zalud.html',
+  cs: {
+    name: 'Sudoku Žalud',
+    sup: ['Děkujeme, že hrajete Sudoku Žalud! Pokud máte otázku, našli jste chybu nebo máte nápad na vylepšení, napište nám na {mail}. Odpovídáme obvykle do několika dnů.'],
+    askP: 'Do zprávy prosím uveďte:',
+    ask: ['model zařízení (např. iPhone 17)', 'verzi iOS nebo iPadOS', 'stručný popis problému'],
+    note: 'Snímek obrazovky hodně pomůže.',
+    faq: [
+      ['Je hra opravdu zdarma?', 'Ano. Hra neobsahuje žádné reklamy ani nákupy v aplikaci a nikdy po vás nebude nic chtít zaplatit.'],
+      ['Potřebuji účet nebo připojení k internetu?', 'Ne. Hra funguje celá offline a žádný účet nepotřebuje.'],
+      ['Sbíráte o mně nějaká data?', 'Ne. Hra neodesílá žádná data. Rozehrané hry a statistiky jsou uložené jen ve vašem zařízení.'],
+      ['Ztratím při aktualizaci rozehranou hru nebo statistiky?', 'Ne, při aktualizaci zůstanou zachované. Pokud ale aplikaci smažete, smažou se s ní.'],
+      ['Co je denní sudoku?', 'Každý den je připravená nová hádanka, stejná pro všechny hráče. Nová se objeví o půlnoci.'],
+      ['Jak fungují poznámky?', 'Zapněte tlačítko s tužkou a čísla se budou do políčka zapisovat jako malé poznámky.'],
+      ['Pro jaká zařízení je hra?', 'Pro iPhone a iPad.']
+    ],
+    plat: 'Sudoku Žalud je pro iPhone a iPad (iOS a iPadOS 27 nebo novější). Hra je úplně zdarma, bez reklam, bez nákupů v aplikaci, bez účtu a bez sběru dat. Funguje celá offline.',
+    privDate: 'Platné od 17. prosince 2026',
+    priv: [
+      ['Žádné osobní údaje.', 'Hra Sudoku Žalud neshromažďuje žádné osobní údaje, nic neodesílá na servery a s nikým nic nesdílí. Nemá účty ani přihlášení, reklamy, analytiku ani sledování a nepoužívá žádné služby třetích stran.'],
+      ['Uložení v zařízení.', 'Rozehrané hry, statistiky a nastavení se ukládají jen ve vašem zařízení. Při aktualizaci hry zůstanou zachované. Když aplikaci smažete, smažou se s ní.'],
+      ['Bez internetu.', 'Hra funguje celá offline a k internetu se nepřipojuje.'],
+      ['Děti.', 'Hra je vhodná pro děti. Nemá reklamy, nákupy v aplikaci ani odkazy ven.'],
+      ['Změny.', 'Pokud se tyto zásady změní, aktuální znění najdete na této stránce.']
+    ]
+  },
+  sk: {
+    name: 'Sudoku Žaluď',
+    sup: ['Ďakujeme, že hráte Sudoku Žaluď! Ak máte otázku, našli ste chybu alebo máte nápad na vylepšenie, napíšte nám na {mail}. Odpovedáme zvyčajne do niekoľkých dní.'],
+    askP: 'Do správy, prosím, uveďte:',
+    ask: ['model zariadenia (napr. iPhone 17)', 'verziu iOS alebo iPadOS', 'stručný opis problému'],
+    note: 'Snímka obrazovky veľmi pomôže.',
+    faq: [
+      ['Je hra naozaj zadarmo?', 'Áno. Hra neobsahuje žiadne reklamy ani nákupy v aplikácii a nikdy od vás nebude nič chcieť zaplatiť.'],
+      ['Potrebujem účet alebo pripojenie na internet?', 'Nie. Hra funguje celá offline a žiadny účet nepotrebuje.'],
+      ['Zbierate o mne nejaké údaje?', 'Nie. Hra neodosiela žiadne údaje. Rozohrané hry a štatistiky sú uložené len vo vašom zariadení.'],
+      ['Stratím pri aktualizácii rozohranú hru alebo štatistiky?', 'Nie, pri aktualizácii zostanú zachované. Ak však aplikáciu zmažete, zmažú sa s ňou.'],
+      ['Čo je denné sudoku?', 'Každý deň je pripravená nová hádanka, rovnaká pre všetkých hráčov. Nová sa objaví o polnoci.'],
+      ['Ako fungujú poznámky?', 'Zapnite tlačidlo s ceruzkou a čísla sa budú do políčka zapisovať ako malé poznámky.'],
+      ['Pre aké zariadenia je hra?', 'Pre iPhone a iPad.']
+    ],
+    plat: 'Sudoku Žaluď je pre iPhone a iPad (iOS a iPadOS 27 alebo novší). Hra je úplne zadarmo, bez reklám, bez nákupov v aplikácii, bez účtu a bez zberu údajov. Funguje celá offline.',
+    privDate: 'Platné od 17. decembra 2026',
+    priv: [
+      ['Žiadne osobné údaje.', 'Hra Sudoku Žaluď nezhromažďuje žiadne osobné údaje, nič neodosiela na servery a s nikým nič nezdieľa. Nemá účty ani prihlásenie, reklamy, analytiku ani sledovanie a nepoužíva žiadne služby tretích strán.'],
+      ['Uloženie v zariadení.', 'Rozohrané hry, štatistiky a nastavenia sa ukladajú len vo vašom zariadení. Pri aktualizácii hry zostanú zachované. Keď aplikáciu zmažete, zmažú sa s ňou.'],
+      ['Bez internetu.', 'Hra funguje celá offline a na internet sa nepripája.'],
+      ['Deti.', 'Hra je vhodná pre deti. Nemá reklamy, nákupy v aplikácii ani odkazy von.'],
+      ['Zmeny.', 'Ak sa tieto zásady zmenia, aktuálne znenie nájdete na tejto stránke.']
+    ]
+  },
+  de: {
+    name: 'Sudoku Eichel',
+    sup: ['Danke, dass du Sudoku Eichel spielst! Wenn du eine Frage hast, einen Fehler gefunden hast oder eine Idee zur Verbesserung, schreib uns an {mail}. Wir antworten meist innerhalb weniger Tage.'],
+    askP: 'Bitte gib in deiner Nachricht an:',
+    ask: ['das Gerätemodell (z. B. iPhone 17)', 'die iOS- oder iPadOS-Version', 'eine kurze Beschreibung des Problems'],
+    note: 'Ein Screenshot hilft sehr.',
+    faq: [
+      ['Ist das Spiel wirklich kostenlos?', 'Ja. Das Spiel enthält weder Werbung noch In-App-Käufe und wird nie Geld von dir verlangen.'],
+      ['Brauche ich ein Konto oder eine Internetverbindung?', 'Nein. Das Spiel funktioniert komplett offline und braucht kein Konto.'],
+      ['Sammelt ihr Daten über mich?', 'Nein. Das Spiel sendet keine Daten. Laufende Spiele und Statistiken werden nur auf deinem Gerät gespeichert.'],
+      ['Verliere ich bei einem Update mein laufendes Spiel oder meine Statistik?', 'Nein, bei einem Update bleibt alles erhalten. Wenn du die App aber löschst, wird beides mit gelöscht.'],
+      ['Was ist das Tägliche Sudoku?', 'Jeden Tag gibt es ein neues Rätsel, für alle Spieler dasselbe. Das nächste erscheint um Mitternacht.'],
+      ['Wie funktionieren Notizen?', 'Aktiviere die Taste mit dem Bleistift, dann werden Zahlen als kleine Notizen ins Feld eingetragen.'],
+      ['Für welche Geräte ist das Spiel?', 'Für iPhone und iPad.']
+    ],
+    plat: 'Sudoku Eichel gibt es für iPhone und iPad (iOS und iPadOS 27 oder neuer). Das Spiel ist komplett kostenlos, ohne Werbung, ohne In-App-Käufe, ohne Konto und ohne Datensammlung. Es funktioniert vollständig offline.',
+    privDate: 'Gültig ab 17. Dezember 2026',
+    priv: [
+      ['Keine personenbezogenen Daten.', 'Sudoku Eichel erhebt keine personenbezogenen Daten, sendet nichts an Server und gibt nichts an Dritte weiter. Es gibt keine Konten oder Anmeldung, keine Werbung, keine Analyse und kein Tracking, und es werden keine Dienste von Drittanbietern genutzt.'],
+      ['Speicherung auf dem Gerät.', 'Laufende Spiele, Statistiken und Einstellungen werden nur auf deinem Gerät gespeichert. Bei einem Update bleiben sie erhalten. Wenn du die App löschst, werden sie mit gelöscht.'],
+      ['Ohne Internet.', 'Das Spiel funktioniert vollständig offline und stellt keine Internetverbindung her.'],
+      ['Kinder.', 'Das Spiel ist für Kinder geeignet. Es enthält keine Werbung, keine In-App-Käufe und keine Links nach außen.'],
+      ['Änderungen.', 'Falls sich diese Datenschutzerklärung ändert, findest du die aktuelle Fassung auf dieser Seite.']
+    ]
+  },
+  it: {
+    name: 'Sudoku Ghianda',
+    sup: ['Grazie per giocare a Sudoku Ghianda! Se hai una domanda, hai trovato un errore o hai un’idea per migliorare il gioco, scrivici a {mail}. Di solito rispondiamo entro pochi giorni.'],
+    askP: 'Nel messaggio indica per favore:',
+    ask: ['il modello del dispositivo (ad es. iPhone 17)', 'la versione di iOS o iPadOS', 'una breve descrizione del problema'],
+    note: 'Uno screenshot aiuta moltissimo.',
+    faq: [
+      ['Il gioco è davvero gratis?', 'Sì. Il gioco non contiene pubblicità né acquisti in-app e non ti chiederà mai di pagare.'],
+      ['Mi servono un account o una connessione a internet?', 'No. Il gioco funziona completamente offline e non richiede alcun account.'],
+      ['Raccogliete dati su di me?', 'No. Il gioco non invia alcun dato. Le partite in corso e le statistiche restano solo sul tuo dispositivo.'],
+      ['Con un aggiornamento perdo la partita in corso o le statistiche?', 'No, con l’aggiornamento restano intatte. Se però elimini l’app, vengono eliminate insieme a lei.'],
+      ['Cos’è il Sudoku del giorno?', 'Ogni giorno c’è un nuovo schema, uguale per tutti i giocatori. Il prossimo compare a mezzanotte.'],
+      ['Come funzionano le note?', 'Attiva il pulsante con la matita e i numeri verranno inseriti nella casella come piccole note.'],
+      ['Per quali dispositivi è il gioco?', 'Per iPhone e iPad.']
+    ],
+    plat: 'Sudoku Ghianda è per iPhone e iPad (iOS e iPadOS 27 o successivi). Il gioco è completamente gratis, senza pubblicità, senza acquisti in-app, senza account e senza raccolta di dati. Funziona completamente offline.',
+    privDate: 'In vigore dal 17 dicembre 2026',
+    priv: [
+      ['Nessun dato personale.', 'Sudoku Ghianda non raccoglie dati personali, non invia nulla a server e non condivide nulla con nessuno. Non ha account né login, pubblicità, analisi o tracciamento e non usa servizi di terze parti.'],
+      ['Salvataggio sul dispositivo.', 'Partite in corso, statistiche e impostazioni vengono salvate solo sul tuo dispositivo. Con gli aggiornamenti restano intatte. Se elimini l’app, vengono eliminate insieme a lei.'],
+      ['Senza internet.', 'Il gioco funziona completamente offline e non si collega a internet.'],
+      ['Bambini.', 'Il gioco è adatto ai bambini. Non contiene pubblicità, acquisti in-app né link esterni.'],
+      ['Modifiche.', 'Se questa informativa cambia, troverai la versione aggiornata in questa pagina.']
+    ]
+  },
+  es: {
+    name: 'Sudoku Bellota',
+    sup: ['¡Gracias por jugar a Sudoku Bellota! Si tienes una pregunta, has encontrado un error o tienes una idea para mejorarlo, escríbenos a {mail}. Solemos responder en pocos días.'],
+    askP: 'En tu mensaje, indica por favor:',
+    ask: ['el modelo del dispositivo (p. ej., iPhone 17)', 'la versión de iOS o iPadOS', 'una breve descripción del problema'],
+    note: 'Una captura de pantalla ayuda mucho.',
+    faq: [
+      ['¿El juego es realmente gratis?', 'Sí. El juego no tiene anuncios ni compras dentro de la app y nunca te pedirá que pagues nada.'],
+      ['¿Necesito una cuenta o conexión a internet?', 'No. El juego funciona totalmente sin conexión y no necesita ninguna cuenta.'],
+      ['¿Recopiláis datos sobre mí?', 'No. El juego no envía ningún dato. Las partidas en curso y las estadísticas se guardan solo en tu dispositivo.'],
+      ['¿Perderé la partida en curso o las estadísticas al actualizar?', 'No, se conservan al actualizar. Pero si borras la app, se borran con ella.'],
+      ['¿Qué es el sudoku diario?', 'Cada día hay un tablero nuevo, el mismo para todos los jugadores. El siguiente aparece a medianoche.'],
+      ['¿Cómo funcionan las notas?', 'Activa el botón del lápiz y los números se escribirán en la casilla como notas pequeñas.'],
+      ['¿Para qué dispositivos es el juego?', 'Para iPhone y iPad.']
+    ],
+    plat: 'Sudoku Bellota es para iPhone y iPad (iOS y iPadOS 27 o posterior). El juego es totalmente gratis, sin anuncios, sin compras dentro de la app, sin cuenta y sin recopilar datos. Funciona totalmente sin conexión.',
+    privDate: 'Vigente desde el 17 de diciembre de 2026',
+    priv: [
+      ['Ningún dato personal.', 'Sudoku Bellota no recopila datos personales, no envía nada a ningún servidor y no comparte nada con nadie. No tiene cuentas ni inicio de sesión, anuncios, analíticas ni seguimiento, y no usa servicios de terceros.'],
+      ['Almacenamiento en el dispositivo.', 'Las partidas en curso, las estadísticas y los ajustes se guardan solo en tu dispositivo. Se conservan al actualizar el juego. Si borras la app, se borran con ella.'],
+      ['Sin internet.', 'El juego funciona totalmente sin conexión y no se conecta a internet.'],
+      ['Niños.', 'El juego es apto para niños. No tiene anuncios, compras dentro de la app ni enlaces externos.'],
+      ['Cambios.', 'Si esta política cambia, encontrarás la versión actual en esta página.']
+    ]
+  },
+  pl: {
+    name: 'Sudoku Żołądź',
+    sup: ['Dziękujemy, że grasz w Sudoku Żołądź! Jeśli masz pytanie, znalazłeś błąd albo masz pomysł na ulepszenie, napisz do nas na {mail}. Zwykle odpowiadamy w ciągu kilku dni.'],
+    askP: 'W wiadomości podaj, proszę:',
+    ask: ['model urządzenia (np. iPhone 17)', 'wersję iOS lub iPadOS', 'krótki opis problemu'],
+    note: 'Zrzut ekranu bardzo pomoże.',
+    faq: [
+      ['Czy gra jest naprawdę darmowa?', 'Tak. Gra nie zawiera reklam ani zakupów w aplikacji i nigdy nie poprosi cię o zapłatę.'],
+      ['Czy potrzebuję konta lub połączenia z internetem?', 'Nie. Gra działa całkowicie offline i nie wymaga żadnego konta.'],
+      ['Czy zbieracie o mnie jakieś dane?', 'Nie. Gra nie wysyła żadnych danych. Rozpoczęte gry i statystyki są zapisane tylko na twoim urządzeniu.'],
+      ['Czy po aktualizacji stracę rozpoczętą grę albo statystyki?', 'Nie, po aktualizacji wszystko zostaje. Jeśli jednak usuniesz aplikację, zostaną usunięte razem z nią.'],
+      ['Czym jest codzienne sudoku?', 'Każdego dnia czeka nowa łamigłówka, taka sama dla wszystkich graczy. Kolejna pojawia się o północy.'],
+      ['Jak działają notatki?', 'Włącz przycisk z ołówkiem, a cyfry będą wpisywane do pola jako małe notatki.'],
+      ['Na jakie urządzenia jest gra?', 'Na iPhone’a i iPada.']
+    ],
+    plat: 'Sudoku Żołądź jest dostępne na iPhone’a i iPada (iOS i iPadOS 27 lub nowszy). Gra jest całkowicie darmowa, bez reklam, bez zakupów w aplikacji, bez konta i bez zbierania danych. Działa całkowicie offline.',
+    privDate: 'Obowiązuje od 17 grudnia 2026 r.',
+    priv: [
+      ['Żadnych danych osobowych.', 'Sudoku Żołądź nie zbiera żadnych danych osobowych, niczego nie wysyła na serwery i niczego nikomu nie udostępnia. Nie ma kont ani logowania, reklam, analityki ani śledzenia i nie korzysta z usług stron trzecich.'],
+      ['Zapis na urządzeniu.', 'Rozpoczęte gry, statystyki i ustawienia są zapisywane tylko na twoim urządzeniu. Po aktualizacji gry zostają zachowane. Gdy usuniesz aplikację, zostaną usunięte razem z nią.'],
+      ['Bez internetu.', 'Gra działa całkowicie offline i nie łączy się z internetem.'],
+      ['Dzieci.', 'Gra jest odpowiednia dla dzieci. Nie zawiera reklam, zakupów w aplikacji ani linków zewnętrznych.'],
+      ['Zmiany.', 'Jeśli ta polityka się zmieni, aktualną wersję znajdziesz na tej stronie.']
+    ]
+  },
+  en: {
+    name: 'Sudoku Acorn',
+    sup: ['Thanks for playing Sudoku Acorn! If you have a question, found a bug or have an idea for an improvement, write to us at {mail}. We usually reply within a few days.'],
+    askP: 'Please include in your message:',
+    ask: ['your device model (e.g. iPhone 17)', 'your iOS or iPadOS version', 'a short description of the problem'],
+    note: 'A screenshot helps a lot.',
+    faq: [
+      ['Is the game really free?', 'Yes. The game has no ads and no in-app purchases, and it will never ask you to pay for anything.'],
+      ['Do I need an account or an internet connection?', 'No. The game works fully offline and doesn’t need an account.'],
+      ['Do you collect any data about me?', 'No. The game doesn’t send any data. Games in progress and statistics are stored only on your device.'],
+      ['Will I lose my game in progress or my statistics when I update?', 'No, they’re kept when you update. But if you delete the app, they’re deleted along with it.'],
+      ['What is the Daily Sudoku?', 'Every day there’s a new puzzle, the same for every player. The next one appears at midnight.'],
+      ['How do notes work?', 'Turn on the pencil button and numbers will be entered into the cell as small notes.'],
+      ['Which devices is the game for?', 'iPhone and iPad.']
+    ],
+    plat: 'Sudoku Acorn is for iPhone and iPad (iOS and iPadOS 27 or later). The game is completely free, with no ads, no in-app purchases, no account and no data collection. It works fully offline.',
+    privDate: 'Effective December 17, 2026',
+    priv: [
+      ['No personal data.', 'Sudoku Acorn does not collect any personal data, sends nothing to any server and shares nothing with anyone. It has no accounts or sign-in, no ads, no analytics and no tracking, and it uses no third-party services.'],
+      ['Stored on your device.', 'Games in progress, statistics and settings are stored only on your device. They’re kept when the game updates. If you delete the app, they’re deleted along with it.'],
+      ['No internet.', 'The game works fully offline and never connects to the internet.'],
+      ['Children.', 'The game is suitable for children. It has no ads, no in-app purchases and no external links.'],
+      ['Changes.', 'If this policy changes, you’ll find the current version on this page.']
+    ]
+  },
+  fr: {
+    name: 'Sudoku Gland',
+    sup: ['Merci de jouer à Sudoku Gland ! Si vous avez une question, avez trouvé un bug ou avez une idée d’amélioration, écrivez-nous à {mail}. Nous répondons généralement en quelques jours.'],
+    askP: 'Merci d’indiquer dans votre message :',
+    ask: ['le modèle de votre appareil (par ex. iPhone 17)', 'votre version d’iOS ou d’iPadOS', 'une courte description du problème'],
+    note: 'Une capture d’écran aide beaucoup.',
+    faq: [
+      ['Le jeu est-il vraiment gratuit ?', 'Oui. Le jeu ne contient ni publicité ni achats intégrés et ne vous demandera jamais de payer quoi que ce soit.'],
+      ['Ai-je besoin d’un compte ou d’une connexion Internet ?', 'Non. Le jeu fonctionne entièrement hors ligne et ne nécessite aucun compte.'],
+      ['Collectez-vous des données sur moi ?', 'Non. Le jeu n’envoie aucune donnée. Les parties en cours et les statistiques sont enregistrées uniquement sur votre appareil.'],
+      ['Vais-je perdre ma partie en cours ou mes statistiques lors d’une mise à jour ?', 'Non, elles sont conservées lors d’une mise à jour. En revanche, si vous supprimez l’app, elles sont supprimées avec elle.'],
+      ['Qu’est-ce que le Sudoku du jour ?', 'Chaque jour, une nouvelle grille est proposée, la même pour tous les joueurs. La suivante apparaît à minuit.'],
+      ['Comment fonctionnent les notes ?', 'Activez le bouton crayon et les chiffres seront inscrits dans la case sous forme de petites notes.'],
+      ['Sur quels appareils peut-on jouer ?', 'Sur iPhone et iPad.']
+    ],
+    plat: 'Sudoku Gland est disponible sur iPhone et iPad (iOS et iPadOS 27 ou version ultérieure). Le jeu est entièrement gratuit, sans publicité, sans achats intégrés, sans compte et sans collecte de données. Il fonctionne entièrement hors ligne.',
+    privDate: 'En vigueur depuis le 17 décembre 2026',
+    priv: [
+      ['Aucune donnée personnelle.', 'Sudoku Gland ne collecte aucune donnée personnelle, n’envoie rien à aucun serveur et ne partage rien avec personne. Il n’a ni compte ni connexion, ni publicité, ni outils d’analyse, ni suivi, et n’utilise aucun service tiers.'],
+      ['Enregistrement sur l’appareil.', 'Les parties en cours, les statistiques et les réglages sont enregistrés uniquement sur votre appareil. Ils sont conservés lors des mises à jour. Si vous supprimez l’app, ils sont supprimés avec elle.'],
+      ['Sans Internet.', 'Le jeu fonctionne entièrement hors ligne et ne se connecte jamais à Internet.'],
+      ['Enfants.', 'Le jeu convient aux enfants. Il ne contient ni publicité, ni achats intégrés, ni liens externes.'],
+      ['Modifications.', 'Si cette politique change, vous trouverez la version à jour sur cette page.']
+    ]
+  },
+  'pt-BR': {
+    name: 'Sudoku Bolota',
+    sup: ['Obrigado por jogar Sudoku Bolota! Se você tiver alguma dúvida, encontrou um erro ou tem uma ideia de melhoria, escreva para {mail}. Normalmente respondemos em poucos dias.'],
+    askP: 'Na mensagem, informe por favor:',
+    ask: ['o modelo do aparelho (por exemplo, iPhone 17)', 'a versão do iOS ou iPadOS', 'uma breve descrição do problema'],
+    note: 'Uma captura de tela ajuda muito.',
+    faq: [
+      ['O jogo é grátis mesmo?', 'Sim. O jogo não tem anúncios nem compras no app e nunca vai pedir que você pague nada.'],
+      ['Preciso de conta ou de conexão com a internet?', 'Não. O jogo funciona totalmente offline e não precisa de conta.'],
+      ['Vocês coletam algum dado sobre mim?', 'Não. O jogo não envia nenhum dado. Os jogos em andamento e as estatísticas ficam salvos só no seu aparelho.'],
+      ['Vou perder o jogo em andamento ou as estatísticas ao atualizar?', 'Não, eles continuam salvos após a atualização. Mas, se você apagar o app, eles são apagados junto.'],
+      ['O que é o Sudoku diário?', 'Todo dia há um desafio novo, igual para todos os jogadores. O próximo aparece à meia-noite.'],
+      ['Como funcionam as anotações?', 'Ative o botão do lápis e os números serão inseridos na casa como pequenas anotações.'],
+      ['Para quais aparelhos é o jogo?', 'Para iPhone e iPad.']
+    ],
+    plat: 'Sudoku Bolota é para iPhone e iPad (iOS e iPadOS 27 ou posterior). O jogo é totalmente grátis, sem anúncios, sem compras no app, sem conta e sem coleta de dados. Funciona totalmente offline.',
+    privDate: 'Em vigor desde 17 de dezembro de 2026',
+    priv: [
+      ['Nenhum dado pessoal.', 'O Sudoku Bolota não coleta nenhum dado pessoal, não envia nada para servidores e não compartilha nada com ninguém. Não tem contas nem login, anúncios, análises ou rastreamento e não usa serviços de terceiros.'],
+      ['Armazenamento no aparelho.', 'Jogos em andamento, estatísticas e ajustes ficam salvos só no seu aparelho. Eles continuam salvos quando o jogo é atualizado. Se você apagar o app, eles são apagados junto.'],
+      ['Sem internet.', 'O jogo funciona totalmente offline e não se conecta à internet.'],
+      ['Crianças.', 'O jogo é adequado para crianças. Não tem anúncios, compras no app nem links externos.'],
+      ['Alterações.', 'Se esta política mudar, você encontrará a versão atual nesta página.']
+    ]
+  }
 }
 };
 
-/* Vykreslení stránky podpory jedné hry (podpora-rezi.html, podpora-zyraball.html) */
+/* Vykreslení stránky podpory jedné hry (podpora-rezi.html, podpora-zyraball.html, podpora-sudoku-zalud.html) */
 (function(){
   const MAIL = 'faltynekgames@icloud.com';
   const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');

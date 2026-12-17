@@ -1,38 +1,36 @@
-/* Faltynek Games – sdílené doplňky: odznaky App Store, jazyk v adrese (?lang=), SEO popisky, animace při posouvání.
+/* Faltynek Games – sdílené doplňky: odznaky App Store, SEO popisky, animace při posouvání.
    Načítat PŘED i18n.js. */
 {
 /* ===== App Store: po vydání hry stačí sem doplnit její Apple ID (číslo z odkazu apps.apple.com/app/id…) ===== */
-const APPS = { rezi:'6829424128', zyraball:'', driftholm:'', wickstorm:'', septarium:'' };
+const APPS = { rezi:'6829424128', zyraball:'6838043397', sudoku:'', driftholm:'', wickstorm:'', septarium:'' };
 const APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.8-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.2zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>';
 const badge = (id, cls) => '<a class="asb' + (cls ? ' ' + cls : '') + '" href="https://apps.apple.com/app/id' + id + '">' + APPLE + '<span><small data-i="as_pre">Stáhnout v</small><b>App Store</b></span></a>';
 document.querySelectorAll('[data-slot]').forEach(el => {
   const id = APPS[el.dataset.slot];
-  if (!id || el.children.length) return;
+  /* tlačítko „Připravujeme“ (.soon) se po doplnění ID samo vymění za odznak App Store */
+  if (!id || (el.children.length && !el.querySelector('.soon'))) return;
   el.innerHTML = badge(id, el.dataset.size || '');
   /* hra je venku: přepnout štítek „Připravujeme“ na „Již v App Storu“ */
   const sec = document.getElementById(el.dataset.slot);
   const st = sec && sec.querySelector('.state');
   if (st) { st.classList.add('live'); st.dataset.i = 'out'; }
-  const dock = document.querySelector('.app[href="#' + el.dataset.slot + '"] i');
+  const dock = document.querySelector('.app[href$="#' + el.dataset.slot + '"] i');
   if (dock) dock.dataset.i = 'out';
 });
 window.FG_APPS = APPS;
 
-/* ===== Jazyk v adrese a SEO popisky podle jazyka ===== */
-const canon = document.querySelector('link[rel=canonical]');
-const base = canon ? canon.href.split('?')[0] : '';
+/* ===== SEO popisky podle jazyka =====
+   Každý jazyk má vlastní statickou stránku (/de/, /en/rezi.html …), kterou vyrábí nastroje/generuj-jazyky.js. */
+const page = (window.FG_PAGE && FG_PAGE.page) || 'index.html';
 const md = document.querySelector('meta[name=description]');
 document.addEventListener('fg-lang', e => {
-  const l = e.detail, url = new URL(location.href);
-  if (url.searchParams.has('lang')) {
-    url.searchParams.set('lang', l);
-    try { history.replaceState(null, '', url); } catch (x) {}
-    if (canon) canon.href = base + '?lang=' + l;
-  }
+  const l = e.detail;
   if (md && window.FG) {
     let d = '';
     if (md.dataset.md) d = FG.t(md.dataset.md);
     if (md.dataset.mdRezi && window.REZI) d = (REZI[l] || REZI.cs).desc;
+    if (md.dataset.mdZyra && window.ZYRA) d = (ZYRA[l] || ZYRA.cs).desc;
+    if (md.dataset.mdSudoku && window.SUDOKU) d = (SUDOKU[l] || SUDOKU.cs).desc;
     if (md.dataset.mdGame && window.PODPORA) {
       const g = PODPORA[md.dataset.mdGame], n = g && (g[l] || g.cs).name;
       if (n) d = FG.t('md_sup_game').replace('{g}', n);
@@ -47,14 +45,19 @@ document.addEventListener('fg-lang', e => {
 const schema = l => {
   const el = document.getElementById('ld'); if (!el) return;
   let d; try { d = JSON.parse(el.textContent); } catch (x) { return; }
-  const K = { rezi:'rezi_d', zyraball:'zyra_d', driftholm:'drift_d', wickstorm:'wick_d', septarium:'sept_d' };
-  const site = 'https://faltynekgames.cz/', has = new URL(location.href).searchParams.has('lang'), u = p => site + p + (has ? '?lang=' + l : '');
+  const K = { rezi:'rezi_d', zyraball:'zyra_d', sudoku:'sudoku_d', driftholm:'drift_d', wickstorm:'wick_d', septarium:'sept_d' };
+  const site = 'https://faltynekgames.cz/', u = p => site + (FG.url ? FG.url(l, p || 'index.html').replace(/^\.\/$/, '') : p);
   d['@graph'] = d['@graph'].filter(n => n['@type'] !== 'BreadcrumbList');
-  d['@graph'].forEach(n => { const k = (n['@id'] || '').split('#')[1]; if (K[k]) n.description = FG.t(K[k]); if (k === 'rezi') n.name = FG.t('rezi_n'); if (k === 'zyraball' && window.PODPORA) n.name = (PODPORA.zyraball[l] || PODPORA.zyraball.en).name; });
-  const page = base.slice(site.length), C = [['Faltynek Games', '']];
+  d['@graph'].forEach(n => {
+    const k = (n['@id'] || '').split('#')[1]; if (K[k]) n.description = FG.t(K[k]); if (k === 'rezi') n.name = FG.t('rezi_n'); if (k === 'zyraball') n.name = FG.t('zyra_n'); if (k === 'sudoku') n.name = FG.t('sudoku_n');
+    /* odkaz na stránku hry v jazyce této stránky (identifikátory @id zůstávají stejné) */
+    if (k && k !== 'org' && typeof n.url === 'string' && n.url.indexOf(site) === 0) { const m = n.url.slice(site.length).replace(/^[a-z]{2}(-br)?\//, ''); if (m === '' || /^[\w-]+\.html$/.test(m)) n.url = u(m || 'index.html'); }
+  });
+  const C = [['Faltynek Games', '']];
   if (/^podpora/.test(page)) C.push([FG.t('nav_support'), 'podpora.html']);
   if (page === 'podpora-rezi.html' || page === 'rezi.html') C.push([FG.t('rezi_n'), page]);
-  if (page === 'podpora-zyraball.html') C.push(['Zyraball', page]);
+  if (page === 'podpora-zyraball.html' || page === 'zyraball.html') C.push([FG.t('zyra_n'), page]);
+  if (page === 'podpora-sudoku-zalud.html' || page === 'sudoku-zalud.html') C.push([FG.t('sudoku_n'), page]);
   if (C.length > 1) d['@graph'].push({ '@type': 'BreadcrumbList', itemListElement: C.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c[0], item: u(c[1]) })) });
   el.textContent = JSON.stringify(d);
 };
@@ -249,8 +252,15 @@ if (motionOK && (mo === 11 || (mo === 0 && day <= 6))) {
         return;
       }
       const l = (window.FG && FG.lang) || 'cs';
-      list = box.dataset.iph === 'rezi' ? Array.from({ length: 10 }, (_, i) => 'img/rezi/Rezi_' + SH[l] + '_' + String(i + 1).padStart(2, '0') + '.webp') : (box.dataset.shots || '').split(',').filter(Boolean);
-      alts = box.dataset.iph === 'rezi' ? list.map((_, i) => tr('alt_s' + (i + 1))) : (box.dataset.alts || '').split(',').map(a => a && tr(a));
+      /* data-tpl: snímky podle jazyka, {L} = kód jazyka (CZ, EN…), {N} = 01, 02…; data-n = počet; data-altp = předpona překladů popisků */
+      const tpl = box.dataset.iph === 'rezi' ? 'img/rezi/Rezi_{L}_{N}.webp' : box.dataset.tpl;
+      if (tpl) {
+        list = Array.from({ length: +box.dataset.n || 10 }, (_, i) => tpl.replace('{L}', SH[l]).replace('{N}', String(i + 1).padStart(2, '0')));
+        alts = list.map((_, i) => tr((box.dataset.iph === 'rezi' ? 'alt_s' : box.dataset.altp) + (i + 1)));
+      } else {
+        list = (box.dataset.shots || '').split(',').filter(Boolean);
+        alts = (box.dataset.alts || '').split(',').map(a => a && tr(a));
+      }
       trk.innerHTML = list.map((s, i) => '<img data-src="' + s + '" data-n="' + i + '" alt="' + (alts[i] || '') + '" draggable="false">').join('');
       dots.innerHTML = list.map((_, i) => '<button type="button" aria-label="' + tr('g_shot') + ' ' + (i + 1) + '"></button>').join('');
       box.querySelector('.iph-prev').setAttribute('aria-label', tr('g_prev')); box.querySelector('.iph-next').setAttribute('aria-label', tr('g_next'));

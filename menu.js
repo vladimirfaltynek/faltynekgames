@@ -65,8 +65,10 @@ if (bar && idx) {
     const links = [...idx.querySelectorAll('a')];
     const games = links.filter(a => a.querySelector('img')), rest = links.filter(a => !a.querySelector('img'));
     const h = document.createElement('p'); h.className = 'mh'; h.dataset.i = 'nav_menu'; h.textContent = (window.FG && FG.t ? FG.t('nav_menu') : 'Menu'); body.appendChild(h);
-    const G = [['index.html#rezi','img/rezi-icon.webp','Rézi','#e8772a'],['index.html#zyraball','img/zyra-icon.webp','Zyraball','#c22a62'],['index.html#driftholm','img/drift-icon.webp','Driftholm','#2b86c9'],['index.html#wickstorm','img/wick-icon.webp','Wickstorm','#151a30'],['index.html#septarium','img/sept-icon.webp','Septarium','#16493d']];
-    if (!games.length) G.forEach(([h,i,n,c]) => { const a = document.createElement('a'); a.href = h; a.style.setProperty('--gc', c); a.innerHTML = '<img src="' + i + '" alt="">' + n; games.push(a); });
+    const G = [['rezi.html','img/rezi-icon.webp','Rézi','#e8772a'],['zyraball.html','img/zyra-icon.webp','Zyraball','#c22a62'],['sudoku-zalud.html','img/sudoku-icon.webp','Sudoku','#2f7a3e'],['index.html#driftholm','img/drift-icon.webp','Driftholm','#2b86c9'],['index.html#wickstorm','img/wick-icon.webp','Wickstorm','#151a30'],['index.html#septarium','img/sept-icon.webp','Septarium','#16493d']];
+    /* odkaz na stránku ve stejném jazyce (/de/rezi.html …) */
+    const loc = h => { if (!(window.FG && FG.url)) return h; const [p, x] = h.split('#'); return FG.url(FG.lang, p) + (x ? '#' + x : ''); };
+    if (!games.length) G.forEach(([h,i,n,c]) => { const a = document.createElement('a'); a.href = loc(h); a.style.setProperty('--gc', c); a.innerHTML = '<img src="' + i + '" alt="">' + n; games.push(a); });
     if (games.length) { const g = document.createElement('div'); g.className = 'mgrid'; games.forEach(a => g.appendChild(item(a))); body.appendChild(g); }
     const l = document.createElement('div'); l.className = 'mlist'; rest.forEach(a => l.appendChild(item(a))); body.appendChild(l);
   };
