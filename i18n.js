@@ -148,8 +148,7 @@ function build(){
   });
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-lang]');
-    if (b && P) { /* odkaz na jinou jazykovou verzi stránky: volbu si zapamatovat a nechat prohlížeč přejít */
-      try { localStorage.setItem('fg-lang', b.dataset.lang); } catch(x) {}
+    if (b && P) { /* odkaz na jinou jazykovou verzi stránky: nechat prohlížeč přejít */
       if (b.dataset.lang === cur) e.preventDefault();
       document.querySelectorAll('.lang-open').forEach(x => x.classList.remove('lang-open')); return; }
     if (b) { apply(b.dataset.lang); document.querySelectorAll('.lang-open').forEach(x => x.classList.remove('lang-open')); return; }

@@ -35,19 +35,14 @@ const SEO = {                                                                   
 const seoOf = p => SEO[p] || (/^podpora-/.test(p) ? ['0.5', 'monthly'] : ['0.9', 'monthly']);
 const today = new Date().toISOString().slice(0, 10);
 
-/* skript do hlavičky: jazyk stránky + přesměrování starých adres ?lang=xx a první návštěvy podle jazyka prohlížeče */
+/* skript do hlavičky: jazyk stránky + přesměrování starých adres ?lang=xx na novou adresu.
+   Žádné jiné automatické přesměrování není: česká stránka zůstane vždy česká (cizince na jejich jazyk
+   pošle Google díky hreflang a každý si může jazyk přepnout vlajkou). */
 const headScript = (l, page) => 'window.FG_PAGE={lang:' + JSON.stringify(l) + ',page:' + JSON.stringify(page) + '};'
   + '(function(){var P=FG_PAGE,L=' + JSON.stringify(LANGS) + ','
   + 'f=function(v){v=(v||"").toLowerCase();for(var i=0;i<L.length;i++)if(L[i].toLowerCase()===v)return L[i];return /^pt/.test(v)?"pt-BR":null},'
-  + 'u=function(l){return "/"+(l==="cs"?"":l.toLowerCase()+"/")+(P.page==="index.html"?"":P.page)+location.hash};'
-  + 'var q=null;try{q=new URLSearchParams(location.search).get("lang")}catch(e){}'
-  + 'if(q){q=f(q)||P.lang;try{localStorage.setItem("fg-lang",q)}catch(e){}location.replace(u(q));return}'
-  /* první návštěva české stránky: zvolený nebo prohlížečový jazyk (vyhledávače se nepřesměrovávají) */
-  + 'if(P.lang!=="cs"||/bot|crawl|spider|slurp|google|bing|seznam|yandex|baidu|duckduck|facebookexternalhit|lighthouse|headless|prerender/i.test(navigator.userAgent))return;'
-  + 'try{if(document.referrer&&new URL(document.referrer).host===location.host)return}catch(e){}'
-  + 'var s=null;try{s=f(localStorage.getItem("fg-lang"))}catch(e){}'
-  + 'var n=(navigator.language||"").toLowerCase(),t=s||(n?(f(n.slice(0,2))||(/^pt/.test(n)?"pt-BR":"en")):null);'
-  + 'if(t&&t!=="cs")location.replace(u(t))})();';
+  + 'q=null;try{q=new URLSearchParams(location.search).get("lang")}catch(e){}'
+  + 'if(q){var l=f(q)||P.lang;location.replace("/"+(l==="cs"?"":l.toLowerCase()+"/")+(P.page==="index.html"?"":P.page)+location.hash)}})();';
 
 /* ---------- prostředí prohlížeče pro skripty webu ---------- */
 function makeWindow(doc, l, page, errors) {
