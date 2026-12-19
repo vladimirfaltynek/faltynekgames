@@ -614,10 +614,265 @@ sudoku: {
       ['Alterações.', 'Se esta política mudar, você encontrará a versão atual nesta página.']
     ]
   }
+},
+acorn: {
+  color: '#a8652a', icon: 'img/acorn-icon.webp', page: 'acorn-brain-games.html',
+  cs: {
+    name: 'Acorn: Brain Games',
+    sup: ['Děkujeme, že hrajete Acorn: Brain Games! Pokud máte otázku, našli jste chybu nebo máte nápad na vylepšení, napište nám na {mail}. Odpovídáme obvykle do několika dnů.'],
+    askP: 'Do zprávy prosím uveďte:',
+    ask: ['model zařízení (např. iPhone 17)', 'verzi iOS nebo iPadOS', 'stručný popis problému'],
+    note: 'Snímek obrazovky hodně pomůže.',
+    faq: [
+      ['Co je zdarma a co je placené?', 'Prvních 7 kol si zahrajete zdarma. Zbytek hry odemknete jednorázovou platbou v aplikaci. Hra nemá žádné předplatné ani reklamy.'],
+      ['Hru mám zaplacenou, ale na novém zařízení (nebo po přeinstalování) je zamčená.', 'Použijte ve hře volbu Obnovit nákupy. Musíte být přihlášeni ke stejnému účtu Apple, kterým jste hru koupili. Znovu platit nemusíte.'],
+      ['Potřebuji účet nebo připojení k internetu?', 'Ne. Hra funguje celá offline a žádný účet nepotřebuje.'],
+      ['Sbíráte o mně nějaká data?', 'Ne. Hra neodesílá žádná data. Rozehrané hry a statistiky jsou uložené jen ve vašem zařízení.'],
+      ['Ztratím při aktualizaci rozehranou hru nebo statistiky?', 'Ne, při aktualizaci zůstanou zachované. Pokud ale aplikaci smažete, smažou se s ní.'],
+      ['Co je denní výzva?', 'Každý den je připravená jedna hra a jedna úloha, stejná pro všechny hráče. Dohrané výzvy se v kalendáři ukážou jako žaludy a zmeškané dny si můžete dohrát v archivu.'],
+      ['Jak funguje připomínka?', 'V Nastavení si můžete zapnout jednu připomínku denně v čase, který si zvolíte. Přijde jen tehdy, když dnešní výzvu ještě nemáte dohranou.'],
+      ['Pro jaká zařízení je hra?', 'Pro iPhone a iPad.']
+    ],
+    plat: 'Acorn: Brain Games je pro iPhone a iPad (iOS a iPadOS 27 nebo novější). Prvních 7 kol je zdarma, zbytek hry odemkne jednorázová platba v aplikaci. Hra nemá reklamy, předplatné, účty ani sběr dat a funguje celá offline.',
+    privDate: 'Platné od 19. prosince 2026',
+    priv: [
+      ['Žádné osobní údaje.', 'Hra Acorn: Brain Games neshromažďuje žádné osobní údaje, nic neodesílá na servery a s nikým nic nesdílí. Nemá účty ani přihlášení, reklamy, analytiku ani sledování a nepoužívá žádné služby třetích stran.'],
+      ['Uložení v zařízení.', 'Rozehrané hry, statistiky, oblíbené hry, žaludy z denních výzev a nastavení se ukládají jen ve vašem zařízení. Při aktualizaci hry zůstanou zachované. Když aplikaci smažete, smažou se s ní.'],
+      ['Připomínka.', 'Pokud si v Nastavení zapnete denní připomínku, naplánuje se jako místní oznámení přímo ve vašem zařízení. Nic se přitom nikam neodesílá.'],
+      ['Nákup v aplikaci.', 'Zbytek hry odemyká jednorázový nákup v App Storu. Platbu zpracovává Apple podle svých zásad ochrany soukromí. Vývojář nevidí vaše platební údaje ani vaši identitu.'],
+      ['Bez internetu.', 'Hra funguje celá offline. K internetu se připojí jen App Store při nákupu nebo obnovení nákupu.'],
+      ['Děti.', 'Hra je vhodná pro děti. Nemá reklamy. Nákup v App Storu řídí rodičovská nastavení (Žádost o koupi, Čas u obrazovky). Jediný odkaz ve hře vede na náš web faltynekgames.cz.'],
+      ['Změny.', 'Pokud se tyto zásady změní, aktuální znění najdete na této stránce.']
+    ]
+  },
+  sk: {
+    name: 'Acorn: Brain Games',
+    sup: ['Ďakujeme, že hráte Acorn: Brain Games! Ak máte otázku, našli ste chybu alebo máte nápad na vylepšenie, napíšte nám na {mail}. Odpovedáme zvyčajne do niekoľkých dní.'],
+    askP: 'Do správy, prosím, uveďte:',
+    ask: ['model zariadenia (napr. iPhone 17)', 'verziu iOS alebo iPadOS', 'stručný opis problému'],
+    note: 'Snímka obrazovky veľmi pomôže.',
+    faq: [
+      ['Čo je zadarmo a čo je platené?', 'Prvých 7 kôl si zahráte zadarmo. Zvyšok hry odomknete jednorazovou platbou v aplikácii. Hra nemá žiadne predplatné ani reklamy.'],
+      ['Hru mám zaplatenú, ale na novom zariadení (alebo po preinštalovaní) je zamknutá.', 'Použite v hre voľbu Obnoviť nákupy. Musíte byť prihlásení k rovnakému účtu Apple, ktorým ste hru kúpili. Znova platiť nemusíte.'],
+      ['Potrebujem účet alebo pripojenie na internet?', 'Nie. Hra funguje celá offline a žiadny účet nepotrebuje.'],
+      ['Zbierate o mne nejaké údaje?', 'Nie. Hra neodosiela žiadne údaje. Rozohrané hry a štatistiky sú uložené len vo vašom zariadení.'],
+      ['Stratím pri aktualizácii rozohranú hru alebo štatistiky?', 'Nie, pri aktualizácii zostanú zachované. Ak však aplikáciu zmažete, zmažú sa s ňou.'],
+      ['Čo je denná výzva?', 'Každý deň je pripravená jedna hra a jedna úloha, rovnaká pre všetkých hráčov. Dohrané výzvy sa v kalendári zobrazia ako žalude a zmeškané dni si môžete dohrať v archíve.'],
+      ['Ako funguje pripomienka?', 'V Nastaveniach si môžete zapnúť jednu pripomienku denne v čase, ktorý si zvolíte. Príde len vtedy, keď dnešnú výzvu ešte nemáte dohranú.'],
+      ['Pre aké zariadenia je hra?', 'Pre iPhone a iPad.']
+    ],
+    plat: 'Acorn: Brain Games je pre iPhone a iPad (iOS a iPadOS 27 alebo novší). Prvých 7 kôl je zadarmo, zvyšok hry odomkne jednorazová platba v aplikácii. Hra nemá reklamy, predplatné, účty ani zber údajov a funguje celá offline.',
+    privDate: 'Platné od 19. decembra 2026',
+    priv: [
+      ['Žiadne osobné údaje.', 'Hra Acorn: Brain Games nezhromažďuje žiadne osobné údaje, nič neodosiela na servery a s nikým nič nezdieľa. Nemá účty ani prihlásenie, reklamy, analytiku ani sledovanie a nepoužíva žiadne služby tretích strán.'],
+      ['Uloženie v zariadení.', 'Rozohrané hry, štatistiky, obľúbené hry, žalude z denných výziev a nastavenia sa ukladajú len vo vašom zariadení. Pri aktualizácii hry zostanú zachované. Keď aplikáciu zmažete, zmažú sa s ňou.'],
+      ['Pripomienka.', 'Ak si v Nastaveniach zapnete dennú pripomienku, naplánuje sa ako miestne upozornenie priamo vo vašom zariadení. Nič sa pritom nikam neodosiela.'],
+      ['Nákup v aplikácii.', 'Zvyšok hry odomyká jednorazový nákup v App Store. Platbu spracúva Apple podľa svojich zásad ochrany súkromia. Vývojár nevidí vaše platobné údaje ani vašu identitu.'],
+      ['Bez internetu.', 'Hra funguje celá offline. K internetu sa pripojí len App Store pri nákupe alebo obnovení nákupu.'],
+      ['Deti.', 'Hra je vhodná pre deti. Nemá reklamy. Nákup v App Store riadia rodičovské nastavenia (Žiadosť o kúpu, Čas pred obrazovkou). Jediný odkaz v hre vedie na náš web faltynekgames.cz.'],
+      ['Zmeny.', 'Ak sa tieto zásady zmenia, aktuálne znenie nájdete na tejto stránke.']
+    ]
+  },
+  de: {
+    name: 'Acorn: Brain Games',
+    sup: ['Danke, dass du Acorn: Brain Games spielst! Wenn du eine Frage hast, einen Fehler gefunden hast oder eine Idee zur Verbesserung, schreib uns an {mail}. Wir antworten meist innerhalb weniger Tage.'],
+    askP: 'Bitte gib in deiner Nachricht an:',
+    ask: ['das Gerätemodell (z. B. iPhone 17)', 'die iOS- oder iPadOS-Version', 'eine kurze Beschreibung des Problems'],
+    note: 'Ein Screenshot hilft sehr.',
+    faq: [
+      ['Was ist kostenlos und was kostet etwas?', 'Die ersten 7 Level spielst du kostenlos. Den Rest des Spiels schaltest du mit einer einmaligen Zahlung in der App frei. Es gibt kein Abo und keine Werbung.'],
+      ['Ich habe das Spiel gekauft, aber auf einem neuen Gerät (oder nach einer Neuinstallation) ist es gesperrt.', 'Tippe im Spiel auf „Käufe wiederherstellen“. Du musst mit demselben Apple Account angemeldet sein, mit dem du gekauft hast. Erneut bezahlen musst du nicht.'],
+      ['Brauche ich ein Konto oder eine Internetverbindung?', 'Nein. Das Spiel funktioniert komplett offline und braucht kein Konto.'],
+      ['Sammelt ihr Daten über mich?', 'Nein. Das Spiel sendet keine Daten. Laufende Spiele und Statistiken werden nur auf deinem Gerät gespeichert.'],
+      ['Verliere ich bei einem Update mein laufendes Spiel oder meine Statistik?', 'Nein, bei einem Update bleibt alles erhalten. Wenn du die App aber löschst, wird beides mit gelöscht.'],
+      ['Was ist die Tagesaufgabe?', 'Jeden Tag gibt es ein Spiel und eine Aufgabe, für alle gleich. Geschaffte Aufgaben erscheinen im Kalender als Eicheln, verpasste Tage kannst du im Archiv nachholen.'],
+      ['Wie funktioniert die Erinnerung?', 'In den Einstellungen kannst du eine tägliche Erinnerung zu einer Uhrzeit deiner Wahl einschalten. Sie kommt nur, wenn du die heutige Aufgabe noch nicht geschafft hast.'],
+      ['Für welche Geräte ist das Spiel?', 'Für iPhone und iPad.']
+    ],
+    plat: 'Acorn: Brain Games gibt es für iPhone und iPad (iOS und iPadOS 27 oder neuer). Die ersten 7 Level sind kostenlos, den Rest schaltet eine einmalige Zahlung in der App frei. Ohne Werbung, Abo, Konto und Datensammlung – komplett offline spielbar.',
+    privDate: 'Gültig ab 19. Dezember 2026',
+    priv: [
+      ['Keine personenbezogenen Daten.', 'Acorn: Brain Games erhebt keine personenbezogenen Daten, sendet nichts an Server und gibt nichts an Dritte weiter. Es gibt keine Konten oder Anmeldung, keine Werbung, keine Analyse und kein Tracking, und es werden keine Dienste von Drittanbietern genutzt.'],
+      ['Speicherung auf dem Gerät.', 'Laufende Spiele, Statistiken, Lieblingsspiele, Eicheln aus den Tagesaufgaben und Einstellungen werden nur auf deinem Gerät gespeichert. Bei Updates bleiben sie erhalten. Wenn du die App löschst, werden sie mitgelöscht.'],
+      ['Erinnerung.', 'Wenn du in den Einstellungen die tägliche Erinnerung einschaltest, wird sie als lokale Mitteilung direkt auf deinem Gerät geplant. Dabei wird nichts gesendet.'],
+      ['In-App-Kauf.', 'Den Rest des Spiels schaltet ein einmaliger Kauf im App Store frei. Die Zahlung wickelt Apple gemäß seiner Datenschutzrichtlinie ab. Der Entwickler sieht weder deine Zahlungsdaten noch deine Identität.'],
+      ['Kein Internet nötig.', 'Das Spiel funktioniert komplett offline. Nur der App Store verbindet sich beim Kauf oder beim Wiederherstellen eines Kaufs mit dem Internet.'],
+      ['Kinder.', 'Das Spiel ist für Kinder geeignet und enthält keine Werbung. Käufe im App Store unterliegen den Einstellungen der Eltern (Kaufanfrage, Bildschirmzeit). Der einzige Link im Spiel führt zu unserer Website faltynekgames.cz.'],
+      ['Änderungen.', 'Falls sich diese Datenschutzerklärung ändert, findest du die aktuelle Fassung auf dieser Seite.']
+    ]
+  },
+  it: {
+    name: 'Acorn: Brain Games',
+    sup: ['Grazie per giocare ad Acorn: Brain Games! Se hai una domanda, hai trovato un errore o hai un’idea per migliorare il gioco, scrivici a {mail}. Di solito rispondiamo entro pochi giorni.'],
+    askP: 'Nel messaggio indica per favore:',
+    ask: ['il modello del dispositivo (ad es. iPhone 17)', 'la versione di iOS o iPadOS', 'una breve descrizione del problema'],
+    note: 'Uno screenshot aiuta moltissimo.',
+    faq: [
+      ['Cosa è gratis e cosa è a pagamento?', 'I primi 7 livelli sono gratis. Il resto del gioco si sblocca con un pagamento unico nell’app. Non ci sono abbonamenti né pubblicità.'],
+      ['Ho già acquistato il gioco, ma su un nuovo dispositivo (o dopo averlo reinstallato) è bloccato.', 'Usa l’opzione Ripristina acquisti nel gioco. Devi aver effettuato l’accesso con lo stesso Apple Account usato per l’acquisto. Non dovrai pagare di nuovo.'],
+      ['Mi servono un account o una connessione a internet?', 'No. Il gioco funziona completamente offline e non richiede alcun account.'],
+      ['Raccogliete dati su di me?', 'No. Il gioco non invia alcun dato. Le partite in corso e le statistiche restano solo sul tuo dispositivo.'],
+      ['Con un aggiornamento perdo la partita in corso o le statistiche?', 'No, con l’aggiornamento restano intatte. Se però elimini l’app, vengono eliminate insieme a lei.'],
+      ['Che cos’è la sfida del giorno?', 'Ogni giorno c’è un gioco con una sfida, uguale per tutti i giocatori. Le sfide completate appaiono nel calendario come ghiande e puoi recuperare i giorni persi nell’archivio.'],
+      ['Come funziona il promemoria?', 'Nelle Impostazioni puoi attivare un promemoria al giorno all’ora che preferisci. Arriva solo se non hai ancora completato la sfida di oggi.'],
+      ['Per quali dispositivi è il gioco?', 'Per iPhone e iPad.']
+    ],
+    plat: 'Acorn: Brain Games è per iPhone e iPad (iOS e iPadOS 27 o successivi). I primi 7 livelli sono gratis, il resto del gioco si sblocca con un pagamento unico nell’app. Niente pubblicità, abbonamenti, account o raccolta di dati, e funziona completamente offline.',
+    privDate: 'In vigore dal 19 dicembre 2026',
+    priv: [
+      ['Nessun dato personale.', 'Acorn: Brain Games non raccoglie dati personali, non invia nulla a server e non condivide nulla con nessuno. Non ha account né login, pubblicità, analisi o tracciamento e non usa servizi di terze parti.'],
+      ['Salvataggio sul dispositivo.', 'Partite in corso, statistiche, giochi preferiti, ghiande delle sfide del giorno e impostazioni vengono salvati solo sul tuo dispositivo. Restano intatti con gli aggiornamenti. Se elimini l’app, vengono eliminati con essa.'],
+      ['Promemoria.', 'Se attivi il promemoria giornaliero nelle Impostazioni, viene programmato come notifica locale direttamente sul tuo dispositivo. Nulla viene inviato.'],
+      ['Acquisto in-app.', 'Il resto del gioco si sblocca con un acquisto unico su App Store. Il pagamento è gestito da Apple secondo la propria informativa sulla privacy. Lo sviluppatore non vede i tuoi dati di pagamento né la tua identità.'],
+      ['Senza internet.', 'Il gioco funziona completamente offline. Solo App Store si collega a internet durante l’acquisto o il ripristino di un acquisto.'],
+      ['Bambini.', 'Il gioco è adatto ai bambini e non contiene pubblicità. Gli acquisti su App Store sono soggetti alle impostazioni dei genitori (Chiedi di acquistare, Tempo di utilizzo). L’unico link nel gioco porta al nostro sito faltynekgames.cz.'],
+      ['Modifiche.', 'Se questa informativa cambia, troverai la versione aggiornata in questa pagina.']
+    ]
+  },
+  es: {
+    name: 'Acorn: Brain Games',
+    sup: ['¡Gracias por jugar a Acorn: Brain Games! Si tienes una pregunta, has encontrado un error o tienes una idea para mejorarlo, escríbenos a {mail}. Solemos responder en pocos días.'],
+    askP: 'En tu mensaje, indica por favor:',
+    ask: ['el modelo del dispositivo (p. ej., iPhone 17)', 'la versión de iOS o iPadOS', 'una breve descripción del problema'],
+    note: 'Una captura de pantalla ayuda mucho.',
+    faq: [
+      ['¿Qué es gratis y qué es de pago?', 'Los primeros 7 niveles son gratis. El resto del juego se desbloquea con un único pago dentro de la app. No hay suscripciones ni anuncios.'],
+      ['Ya pagué el juego, pero en un dispositivo nuevo (o tras reinstalarlo) está bloqueado.', 'Usa la opción Restaurar compras del juego. Debes haber iniciado sesión con la misma cuenta de Apple con la que lo compraste. No tendrás que pagar de nuevo.'],
+      ['¿Necesito una cuenta o conexión a internet?', 'No. El juego funciona totalmente sin conexión y no necesita ninguna cuenta.'],
+      ['¿Recopiláis datos sobre mí?', 'No. El juego no envía ningún dato. Las partidas en curso y las estadísticas se guardan solo en tu dispositivo.'],
+      ['¿Perderé la partida en curso o las estadísticas al actualizar?', 'No, se conservan al actualizar. Pero si borras la app, se borran con ella.'],
+      ['¿Qué es el reto diario?', 'Cada día hay un juego con un reto, el mismo para todos los jugadores. Los retos completados aparecen en el calendario como bellotas y los días que te hayas perdido puedes jugarlos en el archivo.'],
+      ['¿Cómo funciona el recordatorio?', 'En Ajustes puedes activar un recordatorio diario a la hora que elijas. Solo llega si todavía no has completado el reto de hoy.'],
+      ['¿Para qué dispositivos es el juego?', 'Para iPhone y iPad.']
+    ],
+    plat: 'Acorn: Brain Games es para iPhone y iPad (iOS y iPadOS 27 o posterior). Los primeros 7 niveles son gratis y el resto del juego se desbloquea con un único pago dentro de la app. Sin anuncios, suscripciones, cuentas ni recopilación de datos, y funciona totalmente sin conexión.',
+    privDate: 'Vigente desde el 19 de diciembre de 2026',
+    priv: [
+      ['Ningún dato personal.', 'Acorn: Brain Games no recopila datos personales, no envía nada a ningún servidor y no comparte nada con nadie. No tiene cuentas ni inicio de sesión, anuncios, analíticas ni seguimiento, y no usa servicios de terceros.'],
+      ['Guardado en el dispositivo.', 'Las partidas en curso, las estadísticas, los juegos favoritos, las bellotas de los retos diarios y los ajustes se guardan solo en tu dispositivo. Se conservan al actualizar el juego. Si eliminas la app, se eliminan con ella.'],
+      ['Recordatorio.', 'Si activas el recordatorio diario en Ajustes, se programa como una notificación local directamente en tu dispositivo. No se envía nada.'],
+      ['Compra dentro de la app.', 'El resto del juego se desbloquea con una compra única en la App Store. Apple procesa el pago según su política de privacidad. El desarrollador no ve tus datos de pago ni tu identidad.'],
+      ['Sin internet.', 'El juego funciona totalmente sin conexión. Solo la App Store se conecta a internet al comprar o restaurar una compra.'],
+      ['Niños.', 'El juego es apto para niños y no tiene anuncios. Las compras en la App Store dependen de los ajustes parentales (Solicitar la compra, Tiempo de uso). El único enlace del juego lleva a nuestra web faltynekgames.cz.'],
+      ['Cambios.', 'Si esta política cambia, encontrarás la versión actual en esta página.']
+    ]
+  },
+  pl: {
+    name: 'Acorn: Brain Games',
+    sup: ['Dziękujemy, że grasz w Acorn: Brain Games! Jeśli masz pytanie, znalazłeś błąd albo masz pomysł na ulepszenie, napisz do nas na {mail}. Zwykle odpowiadamy w ciągu kilku dni.'],
+    askP: 'W wiadomości podaj, proszę:',
+    ask: ['model urządzenia (np. iPhone 17)', 'wersję iOS lub iPadOS', 'krótki opis problemu'],
+    note: 'Zrzut ekranu bardzo pomoże.',
+    faq: [
+      ['Co jest za darmo, a za co się płaci?', 'Pierwsze 7 poziomów zagrasz za darmo. Resztę gry odblokujesz jednorazową płatnością w aplikacji. Nie ma żadnej subskrypcji ani reklam.'],
+      ['Gra jest opłacona, ale na nowym urządzeniu (albo po ponownej instalacji) jest zablokowana.', 'Użyj w grze opcji Przywróć zakupy. Musisz być zalogowany na to samo konto Apple, którym kupiłeś grę. Nie musisz płacić ponownie.'],
+      ['Czy potrzebuję konta lub połączenia z internetem?', 'Nie. Gra działa całkowicie offline i nie wymaga żadnego konta.'],
+      ['Czy zbieracie o mnie jakieś dane?', 'Nie. Gra nie wysyła żadnych danych. Rozpoczęte gry i statystyki są zapisane tylko na twoim urządzeniu.'],
+      ['Czy po aktualizacji stracę rozpoczętą grę albo statystyki?', 'Nie, po aktualizacji wszystko zostaje. Jeśli jednak usuniesz aplikację, zostaną usunięte razem z nią.'],
+      ['Czym jest wyzwanie dnia?', 'Codziennie czeka jedna gra i jedno zadanie, takie samo dla wszystkich graczy. Ukończone wyzwania pojawiają się w kalendarzu jako żołędzie, a przegapione dni możesz nadrobić w archiwum.'],
+      ['Jak działa przypomnienie?', 'W Ustawieniach możesz włączyć jedno przypomnienie dziennie o wybranej godzinie. Pojawi się tylko wtedy, gdy nie ukończyłeś jeszcze dzisiejszego wyzwania.'],
+      ['Na jakie urządzenia jest gra?', 'Na iPhone’a i iPada.']
+    ],
+    plat: 'Acorn: Brain Games działa na iPhonie i iPadzie (iOS i iPadOS 27 lub nowszy). Pierwsze 7 poziomów jest za darmo, resztę gry odblokowuje jednorazowa płatność w aplikacji. Gra nie ma reklam, subskrypcji, kont ani zbierania danych i działa całkowicie offline.',
+    privDate: 'Obowiązuje od 19 grudnia 2026 r.',
+    priv: [
+      ['Żadnych danych osobowych.', 'Acorn: Brain Games nie zbiera żadnych danych osobowych, niczego nie wysyła na serwery i niczego nikomu nie udostępnia. Nie ma kont ani logowania, reklam, analityki ani śledzenia i nie korzysta z usług stron trzecich.'],
+      ['Zapis na urządzeniu.', 'Rozpoczęte gry, statystyki, ulubione gry, żołędzie z wyzwań dnia i ustawienia są zapisywane tylko na twoim urządzeniu. Aktualizacja gry ich nie usuwa. Jeśli usuniesz aplikację, zostaną usunięte razem z nią.'],
+      ['Przypomnienie.', 'Jeśli włączysz w Ustawieniach codzienne przypomnienie, zostanie ono zaplanowane jako lokalne powiadomienie bezpośrednio na twoim urządzeniu. Nic nie jest przy tym wysyłane.'],
+      ['Zakup w aplikacji.', 'Resztę gry odblokowuje jednorazowy zakup w App Store. Płatność obsługuje Apple zgodnie ze swoją polityką prywatności. Twórca gry nie widzi twoich danych płatniczych ani twojej tożsamości.'],
+      ['Bez internetu.', 'Gra działa całkowicie offline. Z internetem łączy się tylko App Store podczas zakupu lub przywracania zakupu.'],
+      ['Dzieci.', 'Gra jest odpowiednia dla dzieci i nie ma reklam. Zakupy w App Store podlegają ustawieniom rodzicielskim (Pytaj przed kupnem, Czas przed ekranem). Jedyny link w grze prowadzi do naszej strony faltynekgames.cz.'],
+      ['Zmiany.', 'Jeśli ta polityka się zmieni, aktualną wersję znajdziesz na tej stronie.']
+    ]
+  },
+  en: {
+    name: 'Acorn: Brain Games',
+    sup: ['Thanks for playing Acorn: Brain Games! If you have a question, found a bug or have an idea for an improvement, write to us at {mail}. We usually reply within a few days.'],
+    askP: 'Please include in your message:',
+    ask: ['your device model (e.g. iPhone 17)', 'your iOS or iPadOS version', 'a short description of the problem'],
+    note: 'A screenshot helps a lot.',
+    faq: [
+      ['What’s free and what do I pay for?', 'The first 7 levels are free to play. The rest of the game unlocks with a one-time in-app payment. There’s no subscription and no ads.'],
+      ['I’ve paid for the game, but it’s locked on a new device (or after reinstalling).', 'Use Restore Purchases in the game. You need to be signed in with the same Apple Account you used to buy it. You won’t have to pay again.'],
+      ['Do I need an account or an internet connection?', 'No. The game works fully offline and doesn’t need an account.'],
+      ['Do you collect any data about me?', 'No. The game doesn’t send any data. Games in progress and statistics are stored only on your device.'],
+      ['Will I lose my game in progress or my statistics when I update?', 'No, they’re kept when you update. But if you delete the app, they’re deleted along with it.'],
+      ['What is the daily challenge?', 'Every day there’s one game and one puzzle, the same for every player. Finished challenges show up in the calendar as acorns, and you can catch up on missed days in the archive.'],
+      ['How does the reminder work?', 'In Settings you can turn on one daily reminder at a time you choose. It only arrives if you haven’t finished today’s challenge yet.'],
+      ['Which devices is the game for?', 'iPhone and iPad.']
+    ],
+    plat: 'Acorn: Brain Games is for iPhone and iPad (iOS and iPadOS 27 or later). The first 7 levels are free, and a one-time in-app payment unlocks the rest of the game. No ads, no subscription, no account and no data collection – it works fully offline.',
+    privDate: 'Effective December 19, 2026',
+    priv: [
+      ['No personal data.', 'Acorn: Brain Games does not collect any personal data, sends nothing to any server and shares nothing with anyone. It has no accounts or sign-in, no ads, no analytics and no tracking, and it uses no third-party services.'],
+      ['Stored on your device.', 'Games in progress, statistics, favourite games, acorns from daily challenges and settings are stored only on your device. They’re kept when the game updates. If you delete the app, they’re deleted along with it.'],
+      ['Reminder.', 'If you turn on the daily reminder in Settings, it’s scheduled as a local notification right on your device. Nothing is sent anywhere.'],
+      ['In-app purchase.', 'The rest of the game is unlocked with a one-time purchase on the App Store. Apple processes the payment under its own privacy policy. The developer never sees your payment details or your identity.'],
+      ['No internet.', 'The game works fully offline. Only the App Store connects to the internet when you buy or restore a purchase.'],
+      ['Children.', 'The game is suitable for children and has no ads. App Store purchases follow parental settings (Ask to Buy, Screen Time). The only link in the game leads to our website, faltynekgames.cz.'],
+      ['Changes.', 'If this policy changes, you’ll find the current version on this page.']
+    ]
+  },
+  'pt-BR': {
+    name: 'Acorn: Brain Games',
+    sup: ['Obrigado por jogar Acorn: Brain Games! Se você tiver alguma dúvida, encontrou um erro ou tem uma ideia de melhoria, escreva para {mail}. Normalmente respondemos em poucos dias.'],
+    askP: 'Na mensagem, informe por favor:',
+    ask: ['o modelo do aparelho (por exemplo, iPhone 17)', 'a versão do iOS ou iPadOS', 'uma breve descrição do problema'],
+    note: 'Uma captura de tela ajuda muito.',
+    faq: [
+      ['O que é grátis e o que é pago?', 'Os primeiros 7 níveis são grátis. O resto do jogo é desbloqueado com um pagamento único dentro do app. Não há assinatura nem anúncios.'],
+      ['Já paguei pelo jogo, mas em um aparelho novo (ou depois de reinstalar) ele está bloqueado.', 'Use a opção Restaurar compras no jogo. Você precisa estar com a mesma Conta Apple usada na compra. Não é preciso pagar de novo.'],
+      ['Preciso de conta ou de conexão com a internet?', 'Não. O jogo funciona totalmente offline e não precisa de conta.'],
+      ['Vocês coletam algum dado sobre mim?', 'Não. O jogo não envia nenhum dado. Os jogos em andamento e as estatísticas ficam salvos só no seu aparelho.'],
+      ['Vou perder o jogo em andamento ou as estatísticas ao atualizar?', 'Não, eles continuam salvos após a atualização. Mas, se você apagar o app, eles são apagados junto.'],
+      ['O que é o desafio diário?', 'Todo dia há um jogo com um desafio, o mesmo para todos os jogadores. Os desafios concluídos aparecem no calendário como bolotas, e os dias perdidos podem ser jogados no arquivo.'],
+      ['Como funciona o lembrete?', 'Nos Ajustes você pode ativar um lembrete por dia no horário que escolher. Ele só aparece se você ainda não concluiu o desafio de hoje.'],
+      ['Para quais aparelhos é o jogo?', 'Para iPhone e iPad.']
+    ],
+    plat: 'Acorn: Brain Games é para iPhone e iPad (iOS e iPadOS 27 ou posterior). Os primeiros 7 níveis são grátis e um pagamento único dentro do app desbloqueia o resto do jogo. Sem anúncios, assinatura, conta ou coleta de dados, e funciona totalmente offline.',
+    privDate: 'Em vigor desde 19 de dezembro de 2026',
+    priv: [
+      ['Nenhum dado pessoal.', 'O Acorn: Brain Games não coleta nenhum dado pessoal, não envia nada para servidores e não compartilha nada com ninguém. Não tem contas nem login, anúncios, análises ou rastreamento e não usa serviços de terceiros.'],
+      ['Armazenamento no aparelho.', 'Partidas em andamento, estatísticas, jogos favoritos, bolotas dos desafios diários e ajustes ficam salvos só no seu aparelho. Eles são mantidos quando o jogo é atualizado. Se você apagar o app, eles são apagados junto.'],
+      ['Lembrete.', 'Se você ativar o lembrete diário nos Ajustes, ele é agendado como uma notificação local diretamente no seu aparelho. Nada é enviado.'],
+      ['Compra no app.', 'O resto do jogo é desbloqueado com uma compra única na App Store. O pagamento é processado pela Apple conforme a política de privacidade dela. O desenvolvedor não vê seus dados de pagamento nem sua identidade.'],
+      ['Sem internet.', 'O jogo funciona totalmente offline. Só a App Store se conecta à internet na hora de comprar ou restaurar uma compra.'],
+      ['Crianças.', 'O jogo é adequado para crianças e não tem anúncios. As compras na App Store seguem os ajustes dos pais (Pedir Permissão para Comprar, Tempo de Uso). O único link do jogo leva ao nosso site, faltynekgames.cz.'],
+      ['Alterações.', 'Se esta política mudar, você encontrará a versão atual nesta página.']
+    ]
+  },
+  fr: {
+    name: 'Acorn: Brain Games',
+    sup: ['Merci de jouer à Acorn: Brain Games ! Si vous avez une question, avez trouvé un bug ou avez une idée d’amélioration, écrivez-nous à {mail}. Nous répondons généralement en quelques jours.'],
+    askP: 'Merci d’indiquer dans votre message :',
+    ask: ['le modèle de votre appareil (par ex. iPhone 17)', 'votre version d’iOS ou d’iPadOS', 'une courte description du problème'],
+    note: 'Une capture d’écran aide beaucoup.',
+    faq: [
+      ['Qu’est-ce qui est gratuit et qu’est-ce qui est payant ?', 'Les 7 premiers niveaux sont gratuits. Le reste du jeu se débloque avec un paiement unique dans l’app. Il n’y a ni abonnement ni publicité.'],
+      ['J’ai payé le jeu, mais il est verrouillé sur un nouvel appareil (ou après une réinstallation).', 'Utilisez l’option Restaurer les achats dans le jeu. Vous devez être connecté avec le même compte Apple que lors de l’achat. Vous n’aurez pas à payer de nouveau.'],
+      ['Ai-je besoin d’un compte ou d’une connexion Internet ?', 'Non. Le jeu fonctionne entièrement hors ligne et ne nécessite aucun compte.'],
+      ['Collectez-vous des données sur moi ?', 'Non. Le jeu n’envoie aucune donnée. Les parties en cours et les statistiques sont enregistrées uniquement sur votre appareil.'],
+      ['Vais-je perdre ma partie en cours ou mes statistiques lors d’une mise à jour ?', 'Non, elles sont conservées lors d’une mise à jour. En revanche, si vous supprimez l’app, elles sont supprimées avec elle.'],
+      ['Qu’est-ce que le défi du jour ?', 'Chaque jour, un jeu et un défi vous attendent, les mêmes pour tous les joueurs. Les défis réussis apparaissent dans le calendrier sous forme de glands, et vous pouvez rattraper les jours manqués dans les archives.'],
+      ['Comment fonctionne le rappel ?', 'Dans les Réglages, vous pouvez activer un rappel par jour à l’heure de votre choix. Il n’arrive que si vous n’avez pas encore réussi le défi du jour.'],
+      ['Sur quels appareils peut-on jouer ?', 'Sur iPhone et iPad.']
+    ],
+    plat: 'Acorn: Brain Games est disponible sur iPhone et iPad (iOS et iPadOS 27 ou ultérieur). Les 7 premiers niveaux sont gratuits, puis un paiement unique dans l’app débloque le reste du jeu. Sans publicité, abonnement, compte ni collecte de données, il fonctionne entièrement hors ligne.',
+    privDate: 'En vigueur depuis le 19 décembre 2026',
+    priv: [
+      ['Aucune donnée personnelle.', 'Acorn: Brain Games ne collecte aucune donnée personnelle, n’envoie rien à aucun serveur et ne partage rien avec personne. Il n’a ni compte ni connexion, ni publicité, ni outils d’analyse, ni suivi, et n’utilise aucun service tiers.'],
+      ['Stockage sur l’appareil.', 'Les parties en cours, les statistiques, les jeux favoris, les glands des défis du jour et les réglages sont enregistrés uniquement sur votre appareil. Ils sont conservés lors des mises à jour. Si vous supprimez l’app, ils sont supprimés avec elle.'],
+      ['Rappel.', 'Si vous activez le rappel quotidien dans les Réglages, il est programmé comme une notification locale directement sur votre appareil. Rien n’est envoyé.'],
+      ['Achat intégré.', 'Le reste du jeu se débloque avec un achat unique sur l’App Store. Le paiement est traité par Apple selon sa propre politique de confidentialité. Le développeur ne voit ni vos données de paiement ni votre identité.'],
+      ['Sans Internet.', 'Le jeu fonctionne entièrement hors ligne. Seul l’App Store se connecte à Internet lors d’un achat ou d’une restauration d’achat.'],
+      ['Enfants.', 'Le jeu convient aux enfants et ne contient aucune publicité. Les achats sur l’App Store suivent les réglages parentaux (Demander l’autorisation d’acheter, Temps d’écran). Le seul lien du jeu mène à notre site faltynekgames.cz.'],
+      ['Modifications.', 'Si cette politique change, vous trouverez la version à jour sur cette page.']
+    ]
+  }
 }
 };
 
-/* Vykreslení stránky podpory jedné hry (podpora-rezi.html, podpora-zyraball.html, podpora-sudoku-zalud.html) */
+/* Vykreslení stránky podpory jedné hry (podpora-rezi.html, podpora-zyraball.html, podpora-sudoku-zalud.html, podpora-acorn-brain-games.html) */
 (function(){
   const MAIL = 'faltynekgames@icloud.com';
   const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');

@@ -13,7 +13,7 @@
      html lang, og:url/og:locale a malý skript, který staré odkazy ?lang=xx přesměruje na novou adresu;
    - přepíše sitemap.xml (bez ?lang=, s hreflang odkazy).
 
-   Po každé změně textu v i18n.js, rezi-data.js, zyraball-data.js, sudoku-data.js, podpora-data.js
+   Po každé změně textu v i18n.js, rezi-data.js, zyraball-data.js, sudoku-data.js, acorn-data.js, podpora-data.js
    nebo v HTML stránek stačí generátor spustit znovu. Nic nestahuje a nepotřebuje žádné balíčky. */
 'use strict';
 const fs = require('fs');

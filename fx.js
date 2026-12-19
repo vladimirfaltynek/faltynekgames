@@ -2,7 +2,7 @@
    Načítat PŘED i18n.js. */
 {
 /* ===== App Store: po vydání hry stačí sem doplnit její Apple ID (číslo z odkazu apps.apple.com/app/id…) ===== */
-const APPS = { rezi:'6829424128', zyraball:'6838043397', sudoku:'6848313660', driftholm:'', wickstorm:'', septarium:'' };
+const APPS = { rezi:'6829424128', zyraball:'6838043397', sudoku:'6848313660', acorn:'', driftholm:'', wickstorm:'', septarium:'' };
 const APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.8-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.2zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>';
 const badge = (id, cls) => '<a class="asb' + (cls ? ' ' + cls : '') + '" href="https://apps.apple.com/app/id' + id + '">' + APPLE + '<span><small data-i="as_pre">Stáhnout v</small><b>App Store</b></span></a>';
 document.querySelectorAll('[data-slot]').forEach(el => {
@@ -31,6 +31,7 @@ document.addEventListener('fg-lang', e => {
     if (md.dataset.mdRezi && window.REZI) d = (REZI[l] || REZI.cs).desc;
     if (md.dataset.mdZyra && window.ZYRA) d = (ZYRA[l] || ZYRA.cs).desc;
     if (md.dataset.mdSudoku && window.SUDOKU) d = (SUDOKU[l] || SUDOKU.cs).desc;
+    if (md.dataset.mdAcorn && window.ACORN) d = (ACORN[l] || ACORN.cs).desc;
     if (md.dataset.mdGame && window.PODPORA) {
       const g = PODPORA[md.dataset.mdGame], n = g && (g[l] || g.cs).name;
       if (n) d = FG.t('md_sup_game').replace('{g}', n);
@@ -45,11 +46,11 @@ document.addEventListener('fg-lang', e => {
 const schema = l => {
   const el = document.getElementById('ld'); if (!el) return;
   let d; try { d = JSON.parse(el.textContent); } catch (x) { return; }
-  const K = { rezi:'rezi_d', zyraball:'zyra_d', sudoku:'sudoku_d', driftholm:'drift_d', wickstorm:'wick_d', septarium:'sept_d' };
+  const K = { rezi:'rezi_d', zyraball:'zyra_d', sudoku:'sudoku_d', acorn:'acorn_d', driftholm:'drift_d', wickstorm:'wick_d', septarium:'sept_d' };
   const site = 'https://faltynekgames.cz/', u = p => site + (FG.url ? FG.url(l, p || 'index.html').replace(/^\.\/$/, '') : p);
   d['@graph'] = d['@graph'].filter(n => n['@type'] !== 'BreadcrumbList');
   d['@graph'].forEach(n => {
-    const k = (n['@id'] || '').split('#')[1]; if (K[k]) n.description = FG.t(K[k]); if (k === 'rezi') n.name = FG.t('rezi_n'); if (k === 'zyraball') n.name = FG.t('zyra_n'); if (k === 'sudoku') n.name = FG.t('sudoku_n');
+    const k = (n['@id'] || '').split('#')[1]; if (K[k]) n.description = FG.t(K[k]); if (k === 'rezi') n.name = FG.t('rezi_n'); if (k === 'zyraball') n.name = FG.t('zyra_n'); if (k === 'sudoku') n.name = FG.t('sudoku_n'); if (k === 'acorn') n.name = FG.t('acorn_n');
     /* odkaz na stránku hry v jazyce této stránky (identifikátory @id zůstávají stejné) */
     if (k && k !== 'org' && typeof n.url === 'string' && n.url.indexOf(site) === 0) { const m = n.url.slice(site.length).replace(/^[a-z]{2}(-br)?\//, ''); if (m === '' || /^[\w-]+\.html$/.test(m)) n.url = u(m || 'index.html'); }
   });
@@ -58,6 +59,7 @@ const schema = l => {
   if (page === 'podpora-rezi.html' || page === 'rezi.html') C.push([FG.t('rezi_n'), page]);
   if (page === 'podpora-zyraball.html' || page === 'zyraball.html') C.push([FG.t('zyra_n'), page]);
   if (page === 'podpora-sudoku-zalud.html' || page === 'sudoku-zalud.html') C.push([FG.t('sudoku_n'), page]);
+  if (page === 'podpora-acorn-brain-games.html' || page === 'acorn-brain-games.html') C.push([FG.t('acorn_n'), page]);
   if (C.length > 1) d['@graph'].push({ '@type': 'BreadcrumbList', itemListElement: C.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c[0], item: u(c[1]) })) });
   el.textContent = JSON.stringify(d);
 };
