@@ -27,8 +27,8 @@ window.SUDOKU={
 "free": [["Úplně zdarma", "Celá hra bez placení. Nikdy po vás nebude nic chtít zaplatit."], ["Bez reklam", "Nic neruší, žádná vyskakovací okna."], ["Bez nákupů v aplikaci", "Žádné balíčky, mince ani předplatné."], ["Bez účtu", "Žádná registrace ani přihlašování."], ["Bez sběru dat", "Hra nic neodesílá. Hry a statistiky zůstávají jen ve vašem zařízení."], ["Hraje i bez internetu", "Ve vlaku, v letadle i na chalupě."]],
 "shotsH": "Obrázky ze hry",
 "shotsLead": "Snímky přímo ze hry na iPhonu. Klepnutím otevřete obrázek ve větší velikosti.",
-"ctaH": "Sudoku Žalud už brzy v App Storu",
-"ctaP": "Hru právě připravujeme k vydání. Bude úplně zdarma pro iPhone i iPad.",
+"ctaH": "Sudoku Žalud čeká v App Storu",
+"ctaP": "Úplně zdarma, bez reklam a bez nákupů. Pro iPhone i iPad.",
 "legal": "Apple, logo Apple, iPhone a iPad jsou ochranné známky společnosti Apple Inc. registrované v USA a dalších zemích a oblastech. App Store je servisní známka společnosti Apple Inc.",
 "support": {
 "h": "Podpora",
@@ -61,12 +61,12 @@ window.SUDOKU={
 ["Žánr", "logická hra, klasické sudoku 9×9"],
 ["Obsah", "4 obtížnosti, denní sudoku, statistiky"],
 ["Cena", "zdarma, bez reklam a bez nákupů v aplikaci"],
-["Vydání", "připravujeme"],
+["Vydání", "prosinec 2026"],
 ["Jazyky", "čeština, slovenština, angličtina, němčina, francouzština, španělština, italština, polština, portugalština"]
 ],
 "artH": "Ikona a hlavní obrázky",
 "art": ["Ikona (PNG)", "Hlavní obrázek", "Plakát"],
-"contact": "Chcete vědět o vydání jako první, nebo máte dotaz? Napište mi:"
+"contact": "Máte ke hře dotaz? Napište mi:"
 },
 "alts": {
 "key": "Sudoku Žalud – žalud s tužkou vedle iPhonu se sudoku v podzimním lese",
@@ -102,8 +102,8 @@ window.SUDOKU={
 "free": [["Úplne zadarmo", "Celá hra bez platenia. Nikdy od vás nebude nič chcieť zaplatiť."], ["Bez reklám", "Nič neruší, žiadne vyskakovacie okná."], ["Bez nákupov v aplikácii", "Žiadne balíčky, mince ani predplatné."], ["Bez účtu", "Žiadna registrácia ani prihlasovanie."], ["Bez zberu údajov", "Hra nič neodosiela. Hry a štatistiky zostávajú len vo vašom zariadení."], ["Hrá aj bez internetu", "Vo vlaku, v lietadle aj na chalupe."]],
 "shotsH": "Obrázky z hry",
 "shotsLead": "Snímky priamo z hry na iPhone. Ťuknutím otvoríte obrázok vo väčšej veľkosti.",
-"ctaH": "Sudoku Žaluď už čoskoro v App Store",
-"ctaP": "Hru práve pripravujeme na vydanie. Bude úplne zadarmo pre iPhone aj iPad.",
+"ctaH": "Sudoku Žaluď čaká v App Store",
+"ctaP": "Úplne zadarmo, bez reklám a bez nákupov. Pre iPhone aj iPad.",
 "legal": "Apple, logo Apple, iPhone a iPad sú ochranné známky spoločnosti Apple Inc. registrované v USA a ďalších krajinách a oblastiach. App Store je servisná známka spoločnosti Apple Inc.",
 "support": {
 "h": "Podpora",
@@ -136,12 +136,12 @@ window.SUDOKU={
 ["Žáner", "logická hra, klasické sudoku 9×9"],
 ["Obsah", "4 obťažnosti, denné sudoku, štatistiky"],
 ["Cena", "zadarmo, bez reklám a bez nákupov v aplikácii"],
-["Vydanie", "pripravujeme"],
+["Vydanie", "december 2026"],
 ["Jazyky", "čeština, slovenčina, angličtina, nemčina, francúzština, španielčina, taliančina, poľština, portugalčina"]
 ],
 "artH": "Ikona a hlavné obrázky",
 "art": ["Ikona (PNG)", "Hlavný obrázok", "Plagát"],
-"contact": "Chcete sa o vydaní dozvedieť ako prví alebo máte otázku? Napíšte mi:"
+"contact": "Máte k hre otázku? Napíšte mi:"
 },
 "alts": {
 "key": "Sudoku Žaluď – žaluď s ceruzkou vedľa iPhonu so sudoku v jesennom lese",
@@ -177,8 +177,8 @@ window.SUDOKU={
 "free": [["Komplett kostenlos", "Das ganze Spiel gratis. Es will nie Geld von dir."], ["Ohne Werbung", "Nichts stört, keine Pop-ups."], ["Ohne In-App-Käufe", "Keine Pakete, Münzen oder Abos."], ["Ohne Konto", "Keine Registrierung, keine Anmeldung."], ["Keine Datensammlung", "Das Spiel sendet nichts. Spielstände und Statistik bleiben auf deinem Gerät."], ["Auch offline spielbar", "Im Zug, im Flugzeug oder in der Hütte."]],
 "shotsH": "Bilder aus dem Spiel",
 "shotsLead": "Screenshots direkt aus dem Spiel auf dem iPhone. Tippe auf ein Bild, um es größer zu sehen.",
-"ctaH": "Sudoku Eichel kommt bald in den App Store",
-"ctaP": "Wir bereiten gerade den Release vor. Das Spiel wird komplett kostenlos für iPhone und iPad.",
+"ctaH": "Sudoku Eichel wartet im App Store",
+"ctaP": "Komplett kostenlos, ohne Werbung und ohne Käufe. Für iPhone und iPad.",
 "legal": "Apple, das Apple Logo, iPhone und iPad sind Marken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind. App Store ist eine Dienstleistungsmarke der Apple Inc.",
 "support": {
 "h": "Support",
@@ -211,12 +211,12 @@ window.SUDOKU={
 ["Genre", "Logikspiel, klassisches 9×9-Sudoku"],
 ["Inhalt", "4 Schwierigkeitsstufen, Tägliches Sudoku, Statistik"],
 ["Preis", "kostenlos, ohne Werbung und ohne In-App-Käufe"],
-["Release", "in Vorbereitung"],
+["Release", "Dezember 2026"],
 ["Sprachen", "Tschechisch, Slowakisch, Englisch, Deutsch, Französisch, Spanisch, Italienisch, Polnisch, Portugiesisch"]
 ],
 "artH": "Icon und Key Art",
 "art": ["Icon (PNG)", "Key Art", "Poster"],
-"contact": "Du willst als Erster vom Release erfahren oder hast eine Frage? Schreib mir:"
+"contact": "Du hast eine Frage zum Spiel? Schreib mir:"
 },
 "alts": {
 "key": "Sudoku Eichel – Eichel mit Bleistift neben einem iPhone mit Sudoku im Herbstwald",
@@ -252,8 +252,8 @@ window.SUDOKU={
 "free": [["Completamente gratis", "Tutto il gioco senza pagare. Non ti chiederà mai soldi."], ["Senza pubblicità", "Niente distrazioni, nessun pop-up."], ["Senza acquisti in-app", "Niente pacchetti, monete o abbonamenti."], ["Senza account", "Nessuna registrazione, nessun login."], ["Nessuna raccolta di dati", "Il gioco non invia nulla. Partite e statistiche restano solo sul tuo dispositivo."], ["Si gioca anche offline", "In treno, in aereo o in montagna."]],
 "shotsH": "Immagini dal gioco",
 "shotsLead": "Schermate prese direttamente dal gioco su iPhone. Tocca un’immagine per ingrandirla.",
-"ctaH": "Sudoku Ghianda arriva presto su App Store",
-"ctaP": "Stiamo preparando l’uscita. Sarà completamente gratis per iPhone e iPad.",
+"ctaH": "Sudoku Ghianda ti aspetta su App Store",
+"ctaP": "Completamente gratis, senza pubblicità né acquisti. Per iPhone e iPad.",
 "legal": "Apple, il logo Apple, iPhone e iPad sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi e regioni. App Store è un marchio di servizio di Apple Inc.",
 "support": {
 "h": "Assistenza",
@@ -286,12 +286,12 @@ window.SUDOKU={
 ["Genere", "gioco di logica, sudoku classico 9×9"],
 ["Contenuti", "4 livelli di difficoltà, Sudoku del giorno, statistiche"],
 ["Prezzo", "gratis, senza pubblicità né acquisti in-app"],
-["Uscita", "in arrivo"],
+["Uscita", "dicembre 2026"],
 ["Lingue", "ceco, slovacco, inglese, tedesco, francese, spagnolo, italiano, polacco, portoghese"]
 ],
 "artH": "Icona e immagini principali",
 "art": ["Icona (PNG)", "Immagine principale", "Poster"],
-"contact": "Vuoi sapere per primo quando esce o hai una domanda? Scrivimi:"
+"contact": "Hai una domanda sul gioco? Scrivimi:"
 },
 "alts": {
 "key": "Sudoku Ghianda – una ghianda con la matita accanto a un iPhone con il sudoku in un bosco d’autunno",
@@ -327,8 +327,8 @@ window.SUDOKU={
 "free": [["Totalmente gratis", "Todo el juego sin pagar. Nunca te pedirá dinero."], ["Sin anuncios", "Nada te distrae, sin ventanas emergentes."], ["Sin compras dentro de la app", "Sin paquetes, monedas ni suscripciones."], ["Sin cuenta", "Sin registros ni inicios de sesión."], ["Sin recopilar datos", "El juego no envía nada. Partidas y estadísticas se quedan solo en tu dispositivo."], ["Se juega sin internet", "En el tren, en el avión o en el pueblo."]],
 "shotsH": "Imágenes del juego",
 "shotsLead": "Capturas directamente del juego en iPhone. Toca una imagen para verla más grande.",
-"ctaH": "Sudoku Bellota llega pronto a la App Store",
-"ctaP": "Estamos preparando el lanzamiento. Será totalmente gratis para iPhone y iPad.",
+"ctaH": "Sudoku Bellota te espera en la App Store",
+"ctaP": "Totalmente gratis, sin anuncios ni compras. Para iPhone y iPad.",
 "legal": "Apple, el logotipo de Apple, iPhone y iPad son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc.",
 "support": {
 "h": "Soporte",
@@ -361,12 +361,12 @@ window.SUDOKU={
 ["Género", "juego de lógica, sudoku clásico de 9×9"],
 ["Contenido", "4 niveles de dificultad, sudoku diario, estadísticas"],
 ["Precio", "gratis, sin anuncios ni compras dentro de la app"],
-["Lanzamiento", "próximamente"],
+["Lanzamiento", "diciembre de 2026"],
 ["Idiomas", "checo, eslovaco, inglés, alemán, francés, español, italiano, polaco, portugués"]
 ],
 "artH": "Icono e imágenes principales",
 "art": ["Icono (PNG)", "Imagen principal", "Póster"],
-"contact": "¿Quieres enterarte el primero del lanzamiento o tienes una pregunta? Escríbeme:"
+"contact": "¿Tienes alguna pregunta sobre el juego? Escríbeme:"
 },
 "alts": {
 "key": "Sudoku Bellota – una bellota con un lápiz junto a un iPhone con un sudoku en un bosque otoñal",
@@ -402,8 +402,8 @@ window.SUDOKU={
 "free": [["Całkowicie za darmo", "Cała gra bez płacenia. Nigdy nie poprosi cię o pieniądze."], ["Bez reklam", "Nic nie rozprasza, żadnych wyskakujących okienek."], ["Bez zakupów w aplikacji", "Żadnych pakietów, monet ani subskrypcji."], ["Bez konta", "Bez rejestracji i logowania."], ["Bez zbierania danych", "Gra niczego nie wysyła. Rozgrywki i statystyki zostają tylko na twoim urządzeniu."], ["Działa bez internetu", "W pociągu, w samolocie czy na działce."]],
 "shotsH": "Obrazki z gry",
 "shotsLead": "Zrzuty ekranu prosto z gry na iPhonie. Stuknij obrazek, aby go powiększyć.",
-"ctaH": "Sudoku Żołądź już wkrótce w App Store",
-"ctaP": "Właśnie przygotowujemy premierę. Gra będzie całkowicie darmowa na iPhone’a i iPada.",
+"ctaH": "Sudoku Żołądź czeka w App Store",
+"ctaP": "Całkowicie za darmo, bez reklam i bez zakupów. Na iPhone’a i iPada.",
 "legal": "Apple, logo Apple, iPhone i iPad są znakami towarowymi Apple Inc., zastrzeżonymi w USA i innych krajach oraz regionach. App Store jest znakiem usługowym Apple Inc.",
 "support": {
 "h": "Pomoc",
@@ -436,12 +436,12 @@ window.SUDOKU={
 ["Gatunek", "gra logiczna, klasyczne sudoku 9×9"],
 ["Zawartość", "4 poziomy trudności, codzienne sudoku, statystyki"],
 ["Cena", "za darmo, bez reklam i bez zakupów w aplikacji"],
-["Premiera", "wkrótce"],
+["Premiera", "grudzień 2026"],
 ["Języki", "czeski, słowacki, angielski, niemiecki, francuski, hiszpański, włoski, polski, portugalski"]
 ],
 "artH": "Ikona i główne obrazy",
 "art": ["Ikona (PNG)", "Główny obraz", "Plakat"],
-"contact": "Chcesz jako pierwszy dowiedzieć się o premierze albo masz pytanie? Napisz do mnie:"
+"contact": "Masz pytanie o grę? Napisz do mnie:"
 },
 "alts": {
 "key": "Sudoku Żołądź – żołądź z ołówkiem obok iPhone’a z sudoku w jesiennym lesie",
@@ -477,8 +477,8 @@ window.SUDOKU={
 "free": [["Completely free", "The whole game, no payment. It will never ask you for money."], ["No ads", "Nothing to distract you, no pop-ups."], ["No in-app purchases", "No bundles, coins or subscriptions."], ["No account", "No sign-up, no login."], ["No data collection", "The game sends nothing. Your games and stats stay on your device."], ["Plays offline", "On the train, on a plane or at the cabin."]],
 "shotsH": "Screenshots",
 "shotsLead": "Taken straight from the game on iPhone. Tap an image to see it larger.",
-"ctaH": "Sudoku Acorn is coming soon to the App Store",
-"ctaP": "We’re getting it ready for release. It will be completely free for iPhone and iPad.",
+"ctaH": "Sudoku Acorn is waiting on the App Store",
+"ctaP": "Completely free, with no ads and no purchases. For iPhone and iPad.",
 "legal": "Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.",
 "support": {
 "h": "Support",
@@ -511,12 +511,12 @@ window.SUDOKU={
 ["Genre", "logic puzzle, classic 9×9 sudoku"],
 ["Content", "4 difficulty levels, Daily Sudoku, statistics"],
 ["Price", "free, no ads and no in-app purchases"],
-["Release", "coming soon"],
+["Release", "December 2026"],
 ["Languages", "Czech, Slovak, English, German, French, Spanish, Italian, Polish, Portuguese"]
 ],
 "artH": "Icon and key art",
 "art": ["Icon (PNG)", "Key art", "Poster"],
-"contact": "Want to hear about the launch first, or have a question? Write to me:"
+"contact": "Have a question about the game? Write to me:"
 },
 "alts": {
 "key": "Sudoku Acorn – an acorn holding a pencil next to an iPhone showing sudoku in an autumn forest",
@@ -552,8 +552,8 @@ window.SUDOKU={
 "free": [["Totalmente grátis", "O jogo inteiro sem pagar nada. Ele nunca vai pedir dinheiro."], ["Sem anúncios", "Nada para distrair, sem pop-ups."], ["Sem compras no app", "Sem pacotes, moedas ou assinaturas."], ["Sem conta", "Sem cadastro e sem login."], ["Sem coleta de dados", "O jogo não envia nada. Jogos e estatísticas ficam só no seu aparelho."], ["Funciona sem internet", "No ônibus, no avião ou no sítio."]],
 "shotsH": "Imagens do jogo",
 "shotsLead": "Capturas de tela direto do jogo no iPhone. Toque em uma imagem para ampliá-la.",
-"ctaH": "Sudoku Bolota chega em breve à App Store",
-"ctaP": "Estamos preparando o lançamento. Vai ser totalmente grátis para iPhone e iPad.",
+"ctaH": "Sudoku Bolota espera por você na App Store",
+"ctaP": "Totalmente grátis, sem anúncios e sem compras. Para iPhone e iPad.",
 "legal": "Apple, o logotipo da Apple, iPhone e iPad são marcas comerciais da Apple Inc., registradas nos EUA e em outros países e regiões. App Store é uma marca de serviço da Apple Inc.",
 "support": {
 "h": "Suporte",
@@ -586,12 +586,12 @@ window.SUDOKU={
 ["Gênero", "jogo de lógica, sudoku clássico 9×9"],
 ["Conteúdo", "4 níveis de dificuldade, Sudoku diário, estatísticas"],
 ["Preço", "grátis, sem anúncios e sem compras no app"],
-["Lançamento", "em breve"],
+["Lançamento", "dezembro de 2026"],
 ["Idiomas", "tcheco, eslovaco, inglês, alemão, francês, espanhol, italiano, polonês, português"]
 ],
 "artH": "Ícone e imagens principais",
 "art": ["Ícone (PNG)", "Imagem principal", "Pôster"],
-"contact": "Quer saber do lançamento antes de todo mundo ou tem alguma dúvida? Escreva para mim:"
+"contact": "Tem alguma dúvida sobre o jogo? Escreva para mim:"
 },
 "alts": {
 "key": "Sudoku Bolota – uma bolota com lápis ao lado de um iPhone com sudoku numa floresta de outono",
@@ -627,8 +627,8 @@ window.SUDOKU={
 "free": [["Entièrement gratuit", "Tout le jeu sans rien payer. Il ne vous demandera jamais d’argent."], ["Sans publicité", "Rien ne vous distrait, aucune fenêtre pop-up."], ["Sans achats intégrés", "Pas de packs, de pièces ni d’abonnement."], ["Sans compte", "Ni inscription ni connexion."], ["Aucune collecte de données", "Le jeu n’envoie rien. Parties et statistiques restent sur votre appareil."], ["Fonctionne hors ligne", "Dans le train, dans l’avion ou au chalet."]],
 "shotsH": "Images du jeu",
 "shotsLead": "Captures prises directement dans le jeu sur iPhone. Touchez une image pour l’agrandir.",
-"ctaH": "Sudoku Gland arrive bientôt sur l’App Store",
-"ctaP": "Nous préparons sa sortie. Il sera entièrement gratuit sur iPhone et iPad.",
+"ctaH": "Sudoku Gland t’attend sur l’App Store",
+"ctaP": "Entièrement gratuit, sans publicité ni achats. Pour iPhone et iPad.",
 "legal": "Apple, le logo Apple, iPhone et iPad sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.",
 "support": {
 "h": "Assistance",
@@ -661,12 +661,12 @@ window.SUDOKU={
 ["Genre", "jeu de logique, sudoku classique 9×9"],
 ["Contenu", "4 niveaux de difficulté, Sudoku du jour, statistiques"],
 ["Prix", "gratuit, sans publicité ni achats intégrés"],
-["Sortie", "bientôt disponible"],
+["Sortie", "décembre 2026"],
 ["Langues", "tchèque, slovaque, anglais, allemand, français, espagnol, italien, polonais, portugais"]
 ],
 "artH": "Icône et visuels",
 "art": ["Icône (PNG)", "Visuel principal", "Affiche"],
-"contact": "Vous voulez être prévenu de la sortie ou vous avez une question ? Écrivez-moi :"
+"contact": "Une question sur le jeu ? Écrivez-moi :"
 },
 "alts": {
 "key": "Sudoku Gland – un gland avec un crayon à côté d’un iPhone affichant un sudoku dans une forêt d’automne",

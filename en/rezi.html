@@ -17,7 +17,6 @@
 <link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/rezi.html">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rézi the Squirrel – storybook platformer for iPhone, iPad and Mac</title>
-<meta name="claude:search" content="Stránka hry Veverka Rézi na webu Faltynek Games. Pohádková skákačka pro iPhone, iPad a Mac s trailerem, popisem hry, informacemi pro rodiče, galerií snímků, podklady pro novináře, častými otázkami a ochranou soukromí v devíti jazycích.">
 <meta name="description" content="A storybook platformer for the whole family. 44 levels, two years in the forest, boss fights won by helping. No ads, no in-app purchases. iPhone, iPad and Mac." data-md-rezi="1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Faltynek Games">
@@ -54,12 +53,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&amp;display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: warm storybook, same system as the studio home page
-   IDEA the Rézi band of the home page opened up into a whole page
-   PICTURE key art and localized logo in the orange hero, trailer below
-   COLOUR Rézi orange #e8772a hero and CTA, paper #fbfaf7, forest green #2f5d3a for parents band
-   TYPE Archivo wide 800 for display, Archivo for text
-   LAYOUT hero split text/art; sections stack in one 1240px column; phone stacks title, art, buttons */
 :root{color-scheme:light;--bg:#fbfaf7;--ink:#141310;--mut:#5f5b53;--or:#e8772a;--gr:#2f5d3a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -151,7 +144,7 @@ footer{background:#141310;color:#cfcac0;padding:36px 0 44px;font-size:14px}
 @media(prefers-reduced-motion:reduce){.shots img{transition:none}html{scroll-behavior:auto}}
 
 
-/* POLISH: storybook depth for the Rézi page – warm glow, falling leaves, cards with lift */
+/* stránka Rézi: teplá záře, padající listí, karty */
 .hero{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(120% 90% at 85% 10%,#ffb15e 0,#e8772a 45%,#c9581a 100%);padding:clamp(48px,7vw,104px) 0 clamp(90px,10vw,150px)}
 .hero:before{content:"";position:absolute;inset:auto -10% -40% 30%;height:80%;border-radius:50%;background:radial-gradient(closest-side,#ffd59a88,transparent);z-index:-1}
 .hdec{position:absolute;inset:0;pointer-events:none;z-index:-1}
@@ -211,7 +204,7 @@ section.s h2.disp:after{content:"";display:block;width:64px;height:6px;border-ra
 .cta .ctaic img{width:100%;height:100%;object-fit:cover}
 @media(max-width:900px){.hbadge{left:auto;right:12px;bottom:-26px}.lf.hm{display:none}}
 @media(prefers-reduced-motion:reduce){.lf,.spk,.hbadge,.ctaic{animation:none}}
-/* NAV: white pill bar with game-coloured states, gradient rule under the header */
+/* horní nabídka */
 header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#ffb36b,#ff6f9c 35%,#7cc8ff 70%,#3fbf8f)}
 .hbar{height:76px}
 .idx{align-items:center;background:#fff;padding:5px;border-radius:30px;box-shadow:0 12px 30px -16px #0005,0 0 0 1px #0000000f;gap:2px}
@@ -224,7 +217,7 @@ header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;bac
 .idx{gap:0}.idx a{padding:7px 11px}.idx a:has(img){padding-left:5px}.idx a img{width:24px;height:24px}
 .idx{--gc:#e8772a}
 
-/* NAV2: dark bar with colour chips per game, so it stands out from the paper background */
+/* tmavá horní lišta s barvami her */
 .idx{background:#141310!important;padding:6px!important;gap:4px!important;box-shadow:0 16px 34px -14px #000a,inset 0 1px 0 #ffffff1f!important}
 .idx a{color:#fff!important;background:transparent;padding:8px 14px!important}
 .idx a:hover{background:#ffffff1c!important}
@@ -240,7 +233,6 @@ footer{position:relative}
 footer:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#ffb36b,#ff6f9c 35%,#7cc8ff 70%,#3fbf8f)}
 .idx a:hover{background:#e8772a55!important}
 
-/* VIS2 */
 .hero:after,.ghero .vis{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill='%23ffffff' opacity='.55'%3E%3Cpath transform='translate(40 60) scale(.9)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(300 40) scale(.6)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(210 300) scale(1.1)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Ccircle cx='150' cy='180' r='3'/%3E%3Ccircle cx='370' cy='230' r='2.5'/%3E%3Ccircle cx='90' cy='360' r='2'/%3E%3C/g%3E%3C/svg%3E") 0 0/420px 420px;opacity:.45;z-index:-1;pointer-events:none}
 .cta:after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill='%23ffffff' opacity='.55'%3E%3Cpath transform='translate(40 60) scale(.9)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(300 40) scale(.6)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(210 300) scale(1.1)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Ccircle cx='150' cy='180' r='3'/%3E%3Ccircle cx='370' cy='230' r='2.5'/%3E%3Ccircle cx='90' cy='360' r='2'/%3E%3C/g%3E%3C/svg%3E") 0 0/420px 420px;opacity:.4;z-index:-1}
 </style>

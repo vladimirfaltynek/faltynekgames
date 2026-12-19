@@ -53,12 +53,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&amp;display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: stained-glass arcade, same system as the Rézi page
-   IDEA the Zyraball band of the home page opened up into a whole page
-   PICTURE brass-framed logo plaque and localized key art in the raspberry hero, portrait trailer in a phone
-   COLOUR raspberry #c22a62 hero and CTA, paper #fbfaf7, plum #3b1530 free-to-try band, brass #d9a74a accents
-   TYPE Archivo wide 800 for display, Archivo for text
-   LAYOUT hero split text/art; sections stack in one 1240px column; phone stacks title, art, buttons */
 :root{color-scheme:light;--bg:#fbfaf7;--ink:#141310;--mut:#5f5b53;--or:#c22a62;--gr:#3b1530;--br:#d9a74a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -149,7 +143,7 @@ footer{background:#141310;color:#cfcac0;padding:36px 0 44px;font-size:14px}
 @media(max-width:600px){.feats,.plist,.shots{grid-template-columns:1fr}.lbtn b{display:none}.lbtn{padding:0 16px 0 8px}.facts div{grid-template-columns:1fr;gap:2px}.logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.shots img{transition:none}html{scroll-behavior:auto}}
 
-/* POLISH: stained glass depth – raspberry glow, floating crystals, brass rules */
+/* vitráž: malinová záře, plovoucí krystaly, mosazné linky */
 .hero{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(120% 90% at 85% 10%,#ff6f9c 0,#c22a62 45%,#8c1747 100%);padding:clamp(48px,7vw,104px) 0 clamp(90px,10vw,150px)}
 .hero:before{content:"";position:absolute;inset:auto -10% -40% 30%;height:80%;border-radius:50%;background:radial-gradient(closest-side,#ffb3cf66,transparent);z-index:-1}
 .hdec{position:absolute;inset:0;pointer-events:none;z-index:-1}
@@ -233,7 +227,7 @@ section.s h2.disp:after{content:"";display:block;width:64px;height:6px;border-ra
 @media(max-width:900px){.hbadge{left:auto;right:12px;bottom:-26px}.gm.hm{display:none}.tgrid,.build,.sgrid2{grid-template-columns:1fr}.art{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.feats{grid-template-columns:1fr}.zlogo{width:min(100%,340px)}.tphone{width:min(100%,300px)}}
 @media(prefers-reduced-motion:reduce){.gm,.spk,.hbadge,.ctaic{animation:none}}
-/* NAV: white pill bar with game-coloured states, gradient rule under the header */
+/* horní nabídka */
 header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#ffb36b,#ff6f9c 35%,#7cc8ff 70%,#3fbf8f)}
 .hbar{height:76px}
 .idx{align-items:center;background:#fff;padding:5px;border-radius:30px;box-shadow:0 12px 30px -16px #0005,0 0 0 1px #0000000f;gap:2px}
@@ -246,7 +240,7 @@ header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;bac
 .idx{gap:0}.idx a{padding:7px 11px}.idx a:has(img){padding-left:5px}.idx a img{width:24px;height:24px}
 .idx{--gc:#c22a62}
 
-/* NAV2: dark bar with colour chips per game, so it stands out from the paper background */
+/* tmavá horní lišta s barvami her */
 .idx{background:#141310!important;padding:6px!important;gap:4px!important;box-shadow:0 16px 34px -14px #000a,inset 0 1px 0 #ffffff1f!important}
 .idx a{color:#fff!important;background:transparent;padding:8px 14px!important}
 .idx a:hover{background:#ffffff1c!important}

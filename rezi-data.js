@@ -1,4 +1,4 @@
-/* Data hry Rézi převzatá z podkladů původního webu (site_texts.py) */
+/* Data hry Rézi převzatá z podkladů původního webu */
 window.REZI={
 "cs": {
 "title": "Veverka Rézi – pohádková skákačka pro iPhone, iPad a Mac",

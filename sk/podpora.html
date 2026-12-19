@@ -52,10 +52,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&amp;display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: calm, helpful, same system as the studio home page
-   IDEA the home-screen dock again, but each icon opens a help desk painted in the game's colour
-   COLOUR paper #fbfaf7, game colour per card and per game hero band
-   TYPE Archivo wide 850 for display, Archivo for text */
 :root{color-scheme:light;--bg:#fbfaf7;--ink:#141310;--mut:#5f5b53}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -121,7 +117,7 @@ a.g:hover{transform:translateY(-8px);box-shadow:0 30px 44px -18px #0008}
 @media(max-width:900px){.idx{display:none}.lbtn{margin-left:auto}.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.more{grid-template-columns:1fr}}
 @media(max-width:600px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.g{min-height:220px;border-radius:22px}.field{border-radius:28px}.logo img{height:38px}.lbtn b{display:none}.lbtn{padding:0 16px 0 8px}}
 @media(prefers-reduced-motion:reduce){.g{transition:none}}
-/* DECO: soft colour blobs, floating game icons and sparkles in the dock palette */
+/* dekorace: barevné skvrny, plovoucí ikony her a jiskřičky */
 .htop{position:relative;isolation:isolate}
 .htop>*{position:relative;z-index:1}
 .htop .deco{position:absolute;inset:-60px 0 -40px;z-index:0;pointer-events:none}
@@ -151,7 +147,7 @@ a.g:hover{transform:translateY(-8px);box-shadow:0 30px 44px -18px #0008}
 @media(max-width:900px){.more{grid-template-columns:1fr!important}.env{rotate:0deg}}
 
 @media(max-width:900px){.htop .fic,.htop .bub{display:none}}
-/* NAV: white pill bar with game-coloured states, gradient rule under the header */
+/* horní nabídka */
 header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#ffb36b,#ff6f9c 35%,#7cc8ff 70%,#3fbf8f)}
 .hbar{height:76px}
 .idx{align-items:center;background:#fff;padding:5px;border-radius:30px;box-shadow:0 12px 30px -16px #0005,0 0 0 1px #0000000f;gap:2px}
@@ -163,7 +159,7 @@ header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;bac
 .idx .sep{flex:none;width:1px;height:22px;margin:0 3px;background:#00000018}
 .idx{gap:0}.idx a{padding:7px 11px}.idx a:has(img){padding-left:5px}.idx a img{width:24px;height:24px}
 
-/* NAV2: dark bar with colour chips per game, so it stands out from the paper background */
+/* tmavá horní lišta s barvami her */
 .idx{background:#141310!important;padding:6px!important;gap:4px!important;box-shadow:0 16px 34px -14px #000a,inset 0 1px 0 #ffffff1f!important}
 .idx a{color:#fff!important;background:transparent;padding:8px 14px!important}
 .idx a:hover{background:#ffffff1c!important}

@@ -52,10 +52,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&amp;display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: calm, helpful, same system as the studio home page
-   IDEA the home-screen dock again, but each icon opens a help desk painted in the game's colour
-   COLOUR paper #fbfaf7, game colour per card and per game hero band
-   TYPE Archivo wide 850 for display, Archivo for text */
 :root{color-scheme:light;--bg:#fbfaf7;--ink:#141310;--mut:#5f5b53}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -146,7 +142,7 @@ aside{position:sticky;top:88px}
 @media(max-width:900px){.idx{display:none}.lbtn{margin-left:auto}.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.body{grid-template-columns:1fr}aside{position:static}}
 @media(max-width:600px){.logo img{height:38px}.lbtn b{display:none}.lbtn{padding:0 16px 0 8px}.gh{flex-direction:column;align-items:flex-start}}
 
-/* NAV: white pill bar with game-coloured states, gradient rule under the header */
+/* horní nabídka */
 header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#ffb36b,#ff6f9c 35%,#7cc8ff 70%,#3fbf8f)}
 .hbar{height:76px}
 .idx{align-items:center;background:#fff;padding:5px;border-radius:30px;box-shadow:0 12px 30px -16px #0005,0 0 0 1px #0000000f;gap:2px}
@@ -158,7 +154,7 @@ header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;bac
 .idx .sep{flex:none;width:1px;height:22px;margin:0 3px;background:#00000018}
 .idx{gap:0}.idx a{padding:7px 11px}.idx a:has(img){padding-left:5px}.idx a img{width:24px;height:24px}
 
-/* NAV2: dark bar with colour chips per game, so it stands out from the paper background */
+/* tmavá horní lišta s barvami her */
 .idx{background:#141310!important;padding:6px!important;gap:4px!important;box-shadow:0 16px 34px -14px #000a,inset 0 1px 0 #ffffff1f!important}
 .idx a{color:#fff!important;background:transparent;padding:8px 14px!important}
 .idx a:hover{background:#ffffff1c!important}
@@ -179,7 +175,6 @@ footer:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;backg
 .gh .ic{box-shadow:0 0 0 5px #fff,0 26px 44px -16px #000a!important;rotate:-6deg}
 .body{padding-top:clamp(20px,3vw,40px)!important}
 
-/* VIS2 */
 .hero:after,.ghero .vis{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill='%23ffffff' opacity='.55'%3E%3Cpath transform='translate(40 60) scale(.9)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(300 40) scale(.6)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Cpath transform='translate(210 300) scale(1.1)' d='M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z'/%3E%3Ccircle cx='150' cy='180' r='3'/%3E%3Ccircle cx='370' cy='230' r='2.5'/%3E%3Ccircle cx='90' cy='360' r='2'/%3E%3C/g%3E%3C/svg%3E") 0 0/420px 420px;opacity:.45;z-index:-1;pointer-events:none}
 .ghero{isolation:isolate}
 </style>
