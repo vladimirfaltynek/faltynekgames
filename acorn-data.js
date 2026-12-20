@@ -5,11 +5,11 @@
 window.ACORN={
 "cs": {
 "title": "Acorn: Brain Games – 60 logických her pro iPhone a iPad",
-"desc": "Šedesát logických, karetních a deskových her v jednom lese pro iPhone a iPad. Sudoku, mahjong, solitér, dáma, malovaná křížovka a další, denní výzva a bez reklam. Prvních 7 kol zdarma.",
-"nav": ["Hry","7 kol zdarma","Pro novináře","Podpora"],
+"desc": "Šedesát logických, karetních a deskových her v jednom lese pro iPhone a iPad. Sudoku, mahjong, solitér, dáma, malovaná křížovka a další, denní výzva, žádné reklamy ani nákupy. Úplně zdarma.",
+"nav": ["Hry","Úplně zdarma","Pro novináře","Podpora"],
 "name": "Acorn: Brain Games",
 "heroP": "Šedesát her pro chytrou hlavu v jednom kouzelném lese. Sudoku, mahjong, pasiánsy, deskové hry, logické mřížky i rychlé postřehovky – všechno v jedné aplikaci, bez reklam a klidně i bez internetu.",
-"points": ["60 her v jedné aplikaci","7 kol zdarma","Bez reklam","Hraje i bez internetu","iPhone · iPad"],
+"points": ["60 her v jedné aplikaci","Úplně zdarma","Bez reklam a nákupů","Hraje i bez internetu","iPhone · iPad"],
 "gameH": "60 her v šesti kategoriích",
 "gameLead": "Od klidných číselných hádanek po deskové hry proti lesu. Každá hra má několik obtížností, srozumitelná pravidla a úlohy, které nikdy nedojdou.",
 "count": "{n} her",
@@ -24,13 +24,13 @@ window.ACORN={
 "ipadH": "Pro iPhone i iPad",
 "ipadP": "Na iPadu se ovládání přesune vedle hrací desky, aby byla co největší. A pohodlně si zahraje každý.",
 "ticks": ["Velká tlačítka a písmo podle nastavení","Chyby poznáte i bez rozlišování barev","Popisky pro VoiceOver","Zvuky a vibrace jdou vypnout"],
-"freeH": "7 kol zdarma, pak jedna platba",
-"freeLead": "Hru si nejdřív v klidu vyzkoušíte. Prvních 7 kol je zdarma, a když vás hra chytne, zbytek odemknete jednorázovou platbou.",
-"free": [["7 kol zdarma","Vyzkoušejte si hru dřív, než za ni cokoli zaplatíte."],["Jednorázová platba","Zbytek hry odemknete jednou provždy. Žádné předplatné."],["Bez reklam","Nic neruší, žádná vyskakovací okna uprostřed hry."],["Bez účtu","Žádná registrace ani přihlašování."],["Bez sběru dat","Hra nic neodesílá. Postup a statistiky zůstávají jen ve vašem zařízení."],["Hraje i bez internetu","Ve vlaku, v letadle i na chalupě."]],
+"freeH": "Úplně zdarma. Bez reklam a bez nákupů.",
+"freeLead": "Celou hru si zahrajete zdarma. Žádné reklamy, žádné nákupy v aplikaci a nic, co by vás uprostřed hry rušilo.",
+"free": [["Úplně zdarma","Všech 60 her bez placení. Nikdy po vás nebude nic chtít zaplatit."],["Bez nákupů v aplikaci","Žádné balíčky, mince ani předplatné."],["Bez reklam","Nic neruší, žádná vyskakovací okna uprostřed hry."],["Bez účtu","Žádná registrace ani přihlašování."],["Bez sběru dat","Hra nic neodesílá. Postup a statistiky zůstávají jen ve vašem zařízení."],["Hraje i bez internetu","Ve vlaku, v letadle i na chalupě."]],
 "shotsH": "Obrázky ze hry",
 "shotsLead": "Snímky přímo ze hry na iPhonu a iPadu. Klepnutím otevřete obrázek ve větší velikosti.",
 "ctaH": "Acorn: Brain Games už brzy v App Storu",
-"ctaP": "60 her pro chytrou hlavu, prvních 7 kol zdarma a žádné reklamy. Pro iPhone i iPad.",
+"ctaP": "60 her pro chytrou hlavu, úplně zdarma a bez reklam. Pro iPhone i iPad.",
 "legal": "Apple, logo Apple, iPhone a iPad jsou ochranné známky společnosti Apple Inc. registrované v USA a dalších zemích a oblastech. App Store je servisní známka společnosti Apple Inc.",
 "support": {
 "h": "Podpora",
@@ -48,7 +48,7 @@ window.ACORN={
 "Acorn: Brain Games je sbírka 60 logických, postřehových a deskových her v jednom kouzelném lese. Najdete v ní sudoku, kakuro, malovanou křížovku, mahjong, solitér, pasiáns Pavouk, dámu, mlýn, piškvorky, domino, puzzle i rychlé hry na postřeh. Všechno je laděné do jednoho lesního stylu s ručně kreslenými kartami, kameny a obrázky.",
 "Hry jsou rozdělené do šesti kategorií: Číselné hádanky, Logické mřížky, Skládání a bloky, Rychlé a postřehové, Deskové hry a Karty a párování. Každá má několik obtížností, pravidla s krátkým průvodcem prvními tahy, nápovědu a statistiky. Úlohy vznikají přímo ve hře, takže nikdy nedojdou, a každá má zaručené řešení.",
 "Každý den čeká denní výzva, stejná pro všechny hráče. Za dohrané výzvy hráč sbírá žaludy do kalendáře, hlídá si sérii a získává odznaky.",
-"<strong>7 kol zdarma:</strong> prvních 7 kol si hráč zahraje zdarma, zbytek hry odemkne jednorázová platba – bez reklam a bez předplatného."
+"<strong>Úplně zdarma:</strong> všech 60 her je zdarma – bez reklam, bez nákupů v aplikaci a bez předplatného."
 ],
 "bullets": [
 "60 her v šesti kategoriích, u každé hry několik obtížností",
@@ -63,7 +63,7 @@ window.ACORN={
 ["Platformy","iPhone a iPad (iOS a iPadOS 27 nebo novější)"],
 ["Žánr","logické hry, hlavolamy, karetní a deskové hry"],
 ["Obsah","60 her, denní výzva, odznaky, statistiky"],
-["Cena","7 kol zdarma, zbytek hry jednorázovou platbou"],
+["Cena","zdarma, bez nákupů v aplikaci"],
 ["Vydání","připravujeme, brzy v App Storu"],
 ["Jazyky","čeština, slovenština, angličtina, němčina, francouzština, španělština, italština, polština, portugalština"]
 ],
@@ -71,17 +71,17 @@ window.ACORN={
 "art": ["Ikona (PNG)","Hlavní obrázek","Snímky z iPadu"],
 "contact": "Máte ke hře dotaz? Napište mi:"
 },
-"alts": {"key":"Acorn: Brain Games – ikona hry mezi lesními obrázky šesti kategorií her","poster":"Acorn: Brain Games – mahjong a dáma na iPadu"},
+"alts": {"key":"Acorn: Brain Games – ikona hry mezi lesními obrázky šesti kategorií her","poster":"Acorn: Brain Games – hlavní obrazovka a dáma na iPadu"},
 "shot": "CZ"
 },
 
 "sk": {
 "title": "Acorn: Brain Games – 60 logických hier pre iPhone a iPad",
-"desc": "Šesťdesiat logických, kartových a doskových hier v jednom lese pre iPhone a iPad. Sudoku, mahjong, solitér, dáma, maľovaná krížovka a ďalšie, denná výzva a bez reklám. Prvých 7 kôl zadarmo.",
-"nav": ["Hry","7 kôl zadarmo","Pre novinárov","Podpora"],
+"desc": "Šesťdesiat logických, kartových a doskových hier v jednom lese pre iPhone a iPad. Sudoku, mahjong, solitér, dáma, maľovaná krížovka a ďalšie, denná výzva, žiadne reklamy ani nákupy. Úplne zadarmo.",
+"nav": ["Hry","Úplne zadarmo","Pre novinárov","Podpora"],
 "name": "Acorn: Brain Games",
 "heroP": "Šesťdesiat hier pre bystrú hlavu v jednom čarovnom lese. Sudoku, mahjong, pasiánsy, doskové hry, logické mriežky aj rýchle hry na postreh – všetko v jednej aplikácii, bez reklám a pokojne aj bez internetu.",
-"points": ["60 hier v jednej aplikácii","7 kôl zadarmo","Bez reklám","Hrá aj bez internetu","iPhone · iPad"],
+"points": ["60 hier v jednej aplikácii","Úplne zadarmo","Bez reklám a nákupov","Hrá aj bez internetu","iPhone · iPad"],
 "gameH": "60 hier v šiestich kategóriách",
 "gameLead": "Od pokojných číselných hádaniek po doskové hry proti lesu. Každá hra má niekoľko obťažností, zrozumiteľné pravidlá a úlohy, ktoré nikdy nedôjdu.",
 "count": "{n} hier",
@@ -96,13 +96,13 @@ window.ACORN={
 "ipadH": "Pre iPhone aj iPad",
 "ipadP": "Na iPade sa ovládanie presunie vedľa hracej dosky, aby bola čo najväčšia. A pohodlne si zahrá každý.",
 "ticks": ["Veľké tlačidlá a písmo podľa nastavení","Chyby spoznáte aj bez rozlišovania farieb","Popisy pre VoiceOver","Zvuky a vibrácie sa dajú vypnúť"],
-"freeH": "7 kôl zadarmo, potom jedna platba",
-"freeLead": "Hru si najprv v pokoji vyskúšate. Prvých 7 kôl je zadarmo, a keď vás hra chytí, zvyšok odomknete jednorazovou platbou.",
-"free": [["7 kôl zadarmo","Vyskúšajte si hru skôr, než za ňu čokoľvek zaplatíte."],["Jednorazová platba","Zvyšok hry odomknete raz a navždy. Žiadne predplatné."],["Bez reklám","Nič neruší, žiadne vyskakovacie okná uprostred hry."],["Bez účtu","Žiadna registrácia ani prihlasovanie."],["Bez zberu údajov","Hra nič neodosiela. Postup a štatistiky zostávajú len vo vašom zariadení."],["Hrá aj bez internetu","Vo vlaku, v lietadle aj na chalupe."]],
+"freeH": "Úplne zadarmo. Bez reklám a bez nákupov.",
+"freeLead": "Celú hru si zahráte zadarmo. Žiadne reklamy, žiadne nákupy v aplikácii a nič, čo by vás uprostred hry rušilo.",
+"free": [["Úplne zadarmo","Všetkých 60 hier bez platenia. Nikdy od vás nebude nič chcieť zaplatiť."],["Bez nákupov v aplikácii","Žiadne balíčky, mince ani predplatné."],["Bez reklám","Nič neruší, žiadne vyskakovacie okná uprostred hry."],["Bez účtu","Žiadna registrácia ani prihlasovanie."],["Bez zberu údajov","Hra nič neodosiela. Postup a štatistiky zostávajú len vo vašom zariadení."],["Hrá aj bez internetu","Vo vlaku, v lietadle aj na chalupe."]],
 "shotsH": "Obrázky z hry",
 "shotsLead": "Snímky priamo z hry na iPhone a iPade. Ťuknutím otvoríte obrázok vo väčšej veľkosti.",
 "ctaH": "Acorn: Brain Games už čoskoro v App Store",
-"ctaP": "60 hier pre bystrú hlavu, prvých 7 kôl zadarmo a žiadne reklamy. Pre iPhone aj iPad.",
+"ctaP": "60 hier pre bystrú hlavu, úplne zadarmo a bez reklám. Pre iPhone aj iPad.",
 "legal": "Apple, logo Apple, iPhone a iPad sú ochranné známky spoločnosti Apple Inc. registrované v USA a ďalších krajinách a oblastiach. App Store je servisná známka spoločnosti Apple Inc.",
 "support": {
 "h": "Podpora",
@@ -120,7 +120,7 @@ window.ACORN={
 "Acorn: Brain Games je zbierka 60 logických, postrehových a doskových hier v jednom čarovnom lese. Nájdete v nej sudoku, kakuro, maľovanú krížovku, mahjong, solitér, pasiáns Pavúk, dámu, mlyn, piškvorky, domino, puzzle aj rýchle hry na postreh. Všetko je ladené do jedného lesného štýlu s ručne kreslenými kartami, kameňmi a obrázkami.",
 "Hry sú rozdelené do šiestich kategórií: Číselné hádanky, Logické mriežky, Skladanie a bloky, Rýchle a postrehové, Doskové hry a Karty a páry. Každá má niekoľko obťažností, pravidlá s krátkym sprievodcom prvými ťahmi, nápovedu a štatistiky. Úlohy vznikajú priamo v hre, takže nikdy nedôjdu, a každá má zaručené riešenie.",
 "Každý deň čaká denná výzva, rovnaká pre všetkých hráčov. Za dohrané výzvy hráč zbiera žalude do kalendára, stráži si sériu a získava odznaky.",
-"<strong>7 kôl zadarmo:</strong> prvých 7 kôl si hráč zahrá zadarmo, zvyšok hry odomkne jednorazová platba – bez reklám a bez predplatného."
+"<strong>Úplne zadarmo:</strong> všetkých 60 hier je zadarmo – bez reklám, bez nákupov v aplikácii a bez predplatného."
 ],
 "bullets": [
 "60 hier v šiestich kategóriách, pri každej hre niekoľko obťažností",
@@ -135,7 +135,7 @@ window.ACORN={
 ["Platformy","iPhone a iPad (iOS a iPadOS 27 alebo novší)"],
 ["Žáner","logické hry, hlavolamy, kartové a doskové hry"],
 ["Obsah","60 hier, denná výzva, odznaky, štatistiky"],
-["Cena","7 kôl zadarmo, zvyšok hry jednorazovou platbou"],
+["Cena","zadarmo, bez nákupov v aplikácii"],
 ["Vydanie","pripravujeme, čoskoro v App Store"],
 ["Jazyky","čeština, slovenčina, angličtina, nemčina, francúzština, španielčina, taliančina, poľština, portugalčina"]
 ],
@@ -143,17 +143,17 @@ window.ACORN={
 "art": ["Ikona (PNG)","Hlavný obrázok","Snímky z iPadu"],
 "contact": "Máte k hre otázku? Napíšte mi:"
 },
-"alts": {"key":"Acorn: Brain Games – ikona hry medzi lesnými obrázkami šiestich kategórií hier","poster":"Acorn: Brain Games – mahjong a dáma na iPade"},
+"alts": {"key":"Acorn: Brain Games – ikona hry medzi lesnými obrázkami šiestich kategórií hier","poster":"Acorn: Brain Games – hlavná obrazovka a dáma na iPade"},
 "shot": "SK"
 },
 
 "de": {
 "title": "Acorn: Brain Games – 60 Denkspiele für iPhone und iPad",
-"desc": "60 Denk-, Karten- und Brettspiele in einem Wald für iPhone und iPad: Sudoku, Mahjong, Solitär, Dame, Nonogramm und mehr. Mit Tagesaufgabe und ohne Werbung. Die ersten 7 Level gratis.",
-"nav": ["Spiele","7 Level gratis","Presse","Support"],
+"desc": "60 Denk-, Karten- und Brettspiele in einem Wald für iPhone und iPad: Sudoku, Mahjong, Solitär, Dame, Nonogramm und mehr. Mit Tagesaufgabe, komplett kostenlos, ohne Werbung und ohne In-App-Käufe.",
+"nav": ["Spiele","Komplett kostenlos","Presse","Support"],
 "name": "Acorn: Brain Games",
 "heroP": "60 Spiele für kluge Köpfe in einem verwunschenen Wald. Sudoku, Mahjong, Patiencen, Brettspiele, Logikrätsel und schnelle Reaktionsspiele – alles in einer App, ohne Werbung und auch ganz ohne Internet.",
-"points": ["60 Spiele in einer App","7 Level gratis","Ohne Werbung","Spielt auch offline","iPhone · iPad"],
+"points": ["60 Spiele in einer App","Komplett kostenlos","Ohne Werbung und Käufe","Spielt auch offline","iPhone · iPad"],
 "gameH": "60 Spiele in sechs Kategorien",
 "gameLead": "Von ruhigen Zahlenrätseln bis zu Brettspielen gegen den Wald. Jedes Spiel hat mehrere Schwierigkeitsstufen, verständliche Regeln und Aufgaben, die nie ausgehen.",
 "count": "{n} Spiele",
@@ -168,13 +168,13 @@ window.ACORN={
 "ipadH": "Für iPhone und iPad",
 "ipadP": "Auf dem iPad rücken die Bedienelemente neben das Spielfeld, damit es so groß wie möglich ist. Und bequem spielen kann jeder.",
 "ticks": ["Große Tasten, Schrift nach deinen Einstellungen","Fehler erkennst du auch ohne Farbsehen","Beschriftungen für VoiceOver","Töne und Vibration abschaltbar"],
-"freeH": "7 Level gratis, dann ein einziger Kauf",
-"freeLead": "Probier das Spiel erst in Ruhe aus. Die ersten 7 Level sind kostenlos – und wenn es dich packt, schaltest du den Rest mit einer einmaligen Zahlung frei.",
-"free": [["7 Level gratis","Teste das Spiel, bevor du irgendetwas bezahlst."],["Einmalige Zahlung","Den Rest des Spiels schaltest du einmal und für immer frei. Kein Abo."],["Ohne Werbung","Nichts stört, keine Pop-ups mitten im Spiel."],["Kein Konto","Keine Registrierung, keine Anmeldung."],["Keine Datensammlung","Das Spiel sendet nichts. Fortschritt und Statistiken bleiben auf deinem Gerät."],["Spielt auch offline","Im Zug, im Flugzeug oder auf der Berghütte."]],
+"freeH": "Komplett kostenlos. Ohne Werbung, ohne Käufe.",
+"freeLead": "Das ganze Spiel ist gratis. Keine Werbung, keine In-App-Käufe und nichts, was dich mitten im Spiel stört.",
+"free": [["Komplett kostenlos","Alle 60 Spiele, ohne einen Cent zu bezahlen. Es will nie Geld von dir."],["Ohne In-App-Käufe","Keine Pakete, Münzen oder Abos."],["Ohne Werbung","Nichts stört, keine Pop-ups mitten im Spiel."],["Kein Konto","Keine Registrierung, keine Anmeldung."],["Keine Datensammlung","Das Spiel sendet nichts. Fortschritt und Statistiken bleiben auf deinem Gerät."],["Spielt auch offline","Im Zug, im Flugzeug oder auf der Berghütte."]],
 "shotsH": "Bilder aus dem Spiel",
 "shotsLead": "Screenshots direkt aus dem Spiel auf iPhone und iPad. Tippe auf ein Bild, um es größer zu sehen.",
 "ctaH": "Acorn: Brain Games kommt bald in den App Store",
-"ctaP": "60 Spiele für kluge Köpfe, die ersten 7 Level gratis und keine Werbung. Für iPhone und iPad.",
+"ctaP": "60 Spiele für kluge Köpfe, komplett kostenlos und ohne Werbung. Für iPhone und iPad.",
 "legal": "Apple, das Apple Logo, iPhone und iPad sind Marken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind. App Store ist eine Dienstleistungsmarke der Apple Inc.",
 "support": {
 "h": "Support",
@@ -192,7 +192,7 @@ window.ACORN={
 "Acorn: Brain Games ist eine Sammlung von 60 Denk-, Reaktions- und Brettspielen in einem verwunschenen Wald. Dazu gehören Sudoku, Kakuro, Nonogramme, Mahjong, Solitär, Spinnen-Patience, Dame, Mühle, Domino, Puzzles und schnelle Reaktionsspiele – alles im selben Waldstil, mit liebevoll gezeichneten Karten, Spielsteinen und Bildern.",
 "Die Spiele sind in sechs Kategorien eingeteilt: Zahlenrätsel, Logikgitter, Blöcke und Bauen, Schnell und wach, Brettspiele sowie Karten und Paare. Jedes hat mehrere Schwierigkeitsstufen, Regeln mit einer kurzen Einführung in die ersten Züge, Tipps und Statistiken. Die Aufgaben entstehen direkt im Spiel, gehen also nie aus, und jede hat garantiert eine Lösung.",
 "Jeden Tag wartet eine Tagesaufgabe, für alle gleich. Wer sie schafft, sammelt Eicheln im Kalender, hält seine Serie und verdient Abzeichen.",
-"<strong>7 Level gratis:</strong> Die ersten 7 Level sind kostenlos, den Rest des Spiels schaltet eine einmalige Zahlung frei – ohne Werbung und ohne Abo."
+"<strong>Komplett kostenlos:</strong> Alle 60 Spiele sind gratis – ohne Werbung, ohne In-App-Käufe und ohne Abo."
 ],
 "bullets": [
 "60 Spiele in sechs Kategorien, mehrere Stufen pro Spiel",
@@ -207,7 +207,7 @@ window.ACORN={
 ["Plattformen","iPhone und iPad (iOS und iPadOS 27 oder neuer)"],
 ["Genre","Denkspiele, Rätsel, Karten- und Brettspiele"],
 ["Inhalt","60 Spiele, Tagesaufgabe, Abzeichen, Statistiken"],
-["Preis","7 Level gratis, der Rest per Einmalkauf"],
+["Preis","kostenlos, ohne In-App-Käufe"],
 ["Release","in Kürze im App Store"],
 ["Sprachen","Tschechisch, Slowakisch, Englisch, Deutsch, Französisch, Spanisch, Italienisch, Polnisch, Portugiesisch"]
 ],
@@ -215,17 +215,17 @@ window.ACORN={
 "art": ["Icon (PNG)","Key Art","iPad-Screenshots"],
 "contact": "Du hast eine Frage zum Spiel? Schreib mir:"
 },
-"alts": {"key":"Acorn: Brain Games – das Spielsymbol zwischen gemalten Waldbildern der sechs Spielkategorien","poster":"Acorn: Brain Games – Mahjong und Dame auf dem iPad"},
+"alts": {"key":"Acorn: Brain Games – das Spielsymbol zwischen gemalten Waldbildern der sechs Spielkategorien","poster":"Acorn: Brain Games – Startbildschirm und Dame auf dem iPad"},
 "shot": "DE"
 },
 
 "it": {
 "title": "Acorn: Brain Games – 60 giochi di logica per iPhone e iPad",
-"desc": "60 giochi di logica, di carte e da tavolo in un bosco, per iPhone e iPad: sudoku, mahjong, solitario, dama, nonogram e altro ancora. Sfida del giorno e niente pubblicità. I primi 7 livelli sono gratis.",
-"nav": ["I giochi","7 livelli gratis","Stampa","Assistenza"],
+"desc": "60 giochi di logica, di carte e da tavolo in un bosco, per iPhone e iPad: sudoku, mahjong, solitario, dama, nonogram e altro ancora. Sfida del giorno, completamente gratis, senza pubblicità né acquisti in-app.",
+"nav": ["I giochi","Completamente gratis","Stampa","Assistenza"],
 "name": "Acorn: Brain Games",
 "heroP": "Sessanta giochi per menti brillanti in un bosco incantato. Sudoku, mahjong, solitari, giochi da tavolo, griglie logiche e giochi di riflessi: tutto in un’unica app, senza pubblicità e anche senza internet.",
-"points": ["60 giochi in un’unica app","7 livelli gratis","Senza pubblicità","Funziona anche offline","iPhone · iPad"],
+"points": ["60 giochi in un’unica app","Completamente gratis","Senza pubblicità né acquisti","Funziona anche offline","iPhone · iPad"],
 "gameH": "60 giochi in sei categorie",
 "gameLead": "Dai rompicapi numerici più rilassanti ai giochi da tavolo contro il bosco. Ogni gioco ha più livelli di difficoltà, regole chiare e sfide che non finiscono mai.",
 "count": "{n} giochi",
@@ -240,13 +240,13 @@ window.ACORN={
 "ipadH": "Per iPhone e iPad",
 "ipadP": "Su iPad i comandi si spostano accanto al tabellone, così resta il più grande possibile. E giocare è comodo per tutti.",
 "ticks": ["Pulsanti grandi e testo secondo le tue impostazioni","Errori riconoscibili anche senza distinguere i colori","Etichette per VoiceOver","Suoni e vibrazioni disattivabili"],
-"freeH": "7 livelli gratis, poi un solo pagamento",
-"freeLead": "Prima provi il gioco con calma. I primi 7 livelli sono gratis e, se ti conquista, sblocchi il resto con un pagamento unico.",
-"free": [["7 livelli gratis","Prova il gioco prima di pagare qualsiasi cosa."],["Pagamento unico","Sblocchi il resto del gioco una volta per tutte. Nessun abbonamento."],["Senza pubblicità","Niente distrazioni, nessun pop-up a metà partita."],["Nessun account","Nessuna registrazione, nessun accesso."],["Nessuna raccolta di dati","Il gioco non invia nulla. Progressi e statistiche restano solo sul tuo dispositivo."],["Funziona anche offline","In treno, in aereo o in baita."]],
+"freeH": "Completamente gratis. Niente pubblicità, niente acquisti.",
+"freeLead": "Tutto il gioco è gratis. Niente pubblicità, niente acquisti in-app e niente che ti disturbi a metà partita.",
+"free": [["Completamente gratis","Tutti i 60 giochi senza pagare. Non ti chiederà mai soldi."],["Senza acquisti in-app","Niente pacchetti, monete o abbonamenti."],["Senza pubblicità","Niente distrazioni, nessun pop-up a metà partita."],["Nessun account","Nessuna registrazione, nessun accesso."],["Nessuna raccolta di dati","Il gioco non invia nulla. Progressi e statistiche restano solo sul tuo dispositivo."],["Funziona anche offline","In treno, in aereo o in baita."]],
 "shotsH": "Immagini dal gioco",
 "shotsLead": "Schermate prese direttamente dal gioco su iPhone e iPad. Tocca un’immagine per ingrandirla.",
 "ctaH": "Acorn: Brain Games arriva presto su App Store",
-"ctaP": "60 giochi per la mente, i primi 7 livelli gratis e nessuna pubblicità. Per iPhone e iPad.",
+"ctaP": "60 giochi per la mente, completamente gratis e senza pubblicità. Per iPhone e iPad.",
 "legal": "Apple, il logo Apple, iPhone e iPad sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi e regioni. App Store è un marchio di servizio di Apple Inc.",
 "support": {
 "h": "Assistenza",
@@ -264,7 +264,7 @@ window.ACORN={
 "Acorn: Brain Games è una raccolta di 60 giochi di logica, di riflessi e da tavolo ambientati in un bosco incantato. Ci sono sudoku, kakuro, nonogram, mahjong, solitario, solitario Ragno, dama, mulino, domino, puzzle e tanti giochi rapidi di attenzione. Tutto nello stesso stile del bosco, con carte, pedine e illustrazioni disegnate con cura.",
 "I giochi sono divisi in sei categorie: Rompicapi numerici, Griglie logiche, Blocchi e costruzioni, Veloci e attenti, Giochi da tavolo, Carte e coppie. Ognuno ha più livelli di difficoltà, regole con una breve guida alle prime mosse, suggerimenti e statistiche. Le sfide vengono create direttamente nel gioco, quindi non finiscono mai, e ognuna ha sempre una soluzione.",
 "Ogni giorno c’è la sfida del giorno, uguale per tutti. Completandole si raccolgono ghiande nel calendario, si porta avanti la propria serie e si ottengono medaglie.",
-"<strong>7 livelli gratis:</strong> i primi 7 livelli sono gratuiti, il resto del gioco si sblocca con un pagamento unico, senza pubblicità e senza abbonamento."
+"<strong>Completamente gratis:</strong> tutti i 60 giochi sono gratuiti, senza pubblicità, senza acquisti in-app e senza abbonamento."
 ],
 "bullets": [
 "60 giochi in sei categorie, più livelli di difficoltà per ogni gioco",
@@ -279,7 +279,7 @@ window.ACORN={
 ["Piattaforme","iPhone e iPad (iOS e iPadOS 27 o successivi)"],
 ["Genere","giochi di logica, rompicapi, giochi di carte e da tavolo"],
 ["Contenuti","60 giochi, sfida del giorno, medaglie, statistiche"],
-["Prezzo","7 livelli gratis, il resto con un pagamento unico"],
+["Prezzo","gratis, senza acquisti in-app"],
 ["Uscita","in arrivo su App Store"],
 ["Lingue","ceco, slovacco, inglese, tedesco, francese, spagnolo, italiano, polacco, portoghese"]
 ],
@@ -287,17 +287,17 @@ window.ACORN={
 "art": ["Icona (PNG)","Immagine principale","Schermate su iPad"],
 "contact": "Hai una domanda sul gioco? Scrivimi:"
 },
-"alts": {"key":"Acorn: Brain Games – l’icona del gioco tra le illustrazioni del bosco delle sei categorie di giochi","poster":"Acorn: Brain Games – mahjong e dama su iPad"},
+"alts": {"key":"Acorn: Brain Games – l’icona del gioco tra le illustrazioni del bosco delle sei categorie di giochi","poster":"Acorn: Brain Games – schermata principale e dama su iPad"},
 "shot": "IT"
 },
 
 "es": {
 "title": "Acorn: Brain Games – 60 juegos de lógica para iPhone y iPad",
-"desc": "60 juegos de lógica, de cartas y de mesa en un bosque, para iPhone y iPad: sudoku, mahjong, solitario, damas, nonogramas y mucho más. Reto diario y sin anuncios. Los primeros 7 niveles, gratis.",
-"nav": ["Los juegos","7 niveles gratis","Prensa","Soporte"],
+"desc": "60 juegos de lógica, de cartas y de mesa en un bosque, para iPhone y iPad: sudoku, mahjong, solitario, damas, nonogramas y mucho más. Reto diario, totalmente gratis, sin anuncios ni compras dentro de la app.",
+"nav": ["Los juegos","Totalmente gratis","Prensa","Soporte"],
 "name": "Acorn: Brain Games",
 "heroP": "Sesenta juegos para mentes despiertas en un bosque encantado. Sudoku, mahjong, solitarios, juegos de mesa, cuadrículas lógicas y juegos de reflejos: todo en una sola app, sin anuncios y también sin conexión.",
-"points": ["60 juegos en una sola app","7 niveles gratis","Sin anuncios","Juega sin conexión","iPhone · iPad"],
+"points": ["60 juegos en una sola app","Totalmente gratis","Sin anuncios ni compras","Juega sin conexión","iPhone · iPad"],
 "gameH": "60 juegos en seis categorías",
 "gameLead": "De tranquilos pasatiempos numéricos a juegos de mesa contra el bosque. Cada juego tiene varios niveles de dificultad, reglas claras y retos que nunca se acaban.",
 "count": "{n} juegos",
@@ -312,13 +312,13 @@ window.ACORN={
 "ipadH": "Para iPhone y iPad",
 "ipadP": "En el iPad, los controles se colocan junto al tablero para que sea lo más grande posible. Y todo el mundo puede jugar con comodidad.",
 "ticks": ["Botones grandes y texto según tus ajustes","Los errores se ven también sin distinguir colores","Etiquetas para VoiceOver","Sonidos y vibración desactivables"],
-"freeH": "7 niveles gratis y luego un único pago",
-"freeLead": "Primero pruebas el juego con calma. Los primeros 7 niveles son gratis y, si te engancha, desbloqueas el resto con un único pago.",
-"free": [["7 niveles gratis","Prueba el juego antes de pagar nada."],["Pago único","Desbloqueas el resto del juego una vez y para siempre. Sin suscripciones."],["Sin anuncios","Nada te distrae, sin ventanas emergentes en plena partida."],["Sin cuenta","Sin registro ni inicio de sesión."],["Sin recopilación de datos","El juego no envía nada. Tu progreso y tus estadísticas se quedan en tu dispositivo."],["Juega sin conexión","En el tren, en el avión o en el pueblo."]],
+"freeH": "Totalmente gratis. Sin anuncios ni compras.",
+"freeLead": "Todo el juego es gratis. Sin anuncios, sin compras dentro de la app y sin nada que te interrumpa a mitad de partida.",
+"free": [["Totalmente gratis","Los 60 juegos sin pagar nada. Nunca te pedirá dinero."],["Sin compras dentro de la app","Sin paquetes, monedas ni suscripciones."],["Sin anuncios","Nada te distrae, sin ventanas emergentes en plena partida."],["Sin cuenta","Sin registro ni inicio de sesión."],["Sin recopilación de datos","El juego no envía nada. Tu progreso y tus estadísticas se quedan en tu dispositivo."],["Juega sin conexión","En el tren, en el avión o en el pueblo."]],
 "shotsH": "Imágenes del juego",
 "shotsLead": "Capturas directamente del juego en iPhone y iPad. Toca una imagen para verla más grande.",
 "ctaH": "Acorn: Brain Games llega pronto a la App Store",
-"ctaP": "60 juegos para tu mente, los primeros 7 niveles gratis y sin anuncios. Para iPhone y iPad.",
+"ctaP": "60 juegos para tu mente, totalmente gratis y sin anuncios. Para iPhone y iPad.",
 "legal": "Apple, el logotipo de Apple, iPhone y iPad son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc.",
 "support": {
 "h": "Soporte",
@@ -336,7 +336,7 @@ window.ACORN={
 "Acorn: Brain Games es una colección de 60 juegos de lógica, de reflejos y de mesa ambientados en un bosque encantado. Incluye sudoku, kakuro, nonogramas, mahjong, solitario, solitario Araña, damas, molino, dominó, puzles y juegos rápidos de atención. Todo con el mismo estilo de bosque, con cartas, fichas e ilustraciones dibujadas con mimo.",
 "Los juegos se agrupan en seis categorías: Pasatiempos numéricos, Cuadrículas lógicas, Bloques y construcción, Rápidos y atentos, Juegos de tablero y Cartas y parejas. Cada uno tiene varios niveles de dificultad, reglas con una breve guía de los primeros movimientos, pistas y estadísticas. Los retos se crean dentro del propio juego, así que nunca se acaban, y todos tienen solución garantizada.",
 "Cada día espera un reto diario, el mismo para todos. Al completarlos se reúnen bellotas en el calendario, se mantiene la racha y se ganan insignias.",
-"<strong>7 niveles gratis:</strong> los primeros 7 niveles son gratuitos y el resto del juego se desbloquea con un único pago, sin anuncios ni suscripciones."
+"<strong>Totalmente gratis:</strong> los 60 juegos son gratuitos, sin anuncios, sin compras dentro de la app y sin suscripciones."
 ],
 "bullets": [
 "60 juegos en seis categorías, varios niveles de dificultad en cada uno",
@@ -351,7 +351,7 @@ window.ACORN={
 ["Plataformas","iPhone y iPad (iOS y iPadOS 27 o posterior)"],
 ["Género","juegos de lógica, pasatiempos, juegos de cartas y de mesa"],
 ["Contenido","60 juegos, reto diario, insignias, estadísticas"],
-["Precio","7 niveles gratis, el resto con un único pago"],
+["Precio","gratis, sin compras dentro de la app"],
 ["Lanzamiento","muy pronto en la App Store"],
 ["Idiomas","checo, eslovaco, inglés, alemán, francés, español, italiano, polaco, portugués"]
 ],
@@ -359,17 +359,17 @@ window.ACORN={
 "art": ["Icono (PNG)","Imagen principal","Capturas en iPad"],
 "contact": "¿Tienes alguna pregunta sobre el juego? Escríbeme:"
 },
-"alts": {"key":"Acorn: Brain Games – el icono del juego entre ilustraciones del bosque de las seis categorías de juegos","poster":"Acorn: Brain Games – mahjong y damas en el iPad"},
+"alts": {"key":"Acorn: Brain Games – el icono del juego entre ilustraciones del bosque de las seis categorías de juegos","poster":"Acorn: Brain Games – pantalla principal y damas en el iPad"},
 "shot": "ES"
 },
 
 "pl": {
 "title": "Acorn: Brain Games – 60 gier logicznych na iPhone’a i iPada",
-"desc": "60 gier logicznych, karcianych i planszowych w jednym lesie na iPhone’a i iPada: sudoku, mahjong, pasjans, warcaby, obrazki logiczne i wiele więcej. Wyzwanie dnia i zero reklam. Pierwsze 7 poziomów za darmo.",
-"nav": ["Gry","7 poziomów za darmo","Dla prasy","Pomoc"],
+"desc": "60 gier logicznych, karcianych i planszowych w jednym lesie na iPhone’a i iPada: sudoku, mahjong, pasjans, warcaby, obrazki logiczne i wiele więcej. Wyzwanie dnia, całkowicie za darmo, bez reklam i bez zakupów w aplikacji.",
+"nav": ["Gry","Całkowicie za darmo","Dla prasy","Pomoc"],
 "name": "Acorn: Brain Games",
 "heroP": "Sześćdziesiąt gier dla bystrych głów w jednym zaczarowanym lesie. Sudoku, mahjong, pasjanse, gry planszowe, logiczne siatki i szybkie gry na refleks – wszystko w jednej aplikacji, bez reklam, a nawet bez internetu.",
-"points": ["60 gier w jednej aplikacji","7 poziomów za darmo","Bez reklam","Działa bez internetu","iPhone · iPad"],
+"points": ["60 gier w jednej aplikacji","Całkowicie za darmo","Bez reklam i zakupów","Działa bez internetu","iPhone · iPad"],
 "gameH": "60 gier w sześciu kategoriach",
 "gameLead": "Od spokojnych łamigłówek liczbowych po gry planszowe przeciwko lasowi. Każda gra ma kilka poziomów trudności, jasne zasady i zadania, które nigdy się nie kończą.",
 "count": "{n} gier",
@@ -384,13 +384,13 @@ window.ACORN={
 "ipadH": "Na iPhone’a i iPada",
 "ipadP": "Na iPadzie przyciski przenoszą się obok planszy, żeby była jak największa. A wygodnie zagra każdy.",
 "ticks": ["Duże przyciski i tekst zgodny z ustawieniami","Błędy widać także bez rozróżniania kolorów","Opisy dla VoiceOver","Dźwięki i wibracje można wyłączyć"],
-"freeH": "7 poziomów za darmo, potem jedna płatność",
-"freeLead": "Najpierw spokojnie wypróbujesz grę. Pierwsze 7 poziomów jest za darmo, a jeśli gra cię wciągnie, resztę odblokujesz jednorazową płatnością.",
-"free": [["7 poziomów za darmo","Wypróbuj grę, zanim za cokolwiek zapłacisz."],["Jednorazowa płatność","Resztę gry odblokujesz raz na zawsze. Bez subskrypcji."],["Bez reklam","Nic nie przeszkadza, żadnych wyskakujących okienek w trakcie gry."],["Bez konta","Bez rejestracji i logowania."],["Bez zbierania danych","Gra niczego nie wysyła. Postępy i statystyki zostają tylko na twoim urządzeniu."],["Działa bez internetu","W pociągu, w samolocie czy na działce."]],
+"freeH": "Całkowicie za darmo. Bez reklam i bez zakupów.",
+"freeLead": "Cała gra jest za darmo. Żadnych reklam, żadnych zakupów w aplikacji i nic, co przeszkadzałoby w środku rozgrywki.",
+"free": [["Całkowicie za darmo","Wszystkie 60 gier bez płacenia. Nigdy nie poprosi cię o pieniądze."],["Bez zakupów w aplikacji","Żadnych pakietów, monet ani subskrypcji."],["Bez reklam","Nic nie przeszkadza, żadnych wyskakujących okienek w trakcie gry."],["Bez konta","Bez rejestracji i logowania."],["Bez zbierania danych","Gra niczego nie wysyła. Postępy i statystyki zostają tylko na twoim urządzeniu."],["Działa bez internetu","W pociągu, w samolocie czy na działce."]],
 "shotsH": "Obrazki z gry",
 "shotsLead": "Zrzuty ekranu prosto z gry na iPhonie i iPadzie. Stuknij obrazek, aby go powiększyć.",
 "ctaH": "Acorn: Brain Games już wkrótce w App Store",
-"ctaP": "60 gier dla bystrych głów, pierwsze 7 poziomów za darmo i zero reklam. Na iPhone’a i iPada.",
+"ctaP": "60 gier dla bystrych głów, całkowicie za darmo i bez reklam. Na iPhone’a i iPada.",
 "legal": "Apple, logo Apple, iPhone i iPad są znakami towarowymi Apple Inc., zastrzeżonymi w USA i innych krajach oraz regionach. App Store jest znakiem usługowym Apple Inc.",
 "support": {
 "h": "Pomoc",
@@ -408,7 +408,7 @@ window.ACORN={
 "Acorn: Brain Games to zbiór 60 gier logicznych, zręcznościowych i planszowych w zaczarowanym lesie. Znajdziesz tu sudoku, kakuro, obrazki logiczne, mahjonga, pasjansa, Pająka, warcaby, młynek, domino, puzzle i szybkie gry na spostrzegawczość. Wszystko w jednym leśnym stylu, z pięknie rysowanymi kartami, pionkami i obrazkami.",
 "Gry są podzielone na sześć kategorii: Łamigłówki liczbowe, Logiczne siatki, Klocki i układanie, Szybko i bystro, Gry planszowe oraz Karty i pary. Każda ma kilka poziomów trudności, zasady z krótkim przewodnikiem po pierwszych ruchach, podpowiedzi i statystyki. Zadania powstają bezpośrednio w grze, więc nigdy się nie kończą, a każde ma gwarantowane rozwiązanie.",
 "Codziennie czeka wyzwanie dnia, takie samo dla wszystkich. Za ukończone wyzwania gracz zbiera żołędzie w kalendarzu, pilnuje swojej serii i zdobywa odznaki.",
-"<strong>7 poziomów za darmo:</strong> pierwsze 7 poziomów jest bezpłatnych, a resztę gry odblokowuje jednorazowa płatność – bez reklam i bez subskrypcji."
+"<strong>Całkowicie za darmo:</strong> wszystkie 60 gier jest bezpłatnych – bez reklam, bez zakupów w aplikacji i bez subskrypcji."
 ],
 "bullets": [
 "60 gier w sześciu kategoriach, kilka poziomów trudności w każdej grze",
@@ -423,7 +423,7 @@ window.ACORN={
 ["Platformy","iPhone i iPad (iOS i iPadOS 27 lub nowszy)"],
 ["Gatunek","gry logiczne, łamigłówki, gry karciane i planszowe"],
 ["Zawartość","60 gier, wyzwanie dnia, odznaki, statystyki"],
-["Cena","7 poziomów za darmo, reszta gry jednorazową płatnością"],
+["Cena","za darmo, bez zakupów w aplikacji"],
 ["Premiera","wkrótce w App Store"],
 ["Języki","czeski, słowacki, angielski, niemiecki, francuski, hiszpański, włoski, polski, portugalski"]
 ],
@@ -431,17 +431,17 @@ window.ACORN={
 "art": ["Ikona (PNG)","Główny obraz","Zrzuty ekranu z iPada"],
 "contact": "Masz pytanie o grę? Napisz do mnie:"
 },
-"alts": {"key":"Acorn: Brain Games – ikona gry wśród leśnych ilustracji sześciu kategorii gier","poster":"Acorn: Brain Games – mahjong i warcaby na iPadzie"},
+"alts": {"key":"Acorn: Brain Games – ikona gry wśród leśnych ilustracji sześciu kategorii gier","poster":"Acorn: Brain Games – ekran główny i warcaby na iPadzie"},
 "shot": "PL"
 },
 
 "en": {
 "title": "Acorn: Brain Games – 60 brain games for iPhone and iPad",
-"desc": "60 logic, card and board games in one forest for iPhone and iPad: sudoku, mahjong, solitaire, draughts, nonograms and more. A daily challenge and no ads. The first 7 levels are free.",
-"nav": ["The games","7 levels free","Press","Support"],
+"desc": "60 logic, card and board games in one forest for iPhone and iPad: sudoku, mahjong, solitaire, draughts, nonograms and more. A daily challenge, completely free, with no ads and no in-app purchases.",
+"nav": ["The games","Completely free","Press","Support"],
 "name": "Acorn: Brain Games",
 "heroP": "Sixty games for sharp minds in one enchanted forest. Sudoku, mahjong, solitaire, board games, logic grids and quick reflex games – all in one app, with no ads and no internet needed.",
-"points": ["60 games in one app","7 levels free","No ads","Plays offline","iPhone · iPad"],
+"points": ["60 games in one app","Completely free","No ads, no purchases","Plays offline","iPhone · iPad"],
 "gameH": "60 games in six categories",
 "gameLead": "From calm number puzzles to board games against the forest. Every game has several difficulty levels, clear rules and puzzles that never run out.",
 "count": "{n} games",
@@ -456,13 +456,13 @@ window.ACORN={
 "ipadH": "For iPhone and iPad",
 "ipadP": "On iPad the controls move beside the board so it can be as big as possible. And everyone can play comfortably.",
 "ticks": ["Large buttons and text that follows your settings","Mistakes stand out even if you can’t tell colours apart","Labels for VoiceOver","Sounds and haptics can be turned off"],
-"freeH": "7 levels free, then one payment",
-"freeLead": "Try the game at your own pace first. The first 7 levels are free, and if it wins you over, you unlock the rest with a single one-time payment.",
-"free": [["7 levels free","Try the game before you pay a thing."],["One-time payment","Unlock the rest of the game once and for all. No subscription."],["No ads","Nothing gets in the way, no pop-ups mid-game."],["No account","No sign-up, no logging in."],["No data collection","The game sends nothing. Your progress and stats stay on your device."],["Plays offline","On the train, on a plane or at the cabin."]],
+"freeH": "Completely free. No ads, no purchases.",
+"freeLead": "The whole game is free. No ads, no in-app purchases and nothing to interrupt you mid-game.",
+"free": [["Completely free","All 60 games without paying a thing. It will never ask you for money."],["No in-app purchases","No bundles, coins or subscriptions."],["No ads","Nothing gets in the way, no pop-ups mid-game."],["No account","No sign-up, no logging in."],["No data collection","The game sends nothing. Your progress and stats stay on your device."],["Plays offline","On the train, on a plane or at the cabin."]],
 "shotsH": "Screenshots",
 "shotsLead": "Taken straight from the game on iPhone and iPad. Tap an image to see it larger.",
 "ctaH": "Acorn: Brain Games is coming soon to the App Store",
-"ctaP": "60 games for sharp minds, the first 7 levels free and no ads. For iPhone and iPad.",
+"ctaP": "60 games for sharp minds, completely free and with no ads. For iPhone and iPad.",
 "legal": "Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.",
 "support": {
 "h": "Support",
@@ -480,7 +480,7 @@ window.ACORN={
 "Acorn: Brain Games is a collection of 60 logic, reflex and board games set in one enchanted forest. It includes sudoku, kakuro, nonograms, mahjong, solitaire, Spider, draughts, mill, dominoes, jigsaws and quick reflex games – all in a single forest style, with lovingly drawn cards, pieces and pictures.",
 "The games are grouped into six categories: Number Puzzles, Logic Grids, Blocks and Building, Quick and Sharp, Board Games, and Cards and Pairs. Each has several difficulty levels, rules with a short guide to the first moves, hints and statistics. Puzzles are created right inside the game, so they never run out, and every one is guaranteed to have a solution.",
 "A daily challenge waits every day, the same for everyone. Finishing challenges fills a calendar with acorns, keeps your streak going and earns badges.",
-"<strong>7 levels free:</strong> the first 7 levels are free, and a single one-time payment unlocks the rest of the game – no ads and no subscription."
+"<strong>Completely free:</strong> all 60 games are free – no ads, no in-app purchases and no subscription."
 ],
 "bullets": [
 "60 games in six categories, several difficulty levels in each",
@@ -495,7 +495,7 @@ window.ACORN={
 ["Platforms","iPhone and iPad (iOS and iPadOS 27 or later)"],
 ["Genre","logic games, puzzles, card and board games"],
 ["Content","60 games, daily challenge, badges, statistics"],
-["Price","first 7 levels free, the rest with a one-time payment"],
+["Price","free, no in-app purchases"],
 ["Release","coming soon to the App Store"],
 ["Languages","Czech, Slovak, English, German, French, Spanish, Italian, Polish, Portuguese"]
 ],
@@ -503,17 +503,17 @@ window.ACORN={
 "art": ["Icon (PNG)","Key art","iPad screenshots"],
 "contact": "Have a question about the game? Write to me:"
 },
-"alts": {"key":"Acorn: Brain Games – the game icon among forest paintings of the six game categories","poster":"Acorn: Brain Games – mahjong and draughts on iPad"},
+"alts": {"key":"Acorn: Brain Games – the game icon among forest paintings of the six game categories","poster":"Acorn: Brain Games – home screen and draughts on iPad"},
 "shot": "EN"
 },
 
 "pt-BR": {
 "title": "Acorn: Brain Games – 60 jogos de raciocínio para iPhone e iPad",
-"desc": "60 jogos de lógica, cartas e tabuleiro em uma floresta, para iPhone e iPad: sudoku, mahjong, paciência, damas, nonogramas e muito mais. Desafio diário e sem anúncios. Os primeiros 7 níveis são grátis.",
-"nav": ["Os jogos","7 níveis grátis","Imprensa","Suporte"],
+"desc": "60 jogos de lógica, cartas e tabuleiro em uma floresta, para iPhone e iPad: sudoku, mahjong, paciência, damas, nonogramas e muito mais. Desafio diário, totalmente grátis, sem anúncios e sem compras no app.",
+"nav": ["Os jogos","Totalmente grátis","Imprensa","Suporte"],
 "name": "Acorn: Brain Games",
 "heroP": "Sessenta jogos para mentes afiadas em uma floresta encantada. Sudoku, mahjong, paciências, jogos de tabuleiro, grades de lógica e jogos de reflexo – tudo em um só app, sem anúncios e até sem internet.",
-"points": ["60 jogos em um só app","7 níveis grátis","Sem anúncios","Funciona offline","iPhone · iPad"],
+"points": ["60 jogos em um só app","Totalmente grátis","Sem anúncios nem compras","Funciona offline","iPhone · iPad"],
 "gameH": "60 jogos em seis categorias",
 "gameLead": "De desafios tranquilos com números a jogos de tabuleiro contra a floresta. Cada jogo tem vários níveis de dificuldade, regras claras e desafios que nunca acabam.",
 "count": "{n} jogos",
@@ -528,13 +528,13 @@ window.ACORN={
 "ipadH": "Para iPhone e iPad",
 "ipadP": "No iPad, os controles vão para o lado do tabuleiro, para que ele fique o maior possível. E todo mundo joga com conforto.",
 "ticks": ["Botões grandes e texto conforme seus ajustes","Erros visíveis mesmo sem distinguir cores","Descrições para o VoiceOver","Sons e vibração podem ser desligados"],
-"freeH": "7 níveis grátis, depois um único pagamento",
-"freeLead": "Primeiro você experimenta o jogo com calma. Os primeiros 7 níveis são grátis e, se você gostar, desbloqueia o resto com um pagamento único.",
-"free": [["7 níveis grátis","Experimente o jogo antes de pagar qualquer coisa."],["Pagamento único","Desbloqueie o resto do jogo de uma vez por todas. Sem assinatura."],["Sem anúncios","Nada atrapalha, nenhum pop-up no meio da partida."],["Sem conta","Sem cadastro e sem login."],["Sem coleta de dados","O jogo não envia nada. Seu progresso e suas estatísticas ficam só no seu aparelho."],["Funciona offline","No ônibus, no avião ou no sítio."]],
+"freeH": "Totalmente grátis. Sem anúncios e sem compras.",
+"freeLead": "O jogo inteiro é grátis. Sem anúncios, sem compras no app e nada para interromper você no meio da partida.",
+"free": [["Totalmente grátis","Todos os 60 jogos sem pagar nada. Ele nunca vai pedir dinheiro."],["Sem compras no app","Sem pacotes, moedas ou assinaturas."],["Sem anúncios","Nada atrapalha, nenhum pop-up no meio da partida."],["Sem conta","Sem cadastro e sem login."],["Sem coleta de dados","O jogo não envia nada. Seu progresso e suas estatísticas ficam só no seu aparelho."],["Funciona offline","No ônibus, no avião ou no sítio."]],
 "shotsH": "Imagens do jogo",
 "shotsLead": "Capturas de tela direto do jogo no iPhone e no iPad. Toque em uma imagem para ampliá-la.",
 "ctaH": "Acorn: Brain Games chega em breve à App Store",
-"ctaP": "60 jogos para mentes afiadas, os primeiros 7 níveis grátis e nenhum anúncio. Para iPhone e iPad.",
+"ctaP": "60 jogos para mentes afiadas, totalmente grátis e sem anúncios. Para iPhone e iPad.",
 "legal": "Apple, o logotipo da Apple, iPhone e iPad são marcas comerciais da Apple Inc., registradas nos EUA e em outros países e regiões. App Store é uma marca de serviço da Apple Inc.",
 "support": {
 "h": "Suporte",
@@ -552,7 +552,7 @@ window.ACORN={
 "Acorn: Brain Games é uma coleção de 60 jogos de lógica, reflexo e tabuleiro em uma floresta encantada. Tem sudoku, kakuro, nonogramas, mahjong, paciência, Spider, damas, trilha, dominó, quebra-cabeças e jogos rápidos de atenção – tudo no mesmo estilo de floresta, com cartas, peças e ilustrações desenhadas com carinho.",
 "Os jogos são divididos em seis categorias: Desafios com números, Grades de lógica, Blocos e construção, Rápidos e atentos, Jogos de tabuleiro e Cartas e pares. Cada um tem vários níveis de dificuldade, regras com um guia curto das primeiras jogadas, dicas e estatísticas. Os desafios são criados dentro do próprio jogo, então nunca acabam, e todos têm solução garantida.",
 "Todo dia há um desafio diário, igual para todos. Ao concluir os desafios, o jogador junta bolotas no calendário, mantém sua sequência e ganha medalhas.",
-"<strong>7 níveis grátis:</strong> os primeiros 7 níveis são gratuitos e um pagamento único desbloqueia o resto do jogo – sem anúncios e sem assinatura."
+"<strong>Totalmente grátis:</strong> todos os 60 jogos são gratuitos – sem anúncios, sem compras no app e sem assinatura."
 ],
 "bullets": [
 "60 jogos em seis categorias, vários níveis de dificuldade em cada um",
@@ -567,7 +567,7 @@ window.ACORN={
 ["Plataformas","iPhone e iPad (iOS e iPadOS 27 ou posterior)"],
 ["Gênero","jogos de lógica, quebra-cabeças, jogos de cartas e de tabuleiro"],
 ["Conteúdo","60 jogos, desafio diário, medalhas, estatísticas"],
-["Preço","7 níveis grátis, o resto com um pagamento único"],
+["Preço","grátis, sem compras no app"],
 ["Lançamento","em breve na App Store"],
 ["Idiomas","tcheco, eslovaco, inglês, alemão, francês, espanhol, italiano, polonês, português"]
 ],
@@ -575,17 +575,17 @@ window.ACORN={
 "art": ["Ícone (PNG)","Imagem principal","Capturas no iPad"],
 "contact": "Tem alguma dúvida sobre o jogo? Escreva para mim:"
 },
-"alts": {"key":"Acorn: Brain Games – o ícone do jogo entre ilustrações da floresta das seis categorias de jogos","poster":"Acorn: Brain Games – mahjong e damas no iPad"},
+"alts": {"key":"Acorn: Brain Games – o ícone do jogo entre ilustrações da floresta das seis categorias de jogos","poster":"Acorn: Brain Games – tela inicial e damas no iPad"},
 "shot": "PT"
 },
 
 "fr": {
 "title": "Acorn: Brain Games – 60 jeux de réflexion pour iPhone et iPad",
-"desc": "60 jeux de réflexion, de cartes et de plateau dans une forêt, pour iPhone et iPad : sudoku, mahjong, solitaire, dames, nonogrammes et bien plus. Défi du jour et aucune publicité. Les 7 premiers niveaux sont offerts.",
-"nav": ["Les jeux","7 niveaux offerts","Presse","Assistance"],
+"desc": "60 jeux de réflexion, de cartes et de plateau dans une forêt, pour iPhone et iPad : sudoku, mahjong, solitaire, dames, nonogrammes et bien plus. Défi du jour, entièrement gratuit, sans publicité ni achats intégrés.",
+"nav": ["Les jeux","Entièrement gratuit","Presse","Assistance"],
 "name": "Acorn: Brain Games",
 "heroP": "Soixante jeux pour esprits vifs dans une forêt enchantée. Sudoku, mahjong, réussites, jeux de plateau, grilles logiques et jeux de réflexes : tout dans une seule app, sans publicité et même sans Internet.",
-"points": ["60 jeux dans une seule app","7 niveaux offerts","Sans publicité","Fonctionne hors ligne","iPhone · iPad"],
+"points": ["60 jeux dans une seule app","Entièrement gratuit","Sans publicité ni achats","Fonctionne hors ligne","iPhone · iPad"],
 "gameH": "60 jeux en six catégories",
 "gameLead": "Des énigmes de chiffres tout en douceur aux jeux de plateau contre la forêt. Chaque jeu propose plusieurs niveaux de difficulté, des règles claires et des grilles qui ne s’épuisent jamais.",
 "count": "{n} jeux",
@@ -600,13 +600,13 @@ window.ACORN={
 "ipadH": "Pour iPhone et iPad",
 "ipadP": "Sur iPad, les commandes se placent à côté du plateau pour qu’il soit le plus grand possible. Et tout le monde joue confortablement.",
 "ticks": ["Grands boutons et texte selon vos réglages","Erreurs visibles même sans distinguer les couleurs","Libellés pour VoiceOver","Sons et vibrations désactivables"],
-"freeH": "7 niveaux offerts, puis un seul paiement",
-"freeLead": "Essayez d’abord le jeu tranquillement. Les 7 premiers niveaux sont gratuits et, si le jeu vous plaît, vous débloquez le reste avec un paiement unique.",
-"free": [["7 niveaux offerts","Essayez le jeu avant de payer quoi que ce soit."],["Paiement unique","Vous débloquez le reste du jeu une fois pour toutes. Sans abonnement."],["Sans publicité","Rien ne vous dérange, aucune fenêtre pop-up en pleine partie."],["Sans compte","Ni inscription ni connexion."],["Aucune collecte de données","Le jeu n’envoie rien. Votre progression et vos statistiques restent sur votre appareil."],["Fonctionne hors ligne","Dans le train, en avion ou au chalet."]],
+"freeH": "Entièrement gratuit. Sans publicité ni achats.",
+"freeLead": "Tout le jeu est gratuit. Pas de publicité, pas d’achats intégrés et rien pour vous interrompre en pleine partie.",
+"free": [["Entièrement gratuit","Les 60 jeux sans rien payer. Il ne vous demandera jamais d’argent."],["Sans achats intégrés","Pas de packs, de pièces ni d’abonnement."],["Sans publicité","Rien ne vous dérange, aucune fenêtre pop-up en pleine partie."],["Sans compte","Ni inscription ni connexion."],["Aucune collecte de données","Le jeu n’envoie rien. Votre progression et vos statistiques restent sur votre appareil."],["Fonctionne hors ligne","Dans le train, en avion ou au chalet."]],
 "shotsH": "Images du jeu",
 "shotsLead": "Captures prises directement dans le jeu sur iPhone et iPad. Touchez une image pour l’agrandir.",
 "ctaH": "Acorn: Brain Games arrive bientôt sur l’App Store",
-"ctaP": "60 jeux pour esprits vifs, les 7 premiers niveaux offerts et aucune publicité. Pour iPhone et iPad.",
+"ctaP": "60 jeux pour esprits vifs, entièrement gratuits et sans publicité. Pour iPhone et iPad.",
 "legal": "Apple, le logo Apple, iPhone et iPad sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.",
 "support": {
 "h": "Assistance",
@@ -624,7 +624,7 @@ window.ACORN={
 "Acorn: Brain Games est une collection de 60 jeux de réflexion, de réflexes et de plateau réunis dans une forêt enchantée. On y trouve sudoku, kakuro, nonogrammes, mahjong, solitaire, Araignée, dames, moulin, dominos, puzzles et petits jeux d’attention – le tout dans un même style forestier, avec des cartes, des pions et des images dessinés avec soin.",
 "Les jeux sont répartis en six catégories : Énigmes de chiffres, Grilles logiques, Blocs et construction, Vif et rapide, Jeux de plateau, Cartes et paires. Chacun propose plusieurs niveaux de difficulté, des règles avec un court guide des premiers coups, des indices et des statistiques. Les grilles sont créées directement dans le jeu : elles ne s’épuisent jamais et ont toujours une solution.",
 "Chaque jour, un défi du jour attend les joueurs, le même pour tous. En les réussissant, on remplit son calendrier de glands, on entretient sa série et on gagne des badges.",
-"<strong>7 niveaux offerts :</strong> les 7 premiers niveaux sont gratuits, puis un paiement unique débloque le reste du jeu – sans publicité ni abonnement."
+"<strong>Entièrement gratuit :</strong> les 60 jeux sont gratuits – sans publicité, sans achats intégrés et sans abonnement."
 ],
 "bullets": [
 "60 jeux en six catégories, plusieurs niveaux de difficulté pour chacun",
@@ -639,7 +639,7 @@ window.ACORN={
 ["Plateformes","iPhone et iPad (iOS et iPadOS 27 ou version ultérieure)"],
 ["Genre","jeux de réflexion, casse-tête, jeux de cartes et de plateau"],
 ["Contenu","60 jeux, défi du jour, badges, statistiques"],
-["Prix","7 premiers niveaux offerts, le reste avec un paiement unique"],
+["Prix","gratuit, sans achats intégrés"],
 ["Sortie","bientôt sur l’App Store"],
 ["Langues","tchèque, slovaque, anglais, allemand, français, espagnol, italien, polonais, portugais"]
 ],
@@ -647,7 +647,7 @@ window.ACORN={
 "art": ["Icône (PNG)","Visuel principal","Captures sur iPad"],
 "contact": "Une question sur le jeu ? Écrivez-moi :"
 },
-"alts": {"key":"Acorn: Brain Games – l’icône du jeu parmi les illustrations forestières des six catégories de jeux","poster":"Acorn: Brain Games – mahjong et dames sur iPad"},
+"alts": {"key":"Acorn: Brain Games – l’icône du jeu parmi les illustrations forestières des six catégories de jeux","poster":"Acorn: Brain Games – écran d’accueil et dames sur iPad"},
 "shot": "FR"
 }
 };
