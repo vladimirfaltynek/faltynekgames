@@ -29,7 +29,7 @@ window.ACORN={
 "free": [["Úplně zdarma","Všech 60 her bez placení. Nikdy po vás nebude nic chtít zaplatit."],["Bez nákupů v aplikaci","Žádné balíčky, mince ani předplatné."],["Bez reklam","Nic neruší, žádná vyskakovací okna uprostřed hry."],["Bez účtu","Žádná registrace ani přihlašování."],["Bez sběru dat","Hra nic neodesílá. Postup a statistiky zůstávají jen ve vašem zařízení."],["Hraje i bez internetu","Ve vlaku, v letadle i na chalupě."]],
 "shotsH": "Obrázky ze hry",
 "shotsLead": "Snímky přímo ze hry na iPhonu a iPadu. Klepnutím otevřete obrázek ve větší velikosti.",
-"ctaH": "Acorn: Brain Games už brzy v App Storu",
+"ctaH": "Acorn: Brain Games čeká v App Storu",
 "ctaP": "60 her pro chytrou hlavu, úplně zdarma a bez reklam. Pro iPhone i iPad.",
 "legal": "Apple, logo Apple, iPhone a iPad jsou ochranné známky společnosti Apple Inc. registrované v USA a dalších zemích a oblastech. App Store je servisní známka společnosti Apple Inc.",
 "support": {
@@ -64,7 +64,7 @@ window.ACORN={
 ["Žánr","logické hry, hlavolamy, karetní a deskové hry"],
 ["Obsah","60 her, denní výzva, odznaky, statistiky"],
 ["Cena","zdarma, bez nákupů v aplikaci"],
-["Vydání","připravujeme, brzy v App Storu"],
+["Vydání","prosinec 2026"],
 ["Jazyky","čeština, slovenština, angličtina, němčina, francouzština, španělština, italština, polština, portugalština"]
 ],
 "artH": "Ikona a hlavní obrázky",
@@ -101,7 +101,7 @@ window.ACORN={
 "free": [["Úplne zadarmo","Všetkých 60 hier bez platenia. Nikdy od vás nebude nič chcieť zaplatiť."],["Bez nákupov v aplikácii","Žiadne balíčky, mince ani predplatné."],["Bez reklám","Nič neruší, žiadne vyskakovacie okná uprostred hry."],["Bez účtu","Žiadna registrácia ani prihlasovanie."],["Bez zberu údajov","Hra nič neodosiela. Postup a štatistiky zostávajú len vo vašom zariadení."],["Hrá aj bez internetu","Vo vlaku, v lietadle aj na chalupe."]],
 "shotsH": "Obrázky z hry",
 "shotsLead": "Snímky priamo z hry na iPhone a iPade. Ťuknutím otvoríte obrázok vo väčšej veľkosti.",
-"ctaH": "Acorn: Brain Games už čoskoro v App Store",
+"ctaH": "Acorn: Brain Games čaká v App Store",
 "ctaP": "60 hier pre bystrú hlavu, úplne zadarmo a bez reklám. Pre iPhone aj iPad.",
 "legal": "Apple, logo Apple, iPhone a iPad sú ochranné známky spoločnosti Apple Inc. registrované v USA a ďalších krajinách a oblastiach. App Store je servisná známka spoločnosti Apple Inc.",
 "support": {
@@ -136,7 +136,7 @@ window.ACORN={
 ["Žáner","logické hry, hlavolamy, kartové a doskové hry"],
 ["Obsah","60 hier, denná výzva, odznaky, štatistiky"],
 ["Cena","zadarmo, bez nákupov v aplikácii"],
-["Vydanie","pripravujeme, čoskoro v App Store"],
+["Vydanie","december 2026"],
 ["Jazyky","čeština, slovenčina, angličtina, nemčina, francúzština, španielčina, taliančina, poľština, portugalčina"]
 ],
 "artH": "Ikona a hlavné obrázky",
@@ -173,7 +173,7 @@ window.ACORN={
 "free": [["Komplett kostenlos","Alle 60 Spiele, ohne einen Cent zu bezahlen. Es will nie Geld von dir."],["Ohne In-App-Käufe","Keine Pakete, Münzen oder Abos."],["Ohne Werbung","Nichts stört, keine Pop-ups mitten im Spiel."],["Kein Konto","Keine Registrierung, keine Anmeldung."],["Keine Datensammlung","Das Spiel sendet nichts. Fortschritt und Statistiken bleiben auf deinem Gerät."],["Spielt auch offline","Im Zug, im Flugzeug oder auf der Berghütte."]],
 "shotsH": "Bilder aus dem Spiel",
 "shotsLead": "Screenshots direkt aus dem Spiel auf iPhone und iPad. Tippe auf ein Bild, um es größer zu sehen.",
-"ctaH": "Acorn: Brain Games kommt bald in den App Store",
+"ctaH": "Acorn: Brain Games wartet im App Store",
 "ctaP": "60 Spiele für kluge Köpfe, komplett kostenlos und ohne Werbung. Für iPhone und iPad.",
 "legal": "Apple, das Apple Logo, iPhone und iPad sind Marken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind. App Store ist eine Dienstleistungsmarke der Apple Inc.",
 "support": {
@@ -208,7 +208,7 @@ window.ACORN={
 ["Genre","Denkspiele, Rätsel, Karten- und Brettspiele"],
 ["Inhalt","60 Spiele, Tagesaufgabe, Abzeichen, Statistiken"],
 ["Preis","kostenlos, ohne In-App-Käufe"],
-["Release","in Kürze im App Store"],
+["Release","Dezember 2026"],
 ["Sprachen","Tschechisch, Slowakisch, Englisch, Deutsch, Französisch, Spanisch, Italienisch, Polnisch, Portugiesisch"]
 ],
 "artH": "Icon und Key Art",
@@ -245,7 +245,7 @@ window.ACORN={
 "free": [["Completamente gratis","Tutti i 60 giochi senza pagare. Non ti chiederà mai soldi."],["Senza acquisti in-app","Niente pacchetti, monete o abbonamenti."],["Senza pubblicità","Niente distrazioni, nessun pop-up a metà partita."],["Nessun account","Nessuna registrazione, nessun accesso."],["Nessuna raccolta di dati","Il gioco non invia nulla. Progressi e statistiche restano solo sul tuo dispositivo."],["Funziona anche offline","In treno, in aereo o in baita."]],
 "shotsH": "Immagini dal gioco",
 "shotsLead": "Schermate prese direttamente dal gioco su iPhone e iPad. Tocca un’immagine per ingrandirla.",
-"ctaH": "Acorn: Brain Games arriva presto su App Store",
+"ctaH": "Acorn: Brain Games ti aspetta su App Store",
 "ctaP": "60 giochi per la mente, completamente gratis e senza pubblicità. Per iPhone e iPad.",
 "legal": "Apple, il logo Apple, iPhone e iPad sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi e regioni. App Store è un marchio di servizio di Apple Inc.",
 "support": {
@@ -280,7 +280,7 @@ window.ACORN={
 ["Genere","giochi di logica, rompicapi, giochi di carte e da tavolo"],
 ["Contenuti","60 giochi, sfida del giorno, medaglie, statistiche"],
 ["Prezzo","gratis, senza acquisti in-app"],
-["Uscita","in arrivo su App Store"],
+["Uscita","dicembre 2026"],
 ["Lingue","ceco, slovacco, inglese, tedesco, francese, spagnolo, italiano, polacco, portoghese"]
 ],
 "artH": "Icona e immagini principali",
@@ -317,7 +317,7 @@ window.ACORN={
 "free": [["Totalmente gratis","Los 60 juegos sin pagar nada. Nunca te pedirá dinero."],["Sin compras dentro de la app","Sin paquetes, monedas ni suscripciones."],["Sin anuncios","Nada te distrae, sin ventanas emergentes en plena partida."],["Sin cuenta","Sin registro ni inicio de sesión."],["Sin recopilación de datos","El juego no envía nada. Tu progreso y tus estadísticas se quedan en tu dispositivo."],["Juega sin conexión","En el tren, en el avión o en el pueblo."]],
 "shotsH": "Imágenes del juego",
 "shotsLead": "Capturas directamente del juego en iPhone y iPad. Toca una imagen para verla más grande.",
-"ctaH": "Acorn: Brain Games llega pronto a la App Store",
+"ctaH": "Acorn: Brain Games te espera en la App Store",
 "ctaP": "60 juegos para tu mente, totalmente gratis y sin anuncios. Para iPhone y iPad.",
 "legal": "Apple, el logotipo de Apple, iPhone y iPad son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc.",
 "support": {
@@ -352,7 +352,7 @@ window.ACORN={
 ["Género","juegos de lógica, pasatiempos, juegos de cartas y de mesa"],
 ["Contenido","60 juegos, reto diario, insignias, estadísticas"],
 ["Precio","gratis, sin compras dentro de la app"],
-["Lanzamiento","muy pronto en la App Store"],
+["Lanzamiento","diciembre de 2026"],
 ["Idiomas","checo, eslovaco, inglés, alemán, francés, español, italiano, polaco, portugués"]
 ],
 "artH": "Icono e imágenes principales",
@@ -389,7 +389,7 @@ window.ACORN={
 "free": [["Całkowicie za darmo","Wszystkie 60 gier bez płacenia. Nigdy nie poprosi cię o pieniądze."],["Bez zakupów w aplikacji","Żadnych pakietów, monet ani subskrypcji."],["Bez reklam","Nic nie przeszkadza, żadnych wyskakujących okienek w trakcie gry."],["Bez konta","Bez rejestracji i logowania."],["Bez zbierania danych","Gra niczego nie wysyła. Postępy i statystyki zostają tylko na twoim urządzeniu."],["Działa bez internetu","W pociągu, w samolocie czy na działce."]],
 "shotsH": "Obrazki z gry",
 "shotsLead": "Zrzuty ekranu prosto z gry na iPhonie i iPadzie. Stuknij obrazek, aby go powiększyć.",
-"ctaH": "Acorn: Brain Games już wkrótce w App Store",
+"ctaH": "Acorn: Brain Games czeka w App Store",
 "ctaP": "60 gier dla bystrych głów, całkowicie za darmo i bez reklam. Na iPhone’a i iPada.",
 "legal": "Apple, logo Apple, iPhone i iPad są znakami towarowymi Apple Inc., zastrzeżonymi w USA i innych krajach oraz regionach. App Store jest znakiem usługowym Apple Inc.",
 "support": {
@@ -424,7 +424,7 @@ window.ACORN={
 ["Gatunek","gry logiczne, łamigłówki, gry karciane i planszowe"],
 ["Zawartość","60 gier, wyzwanie dnia, odznaki, statystyki"],
 ["Cena","za darmo, bez zakupów w aplikacji"],
-["Premiera","wkrótce w App Store"],
+["Premiera","grudzień 2026"],
 ["Języki","czeski, słowacki, angielski, niemiecki, francuski, hiszpański, włoski, polski, portugalski"]
 ],
 "artH": "Ikona i główne obrazy",
@@ -461,7 +461,7 @@ window.ACORN={
 "free": [["Completely free","All 60 games without paying a thing. It will never ask you for money."],["No in-app purchases","No bundles, coins or subscriptions."],["No ads","Nothing gets in the way, no pop-ups mid-game."],["No account","No sign-up, no logging in."],["No data collection","The game sends nothing. Your progress and stats stay on your device."],["Plays offline","On the train, on a plane or at the cabin."]],
 "shotsH": "Screenshots",
 "shotsLead": "Taken straight from the game on iPhone and iPad. Tap an image to see it larger.",
-"ctaH": "Acorn: Brain Games is coming soon to the App Store",
+"ctaH": "Acorn: Brain Games is waiting on the App Store",
 "ctaP": "60 games for sharp minds, completely free and with no ads. For iPhone and iPad.",
 "legal": "Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.",
 "support": {
@@ -496,7 +496,7 @@ window.ACORN={
 ["Genre","logic games, puzzles, card and board games"],
 ["Content","60 games, daily challenge, badges, statistics"],
 ["Price","free, no in-app purchases"],
-["Release","coming soon to the App Store"],
+["Release","December 2026"],
 ["Languages","Czech, Slovak, English, German, French, Spanish, Italian, Polish, Portuguese"]
 ],
 "artH": "Icon and key art",
@@ -533,7 +533,7 @@ window.ACORN={
 "free": [["Totalmente grátis","Todos os 60 jogos sem pagar nada. Ele nunca vai pedir dinheiro."],["Sem compras no app","Sem pacotes, moedas ou assinaturas."],["Sem anúncios","Nada atrapalha, nenhum pop-up no meio da partida."],["Sem conta","Sem cadastro e sem login."],["Sem coleta de dados","O jogo não envia nada. Seu progresso e suas estatísticas ficam só no seu aparelho."],["Funciona offline","No ônibus, no avião ou no sítio."]],
 "shotsH": "Imagens do jogo",
 "shotsLead": "Capturas de tela direto do jogo no iPhone e no iPad. Toque em uma imagem para ampliá-la.",
-"ctaH": "Acorn: Brain Games chega em breve à App Store",
+"ctaH": "Acorn: Brain Games espera por você na App Store",
 "ctaP": "60 jogos para mentes afiadas, totalmente grátis e sem anúncios. Para iPhone e iPad.",
 "legal": "Apple, o logotipo da Apple, iPhone e iPad são marcas comerciais da Apple Inc., registradas nos EUA e em outros países e regiões. App Store é uma marca de serviço da Apple Inc.",
 "support": {
@@ -568,7 +568,7 @@ window.ACORN={
 ["Gênero","jogos de lógica, quebra-cabeças, jogos de cartas e de tabuleiro"],
 ["Conteúdo","60 jogos, desafio diário, medalhas, estatísticas"],
 ["Preço","grátis, sem compras no app"],
-["Lançamento","em breve na App Store"],
+["Lançamento","dezembro de 2026"],
 ["Idiomas","tcheco, eslovaco, inglês, alemão, francês, espanhol, italiano, polonês, português"]
 ],
 "artH": "Ícone e imagens principais",
@@ -605,7 +605,7 @@ window.ACORN={
 "free": [["Entièrement gratuit","Les 60 jeux sans rien payer. Il ne vous demandera jamais d’argent."],["Sans achats intégrés","Pas de packs, de pièces ni d’abonnement."],["Sans publicité","Rien ne vous dérange, aucune fenêtre pop-up en pleine partie."],["Sans compte","Ni inscription ni connexion."],["Aucune collecte de données","Le jeu n’envoie rien. Votre progression et vos statistiques restent sur votre appareil."],["Fonctionne hors ligne","Dans le train, en avion ou au chalet."]],
 "shotsH": "Images du jeu",
 "shotsLead": "Captures prises directement dans le jeu sur iPhone et iPad. Touchez une image pour l’agrandir.",
-"ctaH": "Acorn: Brain Games arrive bientôt sur l’App Store",
+"ctaH": "Acorn: Brain Games vous attend sur l’App Store",
 "ctaP": "60 jeux pour esprits vifs, entièrement gratuits et sans publicité. Pour iPhone et iPad.",
 "legal": "Apple, le logo Apple, iPhone et iPad sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.",
 "support": {
@@ -640,7 +640,7 @@ window.ACORN={
 ["Genre","jeux de réflexion, casse-tête, jeux de cartes et de plateau"],
 ["Contenu","60 jeux, défi du jour, badges, statistiques"],
 ["Prix","gratuit, sans achats intégrés"],
-["Sortie","bientôt sur l’App Store"],
+["Sortie","décembre 2026"],
 ["Langues","tchèque, slovaque, anglais, allemand, français, espagnol, italien, polonais, portugais"]
 ],
 "artH": "Icône et visuels",
