@@ -851,10 +851,293 @@ acorn: {
       ['Modifications.', 'Si cette politique change, vous trouverez la version à jour sur cette page.']
     ]
   }
+},
+
+wickstorm: {
+  color: '#151a30', icon: 'img/wick-icon.webp', page: 'wickstorm.html',
+  cs: {
+    name: 'Wickstorm: Whitechapel 1888',
+    sup: ['Máte otázku, našli jste chybu nebo potřebujete poradit? Napište na {mail}.'],
+    askP: 'Abych vám mohl rychle pomoci, uveďte prosím:',
+    ask: [
+      'zařízení (iPhone nebo iPad) a verzi iOS / iPadOS',
+      'verzi hry (v App Storu na stránce hry)',
+      'noc a ulici, kde se problém stal, a co se dělo'
+    ],
+    faq: [
+      ['Kdy hra vyjde?', 'Hru teď připravujeme. Jakmile bude v App Storu, najdete na této stránce i na stránce hry odkaz ke stažení.'],
+      ['Kolik hra stojí?', 'Stažení a první noci jsou zdarma. Celou hru odemkne jeden nákup. Žádné reklamy ani předplatné ve hře nejsou.'],
+      ['Na jakých zařízeních hra poběží?', 'Na iPhonu a iPadu s iOS nebo iPadOS 27 a novějším, na výšku i na šířku. Hraje se i bez připojení k internetu.'],
+      ['Musím noc dohrát najednou?', 'Nemusíte. Rozehraná noc se sama uloží a příště budete pokračovat tam, kde jste skončili.'],
+      ['Přenese se postup na jiné zařízení?', 'Ne. Postup se ukládá jen v zařízení, na kterém hrajete. Když hru smažete, smaže se i postup.'],
+      ['Zařízení se zahřívá nebo rychle ztrácí baterii.', 'V menu hry otevřete Nastavení a zapněte Úsporný režim. Při Režimu nízké spotřeby se zapne sám.'],
+      ['Jak začnu hrát úplně od začátku?', 'V menu hry otevřete Nastavení → Smazat postup… Přijdete o osvobozené ulice, hvězdy, pence, vybavení, trofeje i zápisy v Deníku a nejde to vrátit.'],
+      ['Jak změním jazyk hry?', 'V menu hry otevřete Nastavení → Jazyk. Na výběr je devět jazyků.'],
+      ['Chci vrátit peníze.', 'Vrácení peněz vyřizuje Apple na reportaproblem.apple.com.']
+    ],
+    plat: 'Wickstorm připravujeme pro iPhone a iPad (iOS a iPadOS 27 nebo novější). První noci si zahrajete zdarma a celou hru odemkne jednorázový nákup v aplikaci. Hra nemá reklamy, předplatné ani sběr dat. Mapové podklady: © přispěvatelé OpenStreetMap.',
+    privDate: 'Platné od 26. prosince 2026',
+    priv: [
+      ['Žádné osobní údaje.', 'Vývojář hry neshromažďuje žádné osobní údaje, neukládá je na své servery a s nikým je nesdílí. Hra nemá vlastní účty ani přihlášení, reklamy, analytiku ani sledování. Kromě níže popsaných služeb Apple nepoužívá žádné služby třetích stran.'],
+      ['Uložení v zařízení.', 'Postup ve hře a nastavení se ukládají jen ve vašem zařízení a hra je nikam neodesílá. Smažete je v Nastavení hry → Smazat postup…, nebo smazáním hry. O zakoupenou celou hru tím nepřijdete. Nákup eviduje Apple u vašeho účtu Apple.'],
+      ['Nákup v aplikaci.', 'Celou hru odemyká jednorázový nákup v App Storu. Platbu zpracovává Apple podle svých zásad ochrany soukromí. Vývojář nevidí vaše platební údaje ani vaši identitu. Hra se od Applu dozví jen to, že je nákup platný.'],
+      ['Hlášení o pádech.', 'Pokud máte v Nastavení iPhonu nebo iPadu zapnuté sdílení analytiky s vývojáři aplikací, může Apple vývojáři předat anonymní hlášení o pádech. Toto nastavení řídí Apple a můžete ho kdykoli vypnout.'],
+      ['Děti.', 'Hra má temnou atmosféru s upíry, ale je bez krve. Nemá reklamy. Věkové hodnocení najdete po vydání v App Storu. Nákup řídí rodičovská nastavení (Žádost o koupi, Čas u obrazovky).'],
+      ['Změny.', 'Pokud se tyto zásady změní, aktuální znění najdete na této stránce.']
+    ]
+  },
+  sk: {
+    name: 'Wickstorm: Whitechapel 1888',
+    sup: ['Máte otázku, našli ste chybu alebo potrebujete poradiť? Napíšte na {mail}.'],
+    askP: 'Aby som vám mohol rýchlo pomôcť, uveďte, prosím:',
+    ask: [
+      'zariadenie (iPhone alebo iPad) a verziu iOS / iPadOS',
+      'verziu hry (v App Store na stránke hry)',
+      'noc a ulicu, kde sa problém stal, a čo sa dialo'
+    ],
+    faq: [
+      ['Kedy hra vyjde?', 'Hru práve pripravujeme. Keď bude v App Store, nájdete na tejto stránke aj na stránke hry odkaz na stiahnutie.'],
+      ['Koľko hra stojí?', 'Stiahnutie a prvé noci sú zadarmo. Celú hru odomkne jeden nákup. Reklamy ani predplatné v hre nie sú.'],
+      ['Na akých zariadeniach hra pobeží?', 'Na iPhone a iPade s iOS alebo iPadOS 27 a novším, na výšku aj na šírku. Hrá sa aj bez pripojenia na internet.'],
+      ['Musím noc dohrať naraz?', 'Nemusíte. Rozohraná noc sa sama uloží a nabudúce budete pokračovať tam, kde ste skončili.'],
+      ['Prenesie sa postup na iné zariadenie?', 'Nie. Postup sa ukladá iba v zariadení, na ktorom hráte. Keď hru zmažete, zmaže sa aj postup.'],
+      ['Zariadenie sa zahrieva alebo rýchlo stráca batériu.', 'V menu hry otvorte Nastavenia a zapnite Úsporný režim. Pri Režime nízkej spotreby sa zapne sám.'],
+      ['Ako začnem hrať úplne od začiatku?', 'V menu hry otvorte Nastavenia → Zmazať postup… Prídete o oslobodené ulice, hviezdy, pence, výbavu, trofeje aj zápisy v Denníku a nedá sa to vrátiť.'],
+      ['Ako zmením jazyk hry?', 'V menu hry otvorte Nastavenia → Jazyk. Na výber je deväť jazykov.'],
+      ['Chcem vrátiť peniaze.', 'Vrátenie peňazí vybavuje Apple na reportaproblem.apple.com.']
+    ],
+    plat: 'Wickstorm pripravujeme pre iPhone a iPad (iOS a iPadOS 27 alebo novší). Prvé noci si zahráte zadarmo a celú hru odomkne jednorazový nákup v aplikácii. Hra nemá reklamy, predplatné ani zber údajov. Mapové podklady: © prispievatelia OpenStreetMap.',
+    privDate: 'Platné od 26. decembra 2026',
+    priv: [
+      ['Žiadne osobné údaje.', 'Vývojár hry nezhromažďuje žiadne osobné údaje, neukladá ich na svoje servery a s nikým ich nezdieľa. Hra nemá vlastné účty ani prihlásenie, reklamy, analytiku ani sledovanie. Okrem nižšie opísaných služieb Apple nepoužíva žiadne služby tretích strán.'],
+      ['Uloženie v zariadení.', 'Postup v hre a nastavenia sa ukladajú iba vo vašom zariadení a hra ich nikam neodosiela. Zmažete ich v Nastaveniach hry → Zmazať postup… alebo zmazaním hry. O zakúpenú celú hru tým neprídete. Nákup eviduje Apple vo vašom účte Apple.'],
+      ['Nákup v aplikácii.', 'Celú hru odomyká jednorazový nákup v App Store. Platbu spracúva Apple podľa svojich zásad ochrany súkromia. Vývojár nevidí vaše platobné údaje ani vašu identitu. Hra sa od Applu dozvie len to, že je nákup platný.'],
+      ['Hlásenia o pádoch.', 'Ak máte v Nastaveniach iPhonu alebo iPadu zapnuté zdieľanie analytiky s vývojármi aplikácií, Apple môže vývojárovi odovzdať anonymné hlásenia o pádoch. Toto nastavenie riadi Apple a môžete ho kedykoľvek vypnúť.'],
+      ['Deti.', 'Hra má temnú atmosféru s upírmi, ale je bez krvi. Nemá reklamy. Vekové hodnotenie nájdete po vydaní v App Store. Nákup riadia rodičovské nastavenia (Žiadosť o kúpu, Čas pred obrazovkou).'],
+      ['Zmeny.', 'Ak sa tieto zásady zmenia, aktuálne znenie nájdete na tejto stránke.']
+    ]
+  },
+  de: {
+    name: 'Wickstorm: Whitechapel 1888',
+    sup: ['Du hast eine Frage, einen Fehler entdeckt oder brauchst Hilfe? Schreib an {mail}.'],
+    askP: 'Damit ich dir schnell helfen kann, gib bitte Folgendes an:',
+    ask: [
+      'dein Gerät (iPhone oder iPad) und die iOS-/iPadOS-Version',
+      'die Spielversion (im App Store auf der Seite des Spiels)',
+      'die Nacht und die Straße, in der das Problem aufgetreten ist, und was passiert ist'
+    ],
+    faq: [
+      ['Wann erscheint das Spiel?', 'Das Spiel ist gerade in Entwicklung. Sobald es im App Store ist, findest du hier und auf der Seite des Spiels den Download-Link.'],
+      ['Was kostet das Spiel?', 'Der Download und die ersten Nächte sind kostenlos. Ein einziger Kauf schaltet das ganze Spiel frei. Werbung oder ein Abo gibt es nicht.'],
+      ['Auf welchen Geräten läuft das Spiel?', 'Auf iPhone und iPad mit iOS oder iPadOS 27 oder neuer, im Hoch- und Querformat. Es ist auch ohne Internet spielbar.'],
+      ['Muss ich eine Nacht am Stück spielen?', 'Nein. Eine begonnene Nacht wird automatisch gespeichert, und beim nächsten Mal machst du dort weiter, wo du aufgehört hast.'],
+      ['Wird mein Fortschritt auf ein anderes Gerät übertragen?', 'Nein. Der Fortschritt wird nur auf dem Gerät gespeichert, auf dem du spielst. Wenn du das Spiel löschst, wird auch der Fortschritt gelöscht.'],
+      ['Das Gerät wird warm oder der Akku ist schnell leer.', 'Öffne im Menü des Spiels die Optionen und schalte den Stromsparmodus ein. Ist auf dem Gerät der Stromsparmodus aktiv, schaltet er sich von selbst ein.'],
+      ['Wie fange ich ganz von vorn an?', 'Öffne im Menü des Spiels Optionen → Fortschritt löschen … Dabei verlierst du befreite Straßen, Sterne, Pence, Ausrüstung, Trophäen und Tagebucheinträge. Das lässt sich nicht rückgängig machen.'],
+      ['Wie ändere ich die Sprache?', 'Öffne im Menü des Spiels Optionen → Sprache. Zur Auswahl stehen neun Sprachen.'],
+      ['Ich möchte mein Geld zurück.', 'Rückerstattungen wickelt Apple über reportaproblem.apple.com ab.']
+    ],
+    plat: 'Wickstorm entsteht für iPhone und iPad (iOS und iPadOS 27 oder neuer). Die ersten Nächte spielst du kostenlos, das ganze Spiel schaltest du mit einem einmaligen In-App-Kauf frei. Das Spiel hat keine Werbung, kein Abo und sammelt keine Daten. Kartendaten: © OpenStreetMap-Mitwirkende.',
+    privDate: 'Gültig ab 26. Dezember 2026',
+    priv: [
+      ['Keine personenbezogenen Daten.', 'Der Entwickler des Spiels erhebt keine personenbezogenen Daten, speichert sie nicht auf eigenen Servern und gibt sie an niemanden weiter. Das Spiel hat keine eigenen Konten oder Anmeldungen, keine Werbung, keine Analyse und kein Tracking. Außer den unten beschriebenen Diensten von Apple nutzt es keine Dienste Dritter.'],
+      ['Speicherung auf dem Gerät.', 'Spielfortschritt und Einstellungen werden nur auf deinem Gerät gespeichert, das Spiel sendet sie nirgendwohin. Du löschst sie im Spiel unter Optionen → Fortschritt löschen … oder indem du das Spiel löschst. Das gekaufte Vollspiel verlierst du dadurch nicht; Apple speichert den Kauf in deinem Apple Account.'],
+      ['In-App-Kauf.', 'Das Vollspiel wird mit einem einmaligen Kauf im App Store freigeschaltet. Die Zahlung wickelt Apple gemäß seiner Datenschutzrichtlinie ab. Der Entwickler sieht weder deine Zahlungsdaten noch deine Identität. Das Spiel erfährt von Apple nur, dass der Kauf gültig ist.'],
+      ['Absturzberichte.', 'Hast du in den Einstellungen deines iPhone oder iPad das Teilen von Analysedaten mit App-Entwicklern aktiviert, kann Apple dem Entwickler anonyme Absturzberichte übermitteln. Diese Einstellung verwaltet Apple, und du kannst sie jederzeit deaktivieren.'],
+      ['Kinder.', 'Das Spiel hat eine düstere Atmosphäre mit Vampiren, zeigt aber kein Blut. Es enthält keine Werbung. Die Altersfreigabe findest du nach der Veröffentlichung im App Store. Käufe unterliegen den Kindersicherungen (Kaufanfrage, Bildschirmzeit).'],
+      ['Änderungen.', 'Falls sich diese Datenschutzerklärung ändert, findest du die aktuelle Fassung auf dieser Seite.']
+    ]
+  },
+  it: {
+    name: 'Wickstorm: Whitechapel 1888',
+    sup: ['Hai una domanda, hai trovato un errore o ti serve un consiglio? Scrivi a {mail}.'],
+    askP: 'Per aiutarti più in fretta, indica per favore:',
+    ask: [
+      'il dispositivo (iPhone o iPad) e la versione di iOS / iPadOS',
+      'la versione del gioco (sulla pagina del gioco nell’App Store)',
+      'la notte e la strada in cui si è verificato il problema e che cosa è successo'
+    ],
+    faq: [
+      ['Quando esce il gioco?', 'Il gioco è in lavorazione. Appena sarà sull’App Store troverai il link per scaricarlo qui e sulla pagina del gioco.'],
+      ['Quanto costa il gioco?', 'Il download e le prime notti sono gratis. Un solo acquisto sblocca tutto il gioco. Non ci sono pubblicità né abbonamenti.'],
+      ['Su quali dispositivi funziona?', 'Su iPhone e iPad con iOS o iPadOS 27 o successivi, in verticale e in orizzontale. Si gioca anche senza internet.'],
+      ['Devo finire una notte tutta in una volta?', 'No. La notte in corso si salva da sola e la volta dopo riprendi da dove avevi lasciato.'],
+      ['I progressi passano su un altro dispositivo?', 'No. I progressi vengono salvati solo sul dispositivo su cui giochi. Se elimini il gioco, si cancellano anche i progressi.'],
+      ['Il dispositivo si scalda o la batteria si scarica in fretta.', 'Nel menu del gioco apri Impostazioni e attiva Risparmio energetico. Se sul dispositivo è attiva la modalità di risparmio energetico, si attiva da solo.'],
+      ['Come ricomincio da capo?', 'Nel menu del gioco apri Impostazioni → Cancella i progressi… Perderai strade liberate, stelle, penny, equipaggiamento, trofei e pagine del Diario, e non si può annullare.'],
+      ['Come cambio la lingua del gioco?', 'Nel menu del gioco apri Impostazioni → Lingua. Puoi scegliere fra nove lingue.'],
+      ['Voglio un rimborso.', 'I rimborsi sono gestiti da Apple su reportaproblem.apple.com.']
+    ],
+    plat: 'Wickstorm è in arrivo su iPhone e iPad (iOS e iPadOS 27 o successivi). Le prime notti sono gratis e il gioco completo si sblocca con un unico acquisto in-app. Il gioco non ha pubblicità, abbonamenti né raccolta di dati. Dati cartografici: © i contributori di OpenStreetMap.',
+    privDate: 'In vigore dal 26 dicembre 2026',
+    priv: [
+      ['Nessun dato personale.', 'Lo sviluppatore del gioco non raccoglie alcun dato personale, non lo salva sui propri server e non lo condivide con nessuno. Il gioco non ha account o accessi propri, pubblicità, strumenti di analisi né tracciamento. Oltre ai servizi Apple descritti di seguito, non utilizza servizi di terze parti.'],
+      ['Salvataggio sul dispositivo.', 'I progressi e le impostazioni vengono salvati solo sul tuo dispositivo e il gioco non li invia da nessuna parte. Puoi eliminarli in Impostazioni del gioco → Cancella i progressi… oppure eliminando il gioco. Così non perdi il gioco completo acquistato: l’acquisto è registrato da Apple sul tuo Account Apple.'],
+      ['Acquisto in-app.', 'Il gioco completo si sblocca con un unico acquisto sull’App Store. Il pagamento è gestito da Apple secondo la propria informativa sulla privacy. Lo sviluppatore non vede i tuoi dati di pagamento né la tua identità. Il gioco riceve da Apple solo l’informazione che l’acquisto è valido.'],
+      ['Segnalazioni degli arresti anomali.', 'Se nelle Impostazioni di iPhone o iPad hai attivato la condivisione delle analisi con gli sviluppatori di app, Apple può inoltrare allo sviluppatore segnalazioni anonime degli arresti anomali. Questa impostazione è gestita da Apple e puoi disattivarla in qualsiasi momento.'],
+      ['Bambini.', 'Il gioco ha un’atmosfera cupa con vampiri, ma senza sangue. Non contiene pubblicità. La classificazione per età sarà indicata nell’App Store dopo l’uscita. Gli acquisti sono regolati dalle impostazioni per i genitori (Chiedi di acquistare, Tempo di utilizzo).'],
+      ['Modifiche.', 'Se questa informativa dovesse cambiare, troverai la versione aggiornata in questa pagina.']
+    ]
+  },
+  es: {
+    name: 'Wickstorm: Whitechapel 1888',
+    sup: ['¿Tienes una pregunta, has encontrado un error o necesitas ayuda? Escribe a {mail}.'],
+    askP: 'Para poder ayudarte rápido, indícanos, por favor:',
+    ask: [
+      'el dispositivo (iPhone o iPad) y la versión de iOS / iPadOS',
+      'la versión del juego (en su página de la App Store)',
+      'la noche y la calle donde ocurrió el problema y qué pasó'
+    ],
+    faq: [
+      ['¿Cuándo sale el juego?', 'El juego está en preparación. En cuanto llegue a la App Store, encontrarás el enlace de descarga aquí y en la página del juego.'],
+      ['¿Cuánto cuesta el juego?', 'La descarga y las primeras noches son gratis. Una sola compra desbloquea el juego completo. No hay anuncios ni suscripciones.'],
+      ['¿En qué dispositivos funciona?', 'En iPhone y iPad con iOS o iPadOS 27 o posterior, en vertical y en horizontal. También se puede jugar sin conexión a internet.'],
+      ['¿Tengo que terminar la noche de una vez?', 'No. La noche en curso se guarda sola y la próxima vez continúas donde lo dejaste.'],
+      ['¿Se pasa el progreso a otro dispositivo?', 'No. El progreso se guarda solo en el dispositivo en el que juegas. Si borras el juego, también se borra el progreso.'],
+      ['El dispositivo se calienta o gasta mucha batería.', 'En el menú del juego, abre Ajustes y activa el Modo ahorro. Si el dispositivo está en Modo de bajo consumo, se activa solo.'],
+      ['¿Cómo empiezo desde cero?', 'En el menú del juego, abre Ajustes → Borrar el progreso… Perderás las calles liberadas, las estrellas, los peniques, el equipo, los trofeos y las entradas del Diario, y no se puede deshacer.'],
+      ['¿Cómo cambio el idioma del juego?', 'En el menú del juego, abre Ajustes → Idioma. Puedes elegir entre nueve idiomas.'],
+      ['Quiero que me devuelvan el dinero.', 'Los reembolsos los gestiona Apple en reportaproblem.apple.com.']
+    ],
+    plat: 'Wickstorm llegará a iPhone y iPad (iOS y iPadOS 27 o posterior). Las primeras noches son gratis y el juego completo se desbloquea con una única compra dentro de la app. El juego no tiene anuncios, suscripciones ni recopilación de datos. Datos del mapa: © colaboradores de OpenStreetMap.',
+    privDate: 'Vigente desde el 26 de diciembre de 2026',
+    priv: [
+      ['Ningún dato personal.', 'El desarrollador del juego no recopila ningún dato personal, no lo guarda en sus servidores y no lo comparte con nadie. El juego no tiene cuentas ni inicios de sesión propios, anuncios, analíticas ni seguimiento. Aparte de los servicios de Apple descritos a continuación, no utiliza servicios de terceros.'],
+      ['Almacenamiento en el dispositivo.', 'El progreso y los ajustes del juego se guardan solo en tu dispositivo y el juego no los envía a ningún sitio. Puedes borrarlos en Ajustes del juego → Borrar el progreso… o eliminando el juego. Con ello no pierdes el juego completo que compraste: Apple registra la compra en tu cuenta de Apple.'],
+      ['Compra dentro de la app.', 'El juego completo se desbloquea con una única compra en la App Store. Apple procesa el pago conforme a su política de privacidad. El desarrollador no ve tus datos de pago ni tu identidad. El juego solo sabe por Apple que la compra es válida.'],
+      ['Informes de cierres inesperados.', 'Si en los Ajustes del iPhone o iPad tienes activada la opción de compartir análisis con los desarrolladores de apps, Apple puede facilitar al desarrollador informes anónimos de cierres inesperados. Este ajuste lo controla Apple y puedes desactivarlo cuando quieras.'],
+      ['Niños.', 'El juego tiene un ambiente oscuro con vampiros, pero sin sangre. No tiene anuncios. La clasificación por edades aparecerá en la App Store cuando se publique. Las compras se rigen por los controles parentales (Pedir la compra, Tiempo de uso).'],
+      ['Cambios.', 'Si esta política cambia, encontrarás la versión actualizada en esta página.']
+    ]
+  },
+  pl: {
+    name: 'Wickstorm: Whitechapel 1888',
+    sup: ['Masz pytanie, coś nie działa albo potrzebujesz porady? Napisz na {mail}.'],
+    askP: 'Żebym mógł szybko pomóc, podaj, proszę:',
+    ask: [
+      'urządzenie (iPhone lub iPad) i wersję iOS / iPadOS',
+      'wersję gry (na stronie gry w App Store)',
+      'noc i ulicę, na której wystąpił problem, oraz co się działo'
+    ],
+    faq: [
+      ['Kiedy gra się ukaże?', 'Gra jest w przygotowaniu. Gdy tylko pojawi się w App Store, link do pobrania znajdziesz tutaj i na stronie gry.'],
+      ['Ile kosztuje gra?', 'Pobranie i pierwsze noce są darmowe. Całą grę odblokowuje jeden zakup. W grze nie ma reklam ani subskrypcji.'],
+      ['Na jakich urządzeniach działa gra?', 'Na iPhonie i iPadzie z systemem iOS lub iPadOS 27 albo nowszym, w pionie i w poziomie. Działa także bez internetu.'],
+      ['Czy muszę przejść noc za jednym razem?', 'Nie. Rozpoczęta noc zapisuje się automatycznie i następnym razem grasz dalej od tego samego miejsca.'],
+      ['Czy postęp przeniesie się na inne urządzenie?', 'Nie. Postęp zapisuje się tylko na urządzeniu, na którym grasz. Gdy usuniesz grę, usunie się też postęp.'],
+      ['Urządzenie się nagrzewa albo szybko traci baterię.', 'W menu gry otwórz Ustawienia i włącz Tryb oszczędny. Gdy urządzenie działa w trybie niskiego zużycia energii, włączy się sam.'],
+      ['Jak zacząć całkiem od nowa?', 'W menu gry otwórz Ustawienia → Usuń postęp… Stracisz wyzwolone ulice, gwiazdki, pensy, ekwipunek, trofea i wpisy w Dzienniku. Nie da się tego cofnąć.'],
+      ['Jak zmienić język gry?', 'W menu gry otwórz Ustawienia → Język. Do wyboru jest dziewięć języków.'],
+      ['Chcę zwrotu pieniędzy.', 'Zwrotami zajmuje się Apple na stronie reportaproblem.apple.com.']
+    ],
+    plat: 'Wickstorm powstaje na iPhone’a i iPada (iOS i iPadOS 27 lub nowszy). Pierwsze noce są darmowe, a całą grę odblokowuje jednorazowy zakup w aplikacji. Gra nie ma reklam, subskrypcji ani zbierania danych. Dane mapy: © współtwórcy OpenStreetMap.',
+    privDate: 'Obowiązuje od 26 grudnia 2026 r.',
+    priv: [
+      ['Żadnych danych osobowych.', 'Twórca gry nie zbiera żadnych danych osobowych, nie zapisuje ich na swoich serwerach i nikomu ich nie udostępnia. Gra nie ma własnych kont ani logowania, reklam, analityki ani śledzenia. Poza opisanymi niżej usługami Apple nie korzysta z żadnych usług podmiotów trzecich.'],
+      ['Zapis na urządzeniu.', 'Postęp i ustawienia gry zapisują się tylko na Twoim urządzeniu, a gra nigdzie ich nie wysyła. Usuniesz je w Ustawieniach gry → Usuń postęp… albo usuwając grę. Nie stracisz przy tym kupionej pełnej wersji – zakup jest zapisany przez Apple na Twoim koncie Apple.'],
+      ['Zakup w aplikacji.', 'Pełną wersję gry odblokowuje jednorazowy zakup w App Store. Płatność obsługuje Apple zgodnie z własną polityką prywatności. Twórca gry nie widzi Twoich danych płatniczych ani Twojej tożsamości. Gra dowiaduje się od Apple tylko tego, że zakup jest ważny.'],
+      ['Raporty o awariach.', 'Jeśli w Ustawieniach iPhone’a lub iPada masz włączone udostępnianie analiz twórcom aplikacji, Apple może przekazać twórcy gry anonimowe raporty o awariach. Tym ustawieniem zarządza Apple i możesz je w każdej chwili wyłączyć.'],
+      ['Dzieci.', 'Gra ma mroczny klimat i wampiry, ale jest bez krwi. Nie ma reklam. Kategorię wiekową znajdziesz po premierze w App Store. Zakupy podlegają ustawieniom rodzicielskim (Pytanie o zakup, Czas przed ekranem).'],
+      ['Zmiany.', 'Jeśli ta polityka się zmieni, aktualną wersję znajdziesz na tej stronie.']
+    ]
+  },
+  en: {
+    name: 'Wickstorm: Whitechapel 1888',
+    sup: ['Got a question, found a bug or need some help? Write to {mail}.'],
+    askP: 'So I can help you quickly, please include:',
+    ask: [
+      'your device (iPhone or iPad) and iOS / iPadOS version',
+      'the game version (on the game’s App Store page)',
+      'the night and street where the problem happened, and what was going on'
+    ],
+    faq: [
+      ['When will the game be released?', 'The game is in development. As soon as it is on the App Store, you will find the download link here and on the game’s page.'],
+      ['How much does the game cost?', 'The download and the first nights are free. A single purchase unlocks the full game. There are no ads and no subscription.'],
+      ['Which devices does it run on?', 'On iPhone and iPad with iOS or iPadOS 27 or later, in portrait and landscape. You can also play without an internet connection.'],
+      ['Do I have to finish a night in one go?', 'No. A night in progress saves itself, and next time you carry on where you left off.'],
+      ['Does my progress carry over to another device?', 'No. Progress is saved only on the device you play on. If you delete the game, your progress is deleted too.'],
+      ['My device gets warm or the battery drains quickly.', 'In the game’s menu, open Settings and turn on Power saving. It turns on by itself when your device is in Low Power Mode.'],
+      ['How do I start over from the beginning?', 'In the game’s menu, open Settings → Erase progress… You will lose your freed streets, stars, pence, gear, trophies and Diary entries, and this cannot be undone.'],
+      ['How do I change the game’s language?', 'In the game’s menu, open Settings → Language. There are nine languages to choose from.'],
+      ['I’d like a refund.', 'Refunds are handled by Apple at reportaproblem.apple.com.']
+    ],
+    plat: 'Wickstorm is coming to iPhone and iPad (iOS and iPadOS 27 or later). The first nights are free, and a one-time in-app purchase unlocks the full game. The game has no ads, no subscriptions and no data collection. Map data: © OpenStreetMap contributors.',
+    privDate: 'Effective 26 December 2026',
+    priv: [
+      ['No personal data.', 'The game’s developer does not collect any personal data, store it on its own servers or share it with anyone. The game has no accounts or sign-in of its own, no ads, no analytics and no tracking. Apart from the Apple services described below, it uses no third-party services.'],
+      ['Storage on your device.', 'Your game progress and settings are saved only on your device, and the game does not send them anywhere. You can delete them in the game’s Settings → Erase progress… or by deleting the game. This does not make you lose the full game you bought; Apple keeps a record of the purchase on your Apple Account.'],
+      ['In-app purchase.', 'The full game is unlocked with a one-time purchase on the App Store. Payment is processed by Apple under its own privacy policy. The developer cannot see your payment details or your identity. The game only learns from Apple that the purchase is valid.'],
+      ['Crash reports.', 'If you have turned on sharing analytics with app developers in your iPhone or iPad Settings, Apple may pass anonymous crash reports to the developer. This setting is controlled by Apple, and you can turn it off at any time.'],
+      ['Children.', 'The game has a dark atmosphere with vampires, but no blood. It has no ads. You will find the age rating on the App Store after release. Purchases are governed by parental controls (Ask to Buy, Screen Time).'],
+      ['Changes.', 'If this policy changes, you will find the current version on this page.']
+    ]
+  },
+  'pt-BR': {
+    name: 'Wickstorm: Whitechapel 1888',
+    sup: ['Tem alguma dúvida, encontrou um erro ou precisa de ajuda? Escreva para {mail}.'],
+    askP: 'Para eu poder ajudar rapidinho, informe, por favor:',
+    ask: [
+      'o aparelho (iPhone ou iPad) e a versão do iOS / iPadOS',
+      'a versão do jogo (na página do jogo na App Store)',
+      'a noite e a rua em que o problema aconteceu e o que houve'
+    ],
+    faq: [
+      ['Quando o jogo será lançado?', 'O jogo está em desenvolvimento. Assim que chegar à App Store, você encontrará o link para baixar aqui e na página do jogo.'],
+      ['Quanto custa o jogo?', 'O download e as primeiras noites são grátis. Uma única compra libera o jogo completo. Não há anúncios nem assinatura.'],
+      ['Em quais aparelhos o jogo funciona?', 'No iPhone e no iPad com iOS ou iPadOS 27 ou posterior, na vertical e na horizontal. Também dá para jogar sem internet.'],
+      ['Preciso terminar a noite de uma vez?', 'Não. A noite em andamento é salva sozinha, e na próxima vez você continua de onde parou.'],
+      ['O progresso passa para outro aparelho?', 'Não. O progresso fica salvo só no aparelho em que você joga. Se você apagar o jogo, o progresso também será apagado.'],
+      ['O aparelho esquenta ou a bateria acaba rápido.', 'No menu do jogo, abra Ajustes e ative o Modo econômico. Quando o aparelho está no Modo Pouca Energia, ele é ativado sozinho.'],
+      ['Como começo tudo do zero?', 'No menu do jogo, abra Ajustes → Apagar o progresso… Você perderá as ruas libertadas, as estrelas, os pence, o equipamento, os troféus e os registros do Diário, e não dá para desfazer.'],
+      ['Como mudo o idioma do jogo?', 'No menu do jogo, abra Ajustes → Idioma. Há nove idiomas para escolher.'],
+      ['Quero meu dinheiro de volta.', 'Os reembolsos são feitos pela Apple em reportaproblem.apple.com.']
+    ],
+    plat: 'Wickstorm está chegando ao iPhone e ao iPad (iOS e iPadOS 27 ou posterior). As primeiras noites são grátis, e uma única compra dentro do app libera o jogo completo. O jogo não tem anúncios, assinaturas nem coleta de dados. Dados do mapa: © colaboradores do OpenStreetMap.',
+    privDate: 'Válida a partir de 26 de dezembro de 2026',
+    priv: [
+      ['Nenhum dado pessoal.', 'O desenvolvedor do jogo não coleta nenhum dado pessoal, não o armazena em servidores próprios e não o compartilha com ninguém. O jogo não tem contas nem login próprios, anúncios, análises ou rastreamento. Além dos serviços da Apple descritos abaixo, ele não usa nenhum serviço de terceiros.'],
+      ['Armazenamento no aparelho.', 'O progresso e os ajustes do jogo ficam salvos só no seu aparelho, e o jogo não os envia para lugar nenhum. Você pode apagá-los em Ajustes do jogo → Apagar o progresso… ou apagando o jogo. Isso não faz você perder o jogo completo que comprou: a Apple registra a compra na sua Conta Apple.'],
+      ['Compra dentro do app.', 'O jogo completo é liberado com uma única compra na App Store. O pagamento é processado pela Apple de acordo com a política de privacidade dela. O desenvolvedor não vê seus dados de pagamento nem sua identidade. O jogo só fica sabendo pela Apple que a compra é válida.'],
+      ['Relatórios de falhas.', 'Se nos Ajustes do iPhone ou iPad estiver ativado o compartilhamento de análises com desenvolvedores de apps, a Apple pode repassar ao desenvolvedor relatórios anônimos de falhas. Esse ajuste é controlado pela Apple e você pode desativá-lo quando quiser.'],
+      ['Crianças.', 'O jogo tem uma atmosfera sombria com vampiros, mas sem sangue. Não tem anúncios. A classificação etária estará na App Store após o lançamento. As compras seguem os controles parentais (Pedir para Comprar, Tempo de Uso).'],
+      ['Alterações.', 'Se esta política mudar, você encontrará a versão atual nesta página.']
+    ]
+  },
+  fr: {
+    name: 'Wickstorm : Whitechapel 1888',
+    sup: ['Une question, un bug à signaler ou besoin d’aide ? Écrivez à {mail}.'],
+    askP: 'Pour que je puisse vous aider rapidement, merci d’indiquer :',
+    ask: [
+      'votre appareil (iPhone ou iPad) et la version d’iOS / iPadOS',
+      'la version du jeu (sur sa page dans l’App Store)',
+      'la nuit et la rue où le problème est survenu, et ce qui s’est passé'
+    ],
+    faq: [
+      ['Quand le jeu sortira-t-il ?', 'Le jeu est en préparation. Dès qu’il sera sur l’App Store, vous trouverez le lien de téléchargement ici et sur la page du jeu.'],
+      ['Combien coûte le jeu ?', 'Le téléchargement et les premières nuits sont gratuits. Un seul achat débloque tout le jeu. Il n’y a ni publicité ni abonnement.'],
+      ['Sur quels appareils le jeu fonctionne-t-il ?', 'Sur iPhone et iPad avec iOS ou iPadOS 27 ou version ultérieure, en portrait et en paysage. Le jeu fonctionne aussi sans connexion internet.'],
+      ['Faut-il finir une nuit d’une seule traite ?', 'Non. La nuit en cours est sauvegardée automatiquement et vous reprenez la fois suivante là où vous vous étiez arrêté.'],
+      ['Ma progression est-elle transférée sur un autre appareil ?', 'Non. La progression est enregistrée uniquement sur l’appareil où vous jouez. Si vous supprimez le jeu, elle est supprimée aussi.'],
+      ['L’appareil chauffe ou la batterie se vide vite.', 'Dans le menu du jeu, ouvrez Réglages et activez le Mode économie. Il s’active tout seul quand l’appareil est en mode économie d’énergie.'],
+      ['Comment recommencer depuis le début ?', 'Dans le menu du jeu, ouvrez Réglages → Effacer la progression… Vous perdrez les rues libérées, les étoiles, les pence, l’équipement, les trophées et les pages du Journal, sans retour possible.'],
+      ['Comment changer la langue du jeu ?', 'Dans le menu du jeu, ouvrez Réglages → Langue. Neuf langues sont proposées.'],
+      ['Je souhaite être remboursé.', 'Les remboursements sont gérés par Apple sur reportaproblem.apple.com.']
+    ],
+    plat: 'Wickstorm arrive sur iPhone et iPad (iOS et iPadOS 27 ou version ultérieure). Les premières nuits sont gratuites et un achat intégré unique débloque tout le jeu. Le jeu ne contient ni publicité, ni abonnement, ni collecte de données. Données cartographiques : © les contributeurs d’OpenStreetMap.',
+    privDate: 'En vigueur à compter du 26 décembre 2026',
+    priv: [
+      ['Aucune donnée personnelle.', 'Le développeur du jeu ne collecte aucune donnée personnelle, n’en stocke aucune sur ses propres serveurs et n’en partage aucune. Le jeu n’a ni compte ni connexion propres, ni publicité, ni outil d’analyse, ni suivi. En dehors des services Apple décrits ci-dessous, il n’utilise aucun service tiers.'],
+      ['Stockage sur l’appareil.', 'La progression et les réglages du jeu sont enregistrés uniquement sur votre appareil et le jeu ne les envoie nulle part. Vous pouvez les supprimer dans les Réglages du jeu → Effacer la progression… ou en supprimant le jeu. Vous ne perdez pas pour autant le jeu complet acheté : Apple conserve l’achat sur votre compte Apple.'],
+      ['Achat intégré.', 'Le jeu complet se débloque par un achat unique sur l’App Store. Le paiement est traité par Apple selon sa propre politique de confidentialité. Le développeur ne voit ni vos données de paiement ni votre identité. Apple indique seulement au jeu que l’achat est valide.'],
+      ['Rapports de plantage.', 'Si vous avez activé le partage des données d’analyse avec les développeurs d’apps dans les Réglages de votre iPhone ou iPad, Apple peut transmettre au développeur des rapports de plantage anonymes. Ce réglage est géré par Apple et vous pouvez le désactiver à tout moment.'],
+      ['Enfants.', 'Le jeu a une ambiance sombre avec des vampires, mais sans effusion de sang. Il ne contient pas de publicité. La classification par âge figurera sur l’App Store après la sortie. Les achats sont soumis au contrôle parental (Demander à acheter, Temps d’écran).'],
+      ['Modifications.', 'Si cette politique change, vous trouverez la version à jour sur cette page.']
+    ]
+  }
 }
 };
 
-/* Vykreslení stránky podpory jedné hry (podpora-rezi.html, podpora-zyraball.html, podpora-sudoku-zalud.html, podpora-acorn-brain-games.html) */
+/* Vykreslení stránky podpory jedné hry (podpora-rezi.html, podpora-zyraball.html, podpora-sudoku-zalud.html, podpora-acorn-brain-games.html, podpora-wickstorm.html) */
 (function(){
   const MAIL = 'faltynekgames@icloud.com';
   const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');

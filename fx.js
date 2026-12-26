@@ -32,6 +32,7 @@ document.addEventListener('fg-lang', e => {
     if (md.dataset.mdZyra && window.ZYRA) d = (ZYRA[l] || ZYRA.cs).desc;
     if (md.dataset.mdSudoku && window.SUDOKU) d = (SUDOKU[l] || SUDOKU.cs).desc;
     if (md.dataset.mdAcorn && window.ACORN) d = (ACORN[l] || ACORN.cs).desc;
+    if (md.dataset.mdWick && window.WICK) d = (WICK[l] || WICK.cs).desc;
     if (md.dataset.mdGame && window.PODPORA) {
       const g = PODPORA[md.dataset.mdGame], n = g && (g[l] || g.cs).name;
       if (n) d = FG.t('md_sup_game').replace('{g}', n);
@@ -50,7 +51,7 @@ const schema = l => {
   const site = 'https://faltynekgames.cz/', u = p => site + (FG.url ? FG.url(l, p || 'index.html').replace(/^\.\/$/, '') : p);
   d['@graph'] = d['@graph'].filter(n => n['@type'] !== 'BreadcrumbList');
   d['@graph'].forEach(n => {
-    const k = (n['@id'] || '').split('#')[1]; if (K[k]) n.description = FG.t(K[k]); if (k === 'rezi') n.name = FG.t('rezi_n'); if (k === 'zyraball') n.name = FG.t('zyra_n'); if (k === 'sudoku') n.name = FG.t('sudoku_n'); if (k === 'acorn') n.name = FG.t('acorn_n');
+    const k = (n['@id'] || '').split('#')[1]; if (K[k]) n.description = FG.t(K[k]); if (k === 'rezi') n.name = FG.t('rezi_n'); if (k === 'zyraball') n.name = FG.t('zyra_n'); if (k === 'sudoku') n.name = FG.t('sudoku_n'); if (k === 'acorn') n.name = FG.t('acorn_n'); if (k === 'wickstorm') n.name = FG.t('wick_n');
     /* odkaz na stránku hry v jazyce této stránky (identifikátory @id zůstávají stejné) */
     if (k && k !== 'org' && typeof n.url === 'string' && n.url.indexOf(site) === 0) { const m = n.url.slice(site.length).replace(/^[a-z]{2}(-br)?\//, ''); if (m === '' || /^[\w-]+\.html$/.test(m)) n.url = u(m || 'index.html'); }
   });
@@ -60,6 +61,7 @@ const schema = l => {
   if (page === 'podpora-zyraball.html' || page === 'zyraball.html') C.push([FG.t('zyra_n'), page]);
   if (page === 'podpora-sudoku-zalud.html' || page === 'sudoku-zalud.html') C.push([FG.t('sudoku_n'), page]);
   if (page === 'podpora-acorn-brain-games.html' || page === 'acorn-brain-games.html') C.push([FG.t('acorn_n'), page]);
+  if (page === 'podpora-wickstorm.html' || page === 'wickstorm.html') C.push([FG.t('wick_n'), page]);
   if (C.length > 1) d['@graph'].push({ '@type': 'BreadcrumbList', itemListElement: C.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c[0], item: u(c[1]) })) });
   el.textContent = JSON.stringify(d);
 };

@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/sk/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/de/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/it/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/pl/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/en/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/pt-br/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/fr/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -721,6 +721,150 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-sudoku-zalud.html"/>
   </url>
   <url>
+    <loc>https://faltynekgames.cz/podpora-wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/sk/podpora-wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/de/podpora-wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/it/podpora-wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/es/podpora-wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/pl/podpora-wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/en/podpora-wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/pt-br/podpora-wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/fr/podpora-wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-wickstorm.html"/>
+  </url>
+  <url>
     <loc>https://faltynekgames.cz/podpora-zyraball.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -882,7 +1026,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/sk/podpora.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -898,7 +1042,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/de/podpora.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -914,7 +1058,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/it/podpora.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -930,7 +1074,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/es/podpora.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -946,7 +1090,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/pl/podpora.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -962,7 +1106,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/en/podpora.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -978,7 +1122,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/pt-br/podpora.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -994,7 +1138,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/fr/podpora.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -1295,6 +1439,150 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/sudoku-zalud.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/sudoku-zalud.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/sudoku-zalud.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/sk/wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/de/wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/it/wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/es/wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/pl/wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/en/wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/pt-br/wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/wickstorm.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/fr/wickstorm.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/wickstorm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/wickstorm.html"/>
   </url>
   <url>
     <loc>https://faltynekgames.cz/zyraball.html</loc>
