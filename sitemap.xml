@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://faltynekgames.cz/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/sk/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/de/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/it/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/es/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/pl/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/en/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/pt-br/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/fr/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/"/>
@@ -289,6 +289,150 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-brain-games.html"/>
   </url>
   <url>
+    <loc>https://faltynekgames.cz/acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/sk/acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/de/acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/it/acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/es/acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/pl/acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/en/acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/pt-br/acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/fr/acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/acorn-ludo.html"/>
+  </url>
+  <url>
     <loc>https://faltynekgames.cz/podpora-acorn-brain-games.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -431,6 +575,150 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-brain-games.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-brain-games.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-brain-games.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/podpora-acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/sk/podpora-acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/de/podpora-acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/it/podpora-acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/es/podpora-acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/pl/podpora-acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/en/podpora-acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+  </url>
+  <url>
+    <loc>https://faltynekgames.cz/fr/podpora-acorn-ludo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://faltynekgames.cz/sk/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://faltynekgames.cz/de/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://faltynekgames.cz/it/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://faltynekgames.cz/es/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://faltynekgames.cz/pl/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faltynekgames.cz/en/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://faltynekgames.cz/pt-br/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://faltynekgames.cz/fr/podpora-acorn-ludo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faltynekgames.cz/podpora-acorn-ludo.html"/>
   </url>
   <url>
     <loc>https://faltynekgames.cz/podpora-rezi.html</loc>
@@ -1026,7 +1314,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/sk/podpora.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -1042,7 +1330,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/de/podpora.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -1058,7 +1346,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/it/podpora.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -1074,7 +1362,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/es/podpora.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -1090,7 +1378,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/pl/podpora.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -1106,7 +1394,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/en/podpora.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -1122,7 +1410,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/pt-br/podpora.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
@@ -1138,7 +1426,7 @@
   </url>
   <url>
     <loc>https://faltynekgames.cz/fr/podpora.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://faltynekgames.cz/podpora.html"/>
