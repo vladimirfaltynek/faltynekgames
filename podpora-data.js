@@ -1118,6 +1118,280 @@ ludo: {
   }
 },
 
+mahjong: {
+  color: '#a5342a', icon: 'img/mahjong-icon.webp', page: 'acorn-mahjong.html',
+  cs: {
+    name: 'Acorn: Mahjong',
+    sup: ['Pokud máte otázku, našli jste chybu nebo máte nápad na vylepšení, napište nám na {mail}. Odpovídáme obvykle do několika dnů.'],
+    askP: 'Do zprávy prosím uveďte:',
+    ask: ['model zařízení (např. iPhone 17)', 'verzi iOS nebo iPadOS', 'stručný popis problému'],
+    note: 'Snímek obrazovky hodně pomůže.',
+    faq: [
+      ['Kdy hra vyjde?', 'Hru teď připravujeme. Jakmile bude v App Storu, najdete na této stránce i na stránce hry odkaz ke stažení.'],
+      ['Je hra zdarma?', 'Stažení a prvních 10 kol jsou zdarma. Dalších 40 kol odemkne jednorázová platba v aplikaci. Reklamy ani předplatné ve hře nejsou.'],
+      ['Potřebuji účet nebo připojení k internetu?', 'Ne. Účet nepotřebujete a hraje se bez internetu. Připojení je potřeba jen při nákupu.'],
+      ['Které dlaždice můžu odebrat?', 'Dvojici volných dlaždic. Volná je ta, na které nic neleží a která má volný levý nebo pravý bok. Bílé se párují podle obrázku, zelené a oranžové podle barvy pozadí.'],
+      ['Nemám žádný tah. Co teď?', 'Zamíchejte zbylé dlaždice, nebo vraťte poslední tah. Zamíchat jde jen tehdy, když na desce nezbývá žádná dvojice.'],
+      ['Jak získám tři hvězdy?', 'Dohrajte kolo v časovém limitu a nápovědu nebo zamíchání použijte nejvýš jednou. Limity uvidíte po klepnutí na kolo v mapě.'],
+      ['Jak se odemykají kola?', 'Další kolo se otevře, když dohrajete předchozí. Kola 11–50 navíc odemyká jednorázová platba.'],
+      ['Ukládá se rozehraná hra?', 'Ano, po každém tahu a pro každé kolo zvlášť. Můžete kdykoli odejít a pokračovat později.'],
+      ['Jak změním jazyk hry?', 'V menu hry otevřete Nastavení → Jazyk. Na výběr je devět jazyků.'],
+      ['Pro jaká zařízení je hra?', 'Pro iPhone a iPad s iOS nebo iPadOS 27 a novějším. Hraje se na šířku.'],
+      ['Chci vrátit peníze.', 'Vrácení peněz vyřizuje Apple na reportaproblem.apple.com.']
+    ],
+    plat: 'Acorn: Mahjong připravujeme pro iPhone a iPad (iOS a iPadOS 27 nebo novější). Prvních 10 kol je zdarma, dalších 40 odemkne jednorázová platba v aplikaci. Hra nemá reklamy, předplatné, účty ani sběr dat.',
+    privDate: 'Platné od 30. prosince 2026',
+    priv: [
+      ['Žádné osobní údaje.', 'Vývojář hry neshromažďuje žádné osobní údaje, neukládá je na své servery a s nikým je nesdílí. Hra nemá vlastní účty ani přihlášení, reklamy, analytiku ani sledování. Kromě níže popsaných služeb Apple nepoužívá žádné služby třetích stran.'],
+      ['Uložení v zařízení.', 'Rozehrané hry, výsledky a nastavení se ukládají jen ve vašem zařízení a hra je nikam neodesílá. Když hru smažete, smažou se s ní. O zakoupená kola tím nepřijdete, nákup eviduje Apple u vašeho účtu Apple.'],
+      ['Nákup v aplikaci.', 'Kola 11–50 odemyká jednorázový nákup v App Storu. Platbu zpracovává Apple podle svých zásad ochrany soukromí. Vývojář nevidí vaše platební údaje ani vaši identitu. Hra se od Applu dozví jen to, že je nákup platný.'],
+      ['Hlášení o pádech.', 'Pokud máte v Nastavení iPhonu nebo iPadu zapnuté sdílení analytiky s vývojáři aplikací, může Apple vývojáři předat anonymní hlášení o pádech. Toto nastavení řídí Apple a můžete ho kdykoli vypnout.'],
+      ['Děti.', 'Hra je vhodná pro děti. Nemá reklamy. Nákup řídí rodičovská nastavení (Žádost o koupi, Čas u obrazovky). Jediný odkaz ve hře vede na náš web faltynekgames.cz.'],
+      ['Změny.', 'Pokud se tyto zásady změní, aktuální znění najdete na této stránce.']
+    ]
+  },
+  sk: {
+    name: 'Acorn: Mahjong',
+    sup: ['Ak máte otázku, našli ste chybu alebo máte nápad na vylepšenie, napíšte nám na {mail}. Odpovedáme zvyčajne do niekoľkých dní.'],
+    askP: 'Do správy, prosím, uveďte:',
+    ask: ['model zariadenia (napr. iPhone 17)', 'verziu iOS alebo iPadOS', 'stručný opis problému'],
+    note: 'Snímka obrazovky veľmi pomôže.',
+    faq: [
+      ['Kedy hra vyjde?', 'Hru práve pripravujeme. Keď bude v App Store, nájdete na tejto stránke aj na stránke hry odkaz na stiahnutie.'],
+      ['Je hra zadarmo?', 'Stiahnutie a prvých 10 kôl sú zadarmo. Ďalších 40 kôl odomkne jednorazová platba v aplikácii. Reklamy ani predplatné v hre nie sú.'],
+      ['Potrebujem účet alebo pripojenie na internet?', 'Nie. Účet nepotrebujete a hrá sa bez internetu. Pripojenie je potrebné len pri nákupe.'],
+      ['Ktoré dlaždice môžem odobrať?', 'Dvojicu voľných dlaždíc. Voľná je tá, na ktorej nič neleží a ktorá má voľný ľavý alebo pravý bok. Biele sa párujú podľa obrázka, zelené a oranžové podľa farby pozadia.'],
+      ['Nemám žiadny ťah. Čo teraz?', 'Zamiešajte zvyšné dlaždice alebo vráťte posledný ťah. Zamiešať sa dá len vtedy, keď na doske nezostáva žiadna dvojica.'],
+      ['Ako získam tri hviezdy?', 'Dohrajte kolo v časovom limite a nápovedu alebo zamiešanie použite najviac raz. Limity uvidíte po ťuknutí na kolo na mape.'],
+      ['Ako sa odomykajú kolá?', 'Ďalšie kolo sa otvorí, keď dohráte predchádzajúce. Kolá 11 – 50 navyše odomyká jednorazová platba.'],
+      ['Ukladá sa rozohraná hra?', 'Áno, po každom ťahu a pre každé kolo zvlášť. Môžete kedykoľvek odísť a pokračovať neskôr.'],
+      ['Ako zmením jazyk hry?', 'V menu hry otvorte Nastavenia → Jazyk. Na výber je deväť jazykov.'],
+      ['Pre aké zariadenia je hra?', 'Pre iPhone a iPad s iOS alebo iPadOS 27 a novším. Hrá sa na šírku.'],
+      ['Chcem vrátiť peniaze.', 'Vrátenie peňazí vybavuje Apple na reportaproblem.apple.com.']
+    ],
+    plat: 'Acorn: Mahjong pripravujeme pre iPhone a iPad (iOS a iPadOS 27 alebo novší). Prvých 10 kôl je zadarmo, ďalších 40 odomkne jednorazová platba v aplikácii. Hra nemá reklamy, predplatné, účty ani zber údajov.',
+    privDate: 'Platné od 30. decembra 2026',
+    priv: [
+      ['Žiadne osobné údaje.', 'Vývojár hry nezhromažďuje žiadne osobné údaje, neukladá ich na svoje servery a s nikým ich nezdieľa. Hra nemá vlastné účty ani prihlásenie, reklamy, analytiku ani sledovanie. Okrem nižšie opísaných služieb Apple nepoužíva žiadne služby tretích strán.'],
+      ['Uloženie v zariadení.', 'Rozohrané hry, výsledky a nastavenia sa ukladajú len vo vašom zariadení a hra ich nikam neodosiela. Keď hru zmažete, zmažú sa s ňou. O zakúpené kolá tým neprídete, nákup eviduje Apple vo vašom účte Apple.'],
+      ['Nákup v aplikácii.', 'Kolá 11 – 50 odomyká jednorazový nákup v App Store. Platbu spracúva Apple podľa svojich zásad ochrany súkromia. Vývojár nevidí vaše platobné údaje ani vašu identitu. Hra sa od Applu dozvie len to, že je nákup platný.'],
+      ['Hlásenia o pádoch.', 'Ak máte v Nastaveniach iPhonu alebo iPadu zapnuté zdieľanie analytiky s vývojármi aplikácií, Apple môže vývojárovi odovzdať anonymné hlásenia o pádoch. Toto nastavenie riadi Apple a môžete ho kedykoľvek vypnúť.'],
+      ['Deti.', 'Hra je vhodná pre deti. Nemá reklamy. Nákup riadia rodičovské nastavenia (Žiadosť o kúpu, Čas pred obrazovkou). Jediný odkaz v hre vedie na náš web faltynekgames.cz.'],
+      ['Zmeny.', 'Ak sa tieto zásady zmenia, aktuálne znenie nájdete na tejto stránke.']
+    ]
+  },
+  de: {
+    name: 'Acorn: Mahjong',
+    sup: ['Wenn du eine Frage hast, einen Fehler gefunden hast oder eine Idee zur Verbesserung, schreib uns an {mail}. Wir antworten meist innerhalb weniger Tage.'],
+    askP: 'Bitte gib in deiner Nachricht an:',
+    ask: ['das Gerätemodell (z. B. iPhone 17)', 'die iOS- oder iPadOS-Version', 'eine kurze Beschreibung des Problems'],
+    note: 'Ein Screenshot hilft sehr.',
+    faq: [
+      ['Wann erscheint das Spiel?', 'Das Spiel ist gerade in Entwicklung. Sobald es im App Store ist, findest du hier und auf der Seite des Spiels den Download-Link.'],
+      ['Ist das Spiel kostenlos?', 'Der Download und die ersten 10 Runden sind kostenlos. 40 weitere Runden schaltet eine einmalige Zahlung in der App frei. Werbung oder ein Abo gibt es nicht.'],
+      ['Brauche ich ein Konto oder eine Internetverbindung?', 'Nein. Du brauchst kein Konto und spielst ohne Internet. Eine Verbindung ist nur für den Kauf nötig.'],
+      ['Welche Steine kann ich entfernen?', 'Ein Paar freier Steine. Frei ist ein Stein, auf dem nichts liegt und dessen linke oder rechte Seite offen ist. Weiße Steine passen nach dem Bild zusammen, grüne und orange nach der Hintergrundfarbe.'],
+      ['Ich habe keinen Zug mehr. Was nun?', 'Mische die übrigen Steine oder nimm den letzten Zug zurück. Mischen geht nur, wenn kein Paar mehr auf dem Brett ist.'],
+      ['Wie bekomme ich drei Sterne?', 'Schließe die Runde innerhalb des Zeitlimits ab und nutze höchstens einmal einen Tipp oder das Mischen. Die Limits siehst du, wenn du auf der Karte auf eine Runde tippst.'],
+      ['Wie werden Runden freigeschaltet?', 'Die nächste Runde öffnet sich, wenn du die vorherige geschafft hast. Für die Runden 11–50 ist außerdem eine einmalige Zahlung nötig.'],
+      ['Wird ein laufendes Spiel gespeichert?', 'Ja, nach jedem Zug und für jede Runde einzeln. Du kannst jederzeit aufhören und später weiterspielen.'],
+      ['Wie ändere ich die Sprache?', 'Öffne im Menü des Spiels Einstellungen → Sprache. Zur Auswahl stehen neun Sprachen.'],
+      ['Für welche Geräte ist das Spiel?', 'Für iPhone und iPad mit iOS oder iPadOS 27 oder neuer. Gespielt wird im Querformat.'],
+      ['Ich möchte mein Geld zurück.', 'Rückerstattungen wickelt Apple über reportaproblem.apple.com ab.']
+    ],
+    plat: 'Acorn: Mahjong entsteht für iPhone und iPad (iOS und iPadOS 27 oder neuer). Die ersten 10 Runden sind kostenlos, 40 weitere schaltet eine einmalige Zahlung in der App frei. Das Spiel hat keine Werbung, keine Abos, keine Konten und sammelt keine Daten.',
+    privDate: 'Gültig ab 30. Dezember 2026',
+    priv: [
+      ['Keine personenbezogenen Daten.', 'Der Entwickler des Spiels erhebt keine personenbezogenen Daten, speichert sie nicht auf eigenen Servern und gibt sie an niemanden weiter. Das Spiel hat keine eigenen Konten oder Anmeldungen, keine Werbung, keine Analyse und kein Tracking. Außer den unten beschriebenen Diensten von Apple nutzt es keine Dienste Dritter.'],
+      ['Speicherung auf dem Gerät.', 'Laufende Partien, Ergebnisse und Einstellungen werden nur auf deinem Gerät gespeichert, das Spiel sendet sie nirgendwohin. Wenn du das Spiel löschst, werden sie mit gelöscht. Gekaufte Runden verlierst du dadurch nicht; Apple speichert den Kauf in deinem Apple Account.'],
+      ['In-App-Kauf.', 'Die Runden 11–50 werden mit einem einmaligen Kauf im App Store freigeschaltet. Die Zahlung wickelt Apple gemäß seiner Datenschutzrichtlinie ab. Der Entwickler sieht weder deine Zahlungsdaten noch deine Identität. Das Spiel erfährt von Apple nur, dass der Kauf gültig ist.'],
+      ['Absturzberichte.', 'Hast du in den Einstellungen deines iPhone oder iPad das Teilen von Analysedaten mit App-Entwicklern aktiviert, kann Apple dem Entwickler anonyme Absturzberichte übermitteln. Diese Einstellung verwaltet Apple, und du kannst sie jederzeit deaktivieren.'],
+      ['Kinder.', 'Das Spiel ist für Kinder geeignet. Es enthält keine Werbung. Käufe unterliegen den Kindersicherungen (Kaufanfrage, Bildschirmzeit). Der einzige Link im Spiel führt zu unserer Website faltynekgames.cz.'],
+      ['Änderungen.', 'Falls sich diese Datenschutzerklärung ändert, findest du die aktuelle Fassung auf dieser Seite.']
+    ]
+  },
+  it: {
+    name: 'Acorn: Mahjong',
+    sup: ['Se hai una domanda, hai trovato un errore o hai un’idea per migliorare il gioco, scrivici a {mail}. Di solito rispondiamo entro pochi giorni.'],
+    askP: 'Nel messaggio indica per favore:',
+    ask: ['il modello del dispositivo (ad es. iPhone 17)', 'la versione di iOS o iPadOS', 'una breve descrizione del problema'],
+    note: 'Uno screenshot aiuta moltissimo.',
+    faq: [
+      ['Quando esce il gioco?', 'Il gioco è in lavorazione. Appena sarà sull’App Store troverai il link per scaricarlo qui e sulla pagina del gioco.'],
+      ['Il gioco è gratis?', 'Il download e i primi 10 round sono gratis. Altri 40 round si sbloccano con un solo pagamento nell’app. Non ci sono pubblicità né abbonamenti.'],
+      ['Mi servono un account o una connessione a internet?', 'No. Non serve un account e si gioca senza internet. La connessione serve solo per l’acquisto.'],
+      ['Quali tessere posso togliere?', 'Una coppia di tessere libere. Una tessera è libera se non ha niente sopra e se il suo lato sinistro o destro è aperto. Le bianche si abbinano per immagine, le verdi e le arancioni per colore di sfondo.'],
+      ['Non ho più mosse. Che cosa faccio?', 'Mescola le tessere rimaste o annulla l’ultima mossa. Si può mescolare solo quando sul tavolo non resta nessuna coppia.'],
+      ['Come ottengo tre stelle?', 'Completa il round entro il tempo limite e usa l’aiuto o la mescolata al massimo una volta. Vedi i limiti toccando un round sulla mappa.'],
+      ['Come si sbloccano i round?', 'Il round successivo si apre quando completi il precedente. Per i round 11–50 serve anche un pagamento, una volta sola.'],
+      ['La partita in corso viene salvata?', 'Sì, dopo ogni mossa e per ogni round separatamente. Puoi uscire in qualsiasi momento e riprendere più tardi.'],
+      ['Come cambio la lingua del gioco?', 'Nel menu del gioco apri Impostazioni → Lingua. Puoi scegliere fra nove lingue.'],
+      ['Per quali dispositivi è il gioco?', 'Per iPhone e iPad con iOS o iPadOS 27 o successivi. Si gioca in orizzontale.'],
+      ['Voglio un rimborso.', 'I rimborsi sono gestiti da Apple su reportaproblem.apple.com.']
+    ],
+    plat: 'Acorn: Mahjong è in arrivo su iPhone e iPad (iOS e iPadOS 27 o successivi). I primi 10 round sono gratis, altri 40 si sbloccano con un solo pagamento nell’app. Il gioco non ha pubblicità, abbonamenti, account né raccolta di dati.',
+    privDate: 'In vigore dal 30 dicembre 2026',
+    priv: [
+      ['Nessun dato personale.', 'Lo sviluppatore del gioco non raccoglie alcun dato personale, non lo salva sui propri server e non lo condivide con nessuno. Il gioco non ha account o accessi propri, pubblicità, strumenti di analisi né tracciamento. Oltre ai servizi Apple descritti di seguito, non utilizza servizi di terze parti.'],
+      ['Salvataggio sul dispositivo.', 'Le partite in corso, i risultati e le impostazioni vengono salvati solo sul tuo dispositivo e il gioco non li invia da nessuna parte. Se elimini il gioco, si cancellano anche loro. I round acquistati non si perdono: l’acquisto è registrato da Apple sul tuo Account Apple.'],
+      ['Acquisto in-app.', 'I round 11–50 si sbloccano con un unico acquisto sull’App Store. Il pagamento è gestito da Apple secondo la propria informativa sulla privacy. Lo sviluppatore non vede i tuoi dati di pagamento né la tua identità. Il gioco riceve da Apple solo l’informazione che l’acquisto è valido.'],
+      ['Segnalazioni degli arresti anomali.', 'Se nelle Impostazioni di iPhone o iPad hai attivato la condivisione delle analisi con gli sviluppatori di app, Apple può inoltrare allo sviluppatore segnalazioni anonime degli arresti anomali. Questa impostazione è gestita da Apple e puoi disattivarla in qualsiasi momento.'],
+      ['Bambini.', 'Il gioco è adatto ai bambini. Non contiene pubblicità. Gli acquisti sono regolati dalle impostazioni per i genitori (Chiedi di acquistare, Tempo di utilizzo). L’unico link nel gioco porta al nostro sito faltynekgames.cz.'],
+      ['Modifiche.', 'Se questa informativa cambia, troverai la versione aggiornata in questa pagina.']
+    ]
+  },
+  es: {
+    name: 'Acorn: Mahjong',
+    sup: ['Si tienes una pregunta, has encontrado un error o tienes una idea para mejorarlo, escríbenos a {mail}. Solemos responder en pocos días.'],
+    askP: 'En tu mensaje, indica por favor:',
+    ask: ['el modelo del dispositivo (p. ej., iPhone 17)', 'la versión de iOS o iPadOS', 'una breve descripción del problema'],
+    note: 'Una captura de pantalla ayuda mucho.',
+    faq: [
+      ['¿Cuándo sale el juego?', 'El juego está en preparación. En cuanto llegue a la App Store, encontrarás el enlace de descarga aquí y en la página del juego.'],
+      ['¿El juego es gratis?', 'La descarga y las primeras 10 rondas son gratis. Otras 40 rondas se desbloquean con un único pago dentro de la app. No hay anuncios ni suscripciones.'],
+      ['¿Necesito una cuenta o conexión a internet?', 'No. No necesitas cuenta y se juega sin internet. La conexión solo hace falta para la compra.'],
+      ['¿Qué fichas puedo retirar?', 'Una pareja de fichas libres. Una ficha está libre si no tiene nada encima y su lado izquierdo o derecho está despejado. Las blancas se emparejan por la imagen; las verdes y las naranjas, por el color de fondo.'],
+      ['No me quedan jugadas. ¿Qué hago?', 'Mezcla las fichas restantes o deshaz la última jugada. Solo se puede mezclar cuando no queda ninguna pareja en el tablero.'],
+      ['¿Cómo consigo tres estrellas?', 'Termina la ronda dentro del tiempo límite y usa la pista o la mezcla una vez como máximo. Verás los límites al tocar una ronda en el mapa.'],
+      ['¿Cómo se desbloquean las rondas?', 'La siguiente ronda se abre al terminar la anterior. Las rondas 11-50 requieren además un único pago.'],
+      ['¿Se guarda la partida en curso?', 'Sí, después de cada jugada y por separado en cada ronda. Puedes salir cuando quieras y continuar más tarde.'],
+      ['¿Cómo cambio el idioma del juego?', 'En el menú del juego, abre Ajustes → Idioma. Puedes elegir entre nueve idiomas.'],
+      ['¿Para qué dispositivos es el juego?', 'Para iPhone y iPad con iOS o iPadOS 27 o posterior. Se juega en horizontal.'],
+      ['Quiero que me devuelvan el dinero.', 'Los reembolsos los gestiona Apple en reportaproblem.apple.com.']
+    ],
+    plat: 'Acorn: Mahjong llegará a iPhone y iPad (iOS y iPadOS 27 o posterior). Las primeras 10 rondas son gratis y otras 40 se desbloquean con un único pago dentro de la app. El juego no tiene anuncios, suscripciones, cuentas ni recopilación de datos.',
+    privDate: 'Vigente desde el 30 de diciembre de 2026',
+    priv: [
+      ['Ningún dato personal.', 'El desarrollador del juego no recopila ningún dato personal, no lo guarda en sus servidores y no lo comparte con nadie. El juego no tiene cuentas ni inicios de sesión propios, anuncios, analíticas ni seguimiento. Aparte de los servicios de Apple descritos a continuación, no utiliza servicios de terceros.'],
+      ['Almacenamiento en el dispositivo.', 'Las partidas en curso, los resultados y los ajustes se guardan solo en tu dispositivo y el juego no los envía a ningún sitio. Si borras el juego, también se borran. No pierdes las rondas compradas: Apple registra la compra en tu cuenta de Apple.'],
+      ['Compra dentro de la app.', 'Las rondas 11-50 se desbloquean con una única compra en la App Store. Apple procesa el pago conforme a su política de privacidad. El desarrollador no ve tus datos de pago ni tu identidad. El juego solo sabe por Apple que la compra es válida.'],
+      ['Informes de cierres inesperados.', 'Si en los Ajustes del iPhone o iPad tienes activada la opción de compartir análisis con los desarrolladores de apps, Apple puede facilitar al desarrollador informes anónimos de cierres inesperados. Este ajuste lo controla Apple y puedes desactivarlo cuando quieras.'],
+      ['Niños.', 'El juego es apto para niños. No tiene anuncios. Las compras se rigen por los controles parentales (Pedir la compra, Tiempo de uso). El único enlace del juego lleva a nuestra web faltynekgames.cz.'],
+      ['Cambios.', 'Si esta política cambia, encontrarás la versión actual en esta página.']
+    ]
+  },
+  pl: {
+    name: 'Acorn: Mahjong',
+    sup: ['Jeśli masz pytanie, znalazłeś błąd albo masz pomysł na ulepszenie, napisz do nas na {mail}. Zwykle odpowiadamy w ciągu kilku dni.'],
+    askP: 'W wiadomości podaj, proszę:',
+    ask: ['model urządzenia (np. iPhone 17)', 'wersję iOS lub iPadOS', 'krótki opis problemu'],
+    note: 'Zrzut ekranu bardzo pomoże.',
+    faq: [
+      ['Kiedy gra się ukaże?', 'Gra jest w przygotowaniu. Gdy tylko pojawi się w App Store, link do pobrania znajdziesz tutaj i na stronie gry.'],
+      ['Czy gra jest darmowa?', 'Pobranie i pierwsze 10 rund są za darmo. Kolejne 40 rund odblokowuje jednorazowa płatność w aplikacji. W grze nie ma reklam ani subskrypcji.'],
+      ['Czy potrzebuję konta lub połączenia z internetem?', 'Nie. Konto nie jest potrzebne, a gra działa bez internetu. Połączenie jest potrzebne tylko przy zakupie.'],
+      ['Które kostki mogę usunąć?', 'Parę wolnych kostek. Wolna jest ta, na której nic nie leży i która ma wolny lewy lub prawy bok. Białe łączy się według obrazka, zielone i pomarańczowe według koloru tła.'],
+      ['Nie mam żadnego ruchu. Co teraz?', 'Przetasuj pozostałe kostki albo cofnij ostatni ruch. Tasować można tylko wtedy, gdy na planszy nie ma już żadnej pary.'],
+      ['Jak zdobyć trzy gwiazdki?', 'Ukończ rundę w limicie czasu i użyj podpowiedzi lub tasowania najwyżej raz. Limity zobaczysz po stuknięciu rundy na mapie.'],
+      ['Jak odblokowuje się rundy?', 'Następna runda otwiera się po ukończeniu poprzedniej. Rundy 11–50 wymagają dodatkowo jednorazowej płatności.'],
+      ['Czy rozpoczęta gra się zapisuje?', 'Tak, po każdym ruchu i osobno dla każdej rundy. Możesz wyjść w dowolnej chwili i wrócić później.'],
+      ['Jak zmienić język gry?', 'W menu gry otwórz Ustawienia → Język. Do wyboru jest dziewięć języków.'],
+      ['Na jakie urządzenia jest gra?', 'Na iPhone’a i iPada z systemem iOS lub iPadOS 27 albo nowszym. Gra się w poziomie.'],
+      ['Chcę zwrotu pieniędzy.', 'Zwrotami zajmuje się Apple na stronie reportaproblem.apple.com.']
+    ],
+    plat: 'Acorn: Mahjong powstaje na iPhone’a i iPada (iOS i iPadOS 27 lub nowszy). Pierwsze 10 rund jest za darmo, kolejne 40 odblokowuje jednorazowa płatność w aplikacji. Gra nie ma reklam, subskrypcji, kont ani zbierania danych.',
+    privDate: 'Obowiązuje od 30 grudnia 2026 r.',
+    priv: [
+      ['Żadnych danych osobowych.', 'Twórca gry nie zbiera żadnych danych osobowych, nie zapisuje ich na swoich serwerach i nikomu ich nie udostępnia. Gra nie ma własnych kont ani logowania, reklam, analityki ani śledzenia. Poza opisanymi niżej usługami Apple nie korzysta z żadnych usług podmiotów trzecich.'],
+      ['Zapis na urządzeniu.', 'Rozpoczęte gry, wyniki i ustawienia zapisują się tylko na Twoim urządzeniu, a gra nigdzie ich nie wysyła. Gdy usuniesz grę, usuną się razem z nią. Kupionych rund nie stracisz – zakup jest zapisany przez Apple na Twoim koncie Apple.'],
+      ['Zakup w aplikacji.', 'Rundy 11–50 odblokowuje jednorazowy zakup w App Store. Płatność obsługuje Apple zgodnie z własną polityką prywatności. Twórca gry nie widzi Twoich danych płatniczych ani Twojej tożsamości. Gra dowiaduje się od Apple tylko tego, że zakup jest ważny.'],
+      ['Raporty o awariach.', 'Jeśli w Ustawieniach iPhone’a lub iPada masz włączone udostępnianie analiz twórcom aplikacji, Apple może przekazać twórcy gry anonimowe raporty o awariach. Tym ustawieniem zarządza Apple i możesz je w każdej chwili wyłączyć.'],
+      ['Dzieci.', 'Gra jest odpowiednia dla dzieci. Nie ma reklam. Zakupy podlegają ustawieniom rodzicielskim (Pytanie o zakup, Czas przed ekranem). Jedyny link w grze prowadzi do naszej strony faltynekgames.cz.'],
+      ['Zmiany.', 'Jeśli ta polityka się zmieni, aktualną wersję znajdziesz na tej stronie.']
+    ]
+  },
+  en: {
+    name: 'Acorn: Mahjong',
+    sup: ['If you have a question, found a bug or have an idea for an improvement, write to us at {mail}. We usually reply within a few days.'],
+    askP: 'Please include in your message:',
+    ask: ['your device model (e.g. iPhone 17)', 'your iOS or iPadOS version', 'a short description of the problem'],
+    note: 'A screenshot helps a lot.',
+    faq: [
+      ['When will the game be released?', 'The game is in development. As soon as it is on the App Store, you will find the download link here and on the game’s page.'],
+      ['Is the game free?', 'The download and the first 10 rounds are free. A one-time in-app payment unlocks 40 more rounds. There are no ads and no subscription.'],
+      ['Do I need an account or an internet connection?', 'No. You don’t need an account, and the game plays offline. You only need a connection to make the purchase.'],
+      ['Which tiles can I remove?', 'A pair of free tiles. A tile is free when nothing lies on it and its left or right side is open. White tiles match by picture, green and orange ones by background color.'],
+      ['I have no moves left. What now?', 'Shuffle the remaining tiles or undo the last move. You can only shuffle when there are no pairs left on the board.'],
+      ['How do I earn three stars?', 'Finish the round within the time limit and use a hint or a shuffle no more than once. Tap a round on the map to see its limits.'],
+      ['How are rounds unlocked?', 'The next round opens when you finish the previous one. Rounds 11–50 also need a one-time payment.'],
+      ['Is a game in progress saved?', 'Yes, after every move and separately for each round. You can leave at any time and continue later.'],
+      ['How do I change the game’s language?', 'In the game’s menu, open Settings → Language. There are nine languages to choose from.'],
+      ['Which devices is the game for?', 'For iPhone and iPad with iOS or iPadOS 27 or later. The game is played in landscape.'],
+      ['I’d like a refund.', 'Refunds are handled by Apple at reportaproblem.apple.com.']
+    ],
+    plat: 'Acorn: Mahjong is coming to iPhone and iPad (iOS and iPadOS 27 or later). The first 10 rounds are free, and a one-time in-app payment unlocks 40 more. The game has no ads, no subscriptions, no accounts and no data collection.',
+    privDate: 'Effective 30 December 2026',
+    priv: [
+      ['No personal data.', 'The game’s developer does not collect any personal data, store it on its own servers or share it with anyone. The game has no accounts or sign-in of its own, no ads, no analytics and no tracking. Apart from the Apple services described below, it uses no third-party services.'],
+      ['Storage on your device.', 'Games in progress, results and settings are saved only on your device, and the game does not send them anywhere. If you delete the game, they are deleted with it. You will not lose the rounds you bought; Apple keeps a record of the purchase on your Apple Account.'],
+      ['In-app purchase.', 'Rounds 11–50 are unlocked with a one-time purchase on the App Store. Payment is processed by Apple under its own privacy policy. The developer cannot see your payment details or your identity. The game only learns from Apple that the purchase is valid.'],
+      ['Crash reports.', 'If you have turned on sharing analytics with app developers in your iPhone or iPad Settings, Apple may pass anonymous crash reports to the developer. This setting is controlled by Apple, and you can turn it off at any time.'],
+      ['Children.', 'The game is suitable for children. It has no ads. Purchases are governed by parental controls (Ask to Buy, Screen Time). The only link in the game leads to our website, faltynekgames.cz.'],
+      ['Changes.', 'If this policy changes, you’ll find the current version on this page.']
+    ]
+  },
+  'pt-BR': {
+    name: 'Acorn: Mahjong',
+    sup: ['Se você tiver alguma dúvida, encontrou um erro ou tem uma ideia de melhoria, escreva para {mail}. Normalmente respondemos em poucos dias.'],
+    askP: 'Na mensagem, informe por favor:',
+    ask: ['o modelo do aparelho (por exemplo, iPhone 17)', 'a versão do iOS ou iPadOS', 'uma breve descrição do problema'],
+    note: 'Uma captura de tela ajuda muito.',
+    faq: [
+      ['Quando o jogo será lançado?', 'O jogo está em desenvolvimento. Assim que chegar à App Store, você encontrará o link para baixar aqui e na página do jogo.'],
+      ['O jogo é grátis?', 'O download e as 10 primeiras rodadas são grátis. Um pagamento único no app libera mais 40 rodadas. Não há anúncios nem assinatura.'],
+      ['Preciso de conta ou de conexão com a internet?', 'Não. Você não precisa de conta, e o jogo funciona sem internet. A conexão só é necessária na hora da compra.'],
+      ['Quais peças posso retirar?', 'Um par de peças livres. Uma peça está livre quando não há nada em cima dela e o lado esquerdo ou direito está aberto. As brancas combinam pela imagem; as verdes e as laranja, pela cor de fundo.'],
+      ['Não tenho mais jogadas. E agora?', 'Embaralhe as peças restantes ou desfaça a última jogada. Só dá para embaralhar quando não há mais nenhum par no tabuleiro.'],
+      ['Como ganho três estrelas?', 'Conclua a rodada dentro do tempo limite e use a dica ou o embaralhar no máximo uma vez. Toque em uma rodada no mapa para ver os limites.'],
+      ['Como as rodadas são desbloqueadas?', 'A próxima rodada se abre quando você conclui a anterior. As rodadas 11–50 também exigem um pagamento único.'],
+      ['A partida em andamento fica salva?', 'Sim, depois de cada jogada e separadamente para cada rodada. Você pode sair quando quiser e continuar mais tarde.'],
+      ['Como mudo o idioma do jogo?', 'No menu do jogo, abra Ajustes → Idioma. Há nove idiomas para escolher.'],
+      ['Para quais aparelhos é o jogo?', 'Para iPhone e iPad com iOS ou iPadOS 27 ou posterior. O jogo é jogado na horizontal.'],
+      ['Quero meu dinheiro de volta.', 'Os reembolsos são feitos pela Apple em reportaproblem.apple.com.']
+    ],
+    plat: 'Acorn: Mahjong está chegando ao iPhone e ao iPad (iOS e iPadOS 27 ou posterior). As 10 primeiras rodadas são grátis, e um pagamento único no app libera mais 40. O jogo não tem anúncios, assinaturas, contas nem coleta de dados.',
+    privDate: 'Válida a partir de 30 de dezembro de 2026',
+    priv: [
+      ['Nenhum dado pessoal.', 'O desenvolvedor do jogo não coleta nenhum dado pessoal, não o armazena em servidores próprios e não o compartilha com ninguém. O jogo não tem contas nem login próprios, anúncios, análises ou rastreamento. Além dos serviços da Apple descritos abaixo, ele não usa nenhum serviço de terceiros.'],
+      ['Armazenamento no aparelho.', 'As partidas em andamento, os resultados e os ajustes ficam salvos só no seu aparelho, e o jogo não os envia para lugar nenhum. Se você apagar o jogo, eles também serão apagados. As rodadas compradas não se perdem: a Apple registra a compra na sua Conta Apple.'],
+      ['Compra dentro do app.', 'As rodadas 11–50 são liberadas com uma única compra na App Store. O pagamento é processado pela Apple de acordo com a política de privacidade dela. O desenvolvedor não vê seus dados de pagamento nem sua identidade. O jogo só fica sabendo pela Apple que a compra é válida.'],
+      ['Relatórios de falhas.', 'Se nos Ajustes do iPhone ou iPad estiver ativado o compartilhamento de análises com desenvolvedores de apps, a Apple pode repassar ao desenvolvedor relatórios anônimos de falhas. Esse ajuste é controlado pela Apple e você pode desativá-lo quando quiser.'],
+      ['Crianças.', 'O jogo é adequado para crianças. Não tem anúncios. As compras seguem os controles parentais (Pedir para Comprar, Tempo de Uso). O único link do jogo leva ao nosso site faltynekgames.cz.'],
+      ['Alterações.', 'Se esta política mudar, você encontrará a versão atual nesta página.']
+    ]
+  },
+  fr: {
+    name: 'Acorn: Mahjong',
+    sup: ['Si vous avez une question, avez trouvé un bug ou avez une idée d’amélioration, écrivez-nous à {mail}. Nous répondons généralement en quelques jours.'],
+    askP: 'Merci d’indiquer dans votre message :',
+    ask: ['le modèle de votre appareil (par ex. iPhone 17)', 'votre version d’iOS ou d’iPadOS', 'une courte description du problème'],
+    note: 'Une capture d’écran aide beaucoup.',
+    faq: [
+      ['Quand le jeu sortira-t-il ?', 'Le jeu est en préparation. Dès qu’il sera sur l’App Store, vous trouverez le lien de téléchargement ici et sur la page du jeu.'],
+      ['Le jeu est-il gratuit ?', 'Le téléchargement et les 10 premières manches sont gratuits. Un paiement unique dans l’app débloque 40 autres manches. Il n’y a ni publicité ni abonnement.'],
+      ['Ai-je besoin d’un compte ou d’une connexion Internet ?', 'Non. Vous n’avez pas besoin de compte et le jeu fonctionne sans Internet. Une connexion n’est nécessaire que pour l’achat.'],
+      ['Quelles tuiles puis-je retirer ?', 'Une paire de tuiles libres. Une tuile est libre si rien n’est posé dessus et si son côté gauche ou droit est dégagé. Les blanches s’associent par image, les vertes et les orange par couleur de fond.'],
+      ['Je n’ai plus aucun coup. Que faire ?', 'Mélangez les tuiles restantes ou annulez le dernier coup. On ne peut mélanger que lorsqu’il ne reste aucune paire sur le plateau.'],
+      ['Comment obtenir trois étoiles ?', 'Terminez la manche dans le temps imparti et utilisez l’indice ou le mélange une fois au maximum. Touchez une manche sur la carte pour voir ses limites.'],
+      ['Comment débloque-t-on les manches ?', 'La manche suivante s’ouvre quand vous terminez la précédente. Les manches 11 à 50 nécessitent en plus un paiement unique.'],
+      ['La partie en cours est-elle enregistrée ?', 'Oui, après chaque coup et séparément pour chaque manche. Vous pouvez quitter à tout moment et reprendre plus tard.'],
+      ['Comment changer la langue du jeu ?', 'Dans le menu du jeu, ouvrez Réglages → Langue. Neuf langues sont proposées.'],
+      ['Sur quels appareils peut-on jouer ?', 'Pour iPhone et iPad avec iOS ou iPadOS 27 ou version ultérieure. Le jeu se joue en paysage.'],
+      ['Je souhaite être remboursé.', 'Les remboursements sont gérés par Apple sur reportaproblem.apple.com.']
+    ],
+    plat: 'Acorn: Mahjong arrive sur iPhone et iPad (iOS et iPadOS 27 ou version ultérieure). Les 10 premières manches sont gratuites, un paiement unique dans l’app en débloque 40 autres. Le jeu ne contient ni publicité, ni abonnement, ni compte, ni collecte de données.',
+    privDate: 'En vigueur à compter du 30 décembre 2026',
+    priv: [
+      ['Aucune donnée personnelle.', 'Le développeur du jeu ne collecte aucune donnée personnelle, n’en stocke aucune sur ses propres serveurs et n’en partage aucune. Le jeu n’a ni compte ni connexion propres, ni publicité, ni outil d’analyse, ni suivi. En dehors des services Apple décrits ci-dessous, il n’utilise aucun service tiers.'],
+      ['Stockage sur l’appareil.', 'Les parties en cours, les résultats et les réglages sont enregistrés uniquement sur votre appareil et le jeu ne les envoie nulle part. Si vous supprimez le jeu, ils sont supprimés aussi. Vous ne perdez pas les manches achetées : Apple conserve l’achat sur votre compte Apple.'],
+      ['Achat intégré.', 'Les manches 11 à 50 se débloquent par un achat unique sur l’App Store. Le paiement est traité par Apple selon sa propre politique de confidentialité. Le développeur ne voit ni vos données de paiement ni votre identité. Apple indique seulement au jeu que l’achat est valide.'],
+      ['Rapports de plantage.', 'Si vous avez activé le partage des données d’analyse avec les développeurs d’apps dans les Réglages de votre iPhone ou iPad, Apple peut transmettre au développeur des rapports de plantage anonymes. Ce réglage est géré par Apple et vous pouvez le désactiver à tout moment.'],
+      ['Enfants.', 'Le jeu convient aux enfants. Il ne contient pas de publicité. Les achats sont soumis au contrôle parental (Demander à acheter, Temps d’écran). Le seul lien du jeu mène à notre site faltynekgames.cz.'],
+      ['Modifications.', 'Si cette politique change, vous trouverez la version à jour sur cette page.']
+    ]
+  }
+},
+
 wickstorm: {
   color: '#151a30', icon: 'img/wick-icon.webp', page: 'wickstorm.html',
   cs: {
