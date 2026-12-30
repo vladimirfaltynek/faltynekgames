@@ -1137,6 +1137,7 @@ mahjong: {
       ['Ukládá se rozehraná hra?', 'Ano, po každém tahu a pro každé kolo zvlášť. Můžete kdykoli odejít a pokračovat později.'],
       ['Jak změním jazyk hry?', 'V menu hry otevřete Nastavení → Jazyk. Na výběr je devět jazyků.'],
       ['Pro jaká zařízení je hra?', 'Pro iPhone a iPad s iOS nebo iPadOS 27 a novějším. Hraje se na šířku.'],
+      ['Kola mám zaplacená, ale na novém zařízení (nebo po přeinstalování) jsou zamčená.', 'V menu hry otevřete Nastavení → Obnovit nákupy. Musíte být přihlášeni ke stejnému účtu Apple, kterým jste kola koupili. Znovu platit nemusíte. Kola se pak otevírají postupně, jak je dohráváte.'],
       ['Chci vrátit peníze.', 'Vrácení peněz vyřizuje Apple na reportaproblem.apple.com.']
     ],
     plat: 'Acorn: Mahjong připravujeme pro iPhone a iPad (iOS a iPadOS 27 nebo novější). Prvních 10 kol je zdarma, dalších 40 odemkne jednorázová platba v aplikaci. Hra nemá reklamy, předplatné, účty ani sběr dat.',
@@ -1167,6 +1168,7 @@ mahjong: {
       ['Ukladá sa rozohraná hra?', 'Áno, po každom ťahu a pre každé kolo zvlášť. Môžete kedykoľvek odísť a pokračovať neskôr.'],
       ['Ako zmením jazyk hry?', 'V menu hry otvorte Nastavenia → Jazyk. Na výber je deväť jazykov.'],
       ['Pre aké zariadenia je hra?', 'Pre iPhone a iPad s iOS alebo iPadOS 27 a novším. Hrá sa na šírku.'],
+      ['Kolá mám zaplatené, ale na novom zariadení (alebo po preinštalovaní) sú zamknuté.', 'V menu hry otvorte Nastavenia → Obnoviť nákupy. Musíte byť prihlásení do rovnakého účtu Apple, ktorým ste kolá kúpili. Znova platiť nemusíte. Kolá sa potom otvárajú postupne, ako ich dohrávate.'],
       ['Chcem vrátiť peniaze.', 'Vrátenie peňazí vybavuje Apple na reportaproblem.apple.com.']
     ],
     plat: 'Acorn: Mahjong pripravujeme pre iPhone a iPad (iOS a iPadOS 27 alebo novší). Prvých 10 kôl je zadarmo, ďalších 40 odomkne jednorazová platba v aplikácii. Hra nemá reklamy, predplatné, účty ani zber údajov.',
@@ -1197,6 +1199,7 @@ mahjong: {
       ['Wird ein laufendes Spiel gespeichert?', 'Ja, nach jedem Zug und für jede Runde einzeln. Du kannst jederzeit aufhören und später weiterspielen.'],
       ['Wie ändere ich die Sprache?', 'Öffne im Menü des Spiels Einstellungen → Sprache. Zur Auswahl stehen neun Sprachen.'],
       ['Für welche Geräte ist das Spiel?', 'Für iPhone und iPad mit iOS oder iPadOS 27 oder neuer. Gespielt wird im Querformat.'],
+      ['Ich habe die Runden gekauft, aber auf einem neuen Gerät (oder nach einer Neuinstallation) sind sie gesperrt.', 'Öffne im Menü des Spiels Einstellungen → Käufe wiederherstellen. Du musst mit demselben Apple Account angemeldet sein, mit dem du die Runden gekauft hast. Noch einmal bezahlen musst du nicht. Danach öffnen sich die Runden wie gewohnt eine nach der anderen, sobald du die vorherige geschafft hast.'],
       ['Ich möchte mein Geld zurück.', 'Rückerstattungen wickelt Apple über reportaproblem.apple.com ab.']
     ],
     plat: 'Acorn: Mahjong entsteht für iPhone und iPad (iOS und iPadOS 27 oder neuer). Die ersten 10 Runden sind kostenlos, 40 weitere schaltet eine einmalige Zahlung in der App frei. Das Spiel hat keine Werbung, keine Abos, keine Konten und sammelt keine Daten.',
@@ -1227,6 +1230,7 @@ mahjong: {
       ['La partita in corso viene salvata?', 'Sì, dopo ogni mossa e per ogni round separatamente. Puoi uscire in qualsiasi momento e riprendere più tardi.'],
       ['Come cambio la lingua del gioco?', 'Nel menu del gioco apri Impostazioni → Lingua. Puoi scegliere fra nove lingue.'],
       ['Per quali dispositivi è il gioco?', 'Per iPhone e iPad con iOS o iPadOS 27 o successivi. Si gioca in orizzontale.'],
+      ['Ho acquistato i round, ma su un nuovo dispositivo (o dopo aver reinstallato il gioco) sono bloccati.', 'Nel menu del gioco apri Impostazioni → Ripristina acquisti. Devi aver effettuato l’accesso con lo stesso Account Apple con cui hai acquistato i round. Non devi pagare di nuovo. Poi i round si aprono uno alla volta, man mano che li completi.'],
       ['Voglio un rimborso.', 'I rimborsi sono gestiti da Apple su reportaproblem.apple.com.']
     ],
     plat: 'Acorn: Mahjong è in arrivo su iPhone e iPad (iOS e iPadOS 27 o successivi). I primi 10 round sono gratis, altri 40 si sbloccano con un solo pagamento nell’app. Il gioco non ha pubblicità, abbonamenti, account né raccolta di dati.',
@@ -1257,6 +1261,7 @@ mahjong: {
       ['¿Se guarda la partida en curso?', 'Sí, después de cada jugada y por separado en cada ronda. Puedes salir cuando quieras y continuar más tarde.'],
       ['¿Cómo cambio el idioma del juego?', 'En el menú del juego, abre Ajustes → Idioma. Puedes elegir entre nueve idiomas.'],
       ['¿Para qué dispositivos es el juego?', 'Para iPhone y iPad con iOS o iPadOS 27 o posterior. Se juega en horizontal.'],
+      ['Compré las rondas, pero en un dispositivo nuevo (o después de reinstalar el juego) aparecen bloqueadas.', 'En el menú del juego, abre Ajustes → Restaurar compras. Debes haber iniciado sesión con la misma cuenta de Apple con la que compraste las rondas. No tienes que volver a pagar. Después, las rondas se abren una a una, a medida que las completas.'],
       ['Quiero que me devuelvan el dinero.', 'Los reembolsos los gestiona Apple en reportaproblem.apple.com.']
     ],
     plat: 'Acorn: Mahjong llegará a iPhone y iPad (iOS y iPadOS 27 o posterior). Las primeras 10 rondas son gratis y otras 40 se desbloquean con un único pago dentro de la app. El juego no tiene anuncios, suscripciones, cuentas ni recopilación de datos.',
@@ -1287,6 +1292,7 @@ mahjong: {
       ['Czy rozpoczęta gra się zapisuje?', 'Tak, po każdym ruchu i osobno dla każdej rundy. Możesz wyjść w dowolnej chwili i wrócić później.'],
       ['Jak zmienić język gry?', 'W menu gry otwórz Ustawienia → Język. Do wyboru jest dziewięć języków.'],
       ['Na jakie urządzenia jest gra?', 'Na iPhone’a i iPada z systemem iOS lub iPadOS 27 albo nowszym. Gra się w poziomie.'],
+      ['Rundy są opłacone, ale na nowym urządzeniu (lub po ponownej instalacji) są zablokowane.', 'W menu gry otwórz Ustawienia → Przywróć zakupy. Trzeba być zalogowanym na to samo konto Apple, na którym kupiono rundy. Nie trzeba płacić drugi raz. Potem rundy otwierają się po kolei, w miarę ich przechodzenia.'],
       ['Chcę zwrotu pieniędzy.', 'Zwrotami zajmuje się Apple na stronie reportaproblem.apple.com.']
     ],
     plat: 'Acorn: Mahjong powstaje na iPhone’a i iPada (iOS i iPadOS 27 lub nowszy). Pierwsze 10 rund jest za darmo, kolejne 40 odblokowuje jednorazowa płatność w aplikacji. Gra nie ma reklam, subskrypcji, kont ani zbierania danych.',
@@ -1317,6 +1323,7 @@ mahjong: {
       ['Is a game in progress saved?', 'Yes, after every move and separately for each round. You can leave at any time and continue later.'],
       ['How do I change the game’s language?', 'In the game’s menu, open Settings → Language. There are nine languages to choose from.'],
       ['Which devices is the game for?', 'For iPhone and iPad with iOS or iPadOS 27 or later. The game is played in landscape.'],
+      ['I bought the rounds, but they’re locked on a new device (or after reinstalling).', 'In the game’s menu, open Settings → Restore Purchases. You need to be signed in with the same Apple Account you used to buy the rounds. You won’t have to pay again. The rounds then open one by one as you complete them.'],
       ['I’d like a refund.', 'Refunds are handled by Apple at reportaproblem.apple.com.']
     ],
     plat: 'Acorn: Mahjong is coming to iPhone and iPad (iOS and iPadOS 27 or later). The first 10 rounds are free, and a one-time in-app payment unlocks 40 more. The game has no ads, no subscriptions, no accounts and no data collection.',
@@ -1347,6 +1354,7 @@ mahjong: {
       ['A partida em andamento fica salva?', 'Sim, depois de cada jogada e separadamente para cada rodada. Você pode sair quando quiser e continuar mais tarde.'],
       ['Como mudo o idioma do jogo?', 'No menu do jogo, abra Ajustes → Idioma. Há nove idiomas para escolher.'],
       ['Para quais aparelhos é o jogo?', 'Para iPhone e iPad com iOS ou iPadOS 27 ou posterior. O jogo é jogado na horizontal.'],
+      ['Comprei as rodadas, mas em um aparelho novo (ou depois de reinstalar) elas aparecem bloqueadas.', 'No menu do jogo, abra Ajustes → Restaurar compras. Você precisa estar conectado à mesma Conta Apple usada para comprar as rodadas. Não é preciso pagar de novo. Depois, as rodadas se abrem uma a uma, conforme você as conclui.'],
       ['Quero meu dinheiro de volta.', 'Os reembolsos são feitos pela Apple em reportaproblem.apple.com.']
     ],
     plat: 'Acorn: Mahjong está chegando ao iPhone e ao iPad (iOS e iPadOS 27 ou posterior). As 10 primeiras rodadas são grátis, e um pagamento único no app libera mais 40. O jogo não tem anúncios, assinaturas, contas nem coleta de dados.',
@@ -1377,6 +1385,7 @@ mahjong: {
       ['La partie en cours est-elle enregistrée ?', 'Oui, après chaque coup et séparément pour chaque manche. Vous pouvez quitter à tout moment et reprendre plus tard.'],
       ['Comment changer la langue du jeu ?', 'Dans le menu du jeu, ouvrez Réglages → Langue. Neuf langues sont proposées.'],
       ['Sur quels appareils peut-on jouer ?', 'Pour iPhone et iPad avec iOS ou iPadOS 27 ou version ultérieure. Le jeu se joue en paysage.'],
+      ['J’ai acheté les manches, mais elles sont verrouillées sur un nouvel appareil (ou après une réinstallation).', 'Dans le menu du jeu, ouvrez Réglages → Restaurer les achats. Vous devez être connecté avec le compte Apple utilisé pour l’achat. Vous n’aurez pas à payer une deuxième fois. Les manches s’ouvrent ensuite une à une, à mesure que vous les terminez.'],
       ['Je souhaite être remboursé.', 'Les remboursements sont gérés par Apple sur reportaproblem.apple.com.']
     ],
     plat: 'Acorn: Mahjong arrive sur iPhone et iPad (iOS et iPadOS 27 ou version ultérieure). Les 10 premières manches sont gratuites, un paiement unique dans l’app en débloque 40 autres. Le jeu ne contient ni publicité, ni abonnement, ni compte, ni collecte de données.',
