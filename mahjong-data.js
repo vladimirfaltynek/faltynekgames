@@ -124,7 +124,7 @@ window.MAHJONG={
 ],
 [
 "Bez sběru dat",
-"Hra o tobě nic nesbírá. Rozehraná partie i nastavení zůstávají ve tvém zařízení."
+"Hra o tobě nic nesbírá. Postup se ukládá jen ve tvém zařízení a ve tvém iCloudu."
 ],
 [
 "Hraje i bez internetu",
@@ -333,7 +333,7 @@ window.MAHJONG={
 ],
 [
 "Bez zberu údajov",
-"Hra o tebe nič nezbiera. Rozohraná partia aj nastavenia zostávajú v tvojom zariadení."
+"Hra o tebe nič nezbiera. Postup sa ukladá len v tvojom zariadení a v tvojom iCloude."
 ],
 [
 "Hrá aj bez internetu",
@@ -542,7 +542,7 @@ window.MAHJONG={
 ],
 [
 "Keine Datensammlung",
-"Das Spiel sammelt nichts über dich. Laufende Partie und Einstellungen bleiben auf deinem Gerät."
+"Das Spiel sammelt nichts über dich. Dein Fortschritt wird nur auf deinem Gerät und in deiner iCloud gespeichert."
 ],
 [
 "Auch offline spielbar",
@@ -751,7 +751,7 @@ window.MAHJONG={
 ],
 [
 "Nessuna raccolta di dati",
-"Il gioco non raccoglie nulla su di te. Partita in corso e impostazioni restano sul tuo dispositivo."
+"Il gioco non raccoglie nulla su di te. I progressi vengono salvati solo sul tuo dispositivo e nel tuo iCloud."
 ],
 [
 "Si gioca anche offline",
@@ -960,7 +960,7 @@ window.MAHJONG={
 ],
 [
 "Sin recopilar datos",
-"El juego no recopila nada sobre ti. La partida en curso y los ajustes se quedan en tu dispositivo."
+"El juego no recopila nada sobre ti. El progreso se guarda solo en tu dispositivo y en tu iCloud."
 ],
 [
 "Se juega sin internet",
@@ -1169,7 +1169,7 @@ window.MAHJONG={
 ],
 [
 "Bez zbierania danych",
-"Gra niczego o tobie nie zbiera. Rozpoczęta partia i ustawienia zostają na twoim urządzeniu."
+"Gra niczego o tobie nie zbiera. Postępy zapisują się tylko na twoim urządzeniu i w twoim iCloud."
 ],
 [
 "Działa bez internetu",
@@ -1378,7 +1378,7 @@ window.MAHJONG={
 ],
 [
 "No data collection",
-"The game collects nothing about you. Your game in progress and settings stay on your device."
+"The game collects nothing about you. Your progress is saved only on your device and in your iCloud."
 ],
 [
 "Plays offline",
@@ -1587,7 +1587,7 @@ window.MAHJONG={
 ],
 [
 "Sem coleta de dados",
-"O jogo não coleta nada sobre você. A partida em andamento e os ajustes ficam no seu aparelho."
+"O jogo não coleta nada sobre você. O progresso fica salvo só no seu aparelho e no seu iCloud."
 ],
 [
 "Funciona sem internet",
@@ -1796,7 +1796,7 @@ window.MAHJONG={
 ],
 [
 "Aucune collecte de données",
-"Le jeu ne collecte rien sur toi. La partie en cours et les réglages restent sur ton appareil."
+"Le jeu ne collecte rien sur toi. Ta progression est enregistrée uniquement sur ton appareil et dans ton iCloud."
 ],
 [
 "Fonctionne hors ligne",
