@@ -128,7 +128,7 @@ window.LUDO={
 ],
 "shotsH": "Obrázky ze hry",
 "shotsLead": "Snímky přímo ze hry na iPhonu. Klepnutím si obrázek zvětšíš.",
-"ctaH": "Žaludoví kamarádi už se chystají na cestu domů",
+"ctaH": "Acorn Ludo čeká v App Storu",
 "ctaP": "Úplně zdarma, bez reklam a bez nákupů. Pro iPhone i iPad.",
 "legal": "Apple, logo Apple, iPhone a iPad jsou ochranné známky společnosti Apple Inc. registrované v USA a dalších zemích a oblastech. App Store je servisní známka společnosti Apple Inc.",
 "support": {
@@ -182,7 +182,7 @@ window.LUDO={
 ],
 [
 "Vydání",
-"připravujeme"
+"prosinec 2026"
 ],
 [
 "Jazyky",
@@ -341,7 +341,7 @@ window.LUDO={
 ],
 "shotsH": "Obrázky z hry",
 "shotsLead": "Snímky priamo z hry na iPhone. Ťuknutím si obrázok zväčšíš.",
-"ctaH": "Žaluďoví kamaráti sa už chystajú na cestu domov",
+"ctaH": "Acorn Ludo čaká v App Store",
 "ctaP": "Úplne zadarmo, bez reklám a bez nákupov. Pre iPhone aj iPad.",
 "legal": "Apple, logo Apple, iPhone a iPad sú ochranné známky spoločnosti Apple Inc. registrované v USA a ďalších krajinách a oblastiach. App Store je servisná známka spoločnosti Apple Inc.",
 "support": {
@@ -395,7 +395,7 @@ window.LUDO={
 ],
 [
 "Vydanie",
-"pripravujeme"
+"december 2026"
 ],
 [
 "Jazyky",
@@ -554,7 +554,7 @@ window.LUDO={
 ],
 "shotsH": "Bilder aus dem Spiel",
 "shotsLead": "Screenshots direkt aus dem Spiel auf dem iPhone. Tippe auf ein Bild, um es größer zu sehen.",
-"ctaH": "Die Eichelfreunde machen sich bereit für den Heimweg",
+"ctaH": "Acorn Ludo wartet im App Store",
 "ctaP": "Komplett kostenlos, ohne Werbung und ohne Käufe. Für iPhone und iPad.",
 "legal": "Apple, das Apple Logo, iPhone und iPad sind Marken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind. App Store ist eine Dienstleistungsmarke der Apple Inc.",
 "support": {
@@ -608,7 +608,7 @@ window.LUDO={
 ],
 [
 "Release",
-"in Entwicklung"
+"Dezember 2026"
 ],
 [
 "Sprachen",
@@ -767,7 +767,7 @@ window.LUDO={
 ],
 "shotsH": "Immagini dal gioco",
 "shotsLead": "Schermate prese direttamente dal gioco su iPhone. Tocca un’immagine per ingrandirla.",
-"ctaH": "Le amiche ghiande si preparano a tornare a casa",
+"ctaH": "Acorn Ludo ti aspetta su App Store",
 "ctaP": "Completamente gratis, senza pubblicità né acquisti. Per iPhone e iPad.",
 "legal": "Apple, il logo Apple, iPhone e iPad sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi e regioni. App Store è un marchio di servizio di Apple Inc.",
 "support": {
@@ -821,7 +821,7 @@ window.LUDO={
 ],
 [
 "Uscita",
-"in arrivo"
+"dicembre 2026"
 ],
 [
 "Lingue",
@@ -980,7 +980,7 @@ window.LUDO={
 ],
 "shotsH": "Imágenes del juego",
 "shotsLead": "Capturas directamente del juego en iPhone. Toca una imagen para verla más grande.",
-"ctaH": "Las bellotas ya se preparan para volver a casa",
+"ctaH": "Acorn Ludo te espera en la App Store",
 "ctaP": "Totalmente gratis, sin anuncios ni compras. Para iPhone y iPad.",
 "legal": "Apple, el logotipo de Apple, iPhone y iPad son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc.",
 "support": {
@@ -1034,7 +1034,7 @@ window.LUDO={
 ],
 [
 "Lanzamiento",
-"próximamente"
+"diciembre de 2026"
 ],
 [
 "Idiomas",
@@ -1193,7 +1193,7 @@ window.LUDO={
 ],
 "shotsH": "Obrazki z gry",
 "shotsLead": "Zrzuty ekranu prosto z gry na iPhonie. Stuknij obrazek, aby go powiększyć.",
-"ctaH": "Żołędziowi przyjaciele szykują się już do drogi",
+"ctaH": "Acorn Ludo czeka w App Store",
 "ctaP": "Całkowicie za darmo, bez reklam i bez zakupów. Na iPhone’a i iPada.",
 "legal": "Apple, logo Apple, iPhone i iPad są znakami towarowymi Apple Inc., zastrzeżonymi w USA i innych krajach oraz regionach. App Store jest znakiem usługowym Apple Inc.",
 "support": {
@@ -1247,7 +1247,7 @@ window.LUDO={
 ],
 [
 "Premiera",
-"wkrótce"
+"grudzień 2026"
 ],
 [
 "Języki",
@@ -1406,7 +1406,7 @@ window.LUDO={
 ],
 "shotsH": "Screenshots",
 "shotsLead": "Taken straight from the game on iPhone. Tap an image to see it larger.",
-"ctaH": "The acorn friends are getting ready for the race home",
+"ctaH": "Acorn Ludo is waiting on the App Store",
 "ctaP": "Completely free, with no ads and no purchases. For iPhone and iPad.",
 "legal": "Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.",
 "support": {
@@ -1460,7 +1460,7 @@ window.LUDO={
 ],
 [
 "Release",
-"coming soon"
+"December 2026"
 ],
 [
 "Languages",
@@ -1619,7 +1619,7 @@ window.LUDO={
 ],
 "shotsH": "Imagens do jogo",
 "shotsLead": "Capturas de tela direto do jogo no iPhone. Toque em uma imagem para ampliá-la.",
-"ctaH": "As bolotas já estão se preparando para voltar para casa",
+"ctaH": "Acorn Ludo espera por você na App Store",
 "ctaP": "Totalmente grátis, sem anúncios e sem compras. Para iPhone e iPad.",
 "legal": "Apple, o logotipo da Apple, iPhone e iPad são marcas comerciais da Apple Inc., registradas nos EUA e em outros países e regiões. App Store é uma marca de serviço da Apple Inc.",
 "support": {
@@ -1673,7 +1673,7 @@ window.LUDO={
 ],
 [
 "Lançamento",
-"em breve"
+"dezembro de 2026"
 ],
 [
 "Idiomas",
@@ -1832,7 +1832,7 @@ window.LUDO={
 ],
 "shotsH": "Images du jeu",
 "shotsLead": "Captures prises directement dans le jeu sur iPhone. Touche une image pour l’agrandir.",
-"ctaH": "Les amis glands se préparent à rentrer chez eux",
+"ctaH": "Acorn Ludo t’attend sur l’App Store",
 "ctaP": "Entièrement gratuit, sans publicité ni achats. Pour iPhone et iPad.",
 "legal": "Apple, le logo Apple, iPhone et iPad sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.",
 "support": {
@@ -1886,7 +1886,7 @@ window.LUDO={
 ],
 [
 "Sortie",
-"bientôt disponible"
+"décembre 2026"
 ],
 [
 "Langues",

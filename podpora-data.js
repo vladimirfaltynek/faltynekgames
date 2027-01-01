@@ -862,7 +862,6 @@ ludo: {
     ask: ['model zařízení (např. iPhone 17)', 'verzi iOS nebo iPadOS', 'stručný popis problému'],
     note: 'Snímek obrazovky hodně pomůže.',
     faq: [
-      ['Kdy hra vyjde?', 'Hru teď připravujeme. Jakmile bude v App Storu, najdete na této stránce i na stránce hry odkaz ke stažení.'],
       ['Je hra opravdu zdarma?', 'Ano. Hra neobsahuje žádné reklamy ani nákupy v aplikaci a nikdy po vás nebude nic chtít zaplatit.'],
       ['Potřebuji účet nebo připojení k internetu?', 'Ne. Účet nepotřebujete a hra funguje bez internetu. Pro hru na více zařízeních stačí mít zapnutou Wi-Fi.'],
       ['Jak si zahrajeme na více zařízeních?', 'Zapněte na všech zařízeních Wi-Fi a mějte je blízko sebe. V menu hry otevřete „Hra na více zařízeních“. Jeden hráč klepne na „Založit stůl“ a řekne ostatním čtyřmístný kód. Ti klepnou na „Připojit se“ a kód zadají. Hrát můžou až čtyři zařízení, volná místa obsadí počítač.'],
@@ -873,7 +872,7 @@ ludo: {
       ['Jak změním jazyk hry?', 'V menu hry otevřete Nastavení → Jazyk. Na výběr je devět jazyků.'],
       ['Pro jaká zařízení je hra?', 'Pro iPhone a iPad s iOS nebo iPadOS 27 a novějším. Na iPadu a iPhonu Duo se hraje na výšku i na šířku, na ostatních iPhonech na výšku.']
     ],
-    plat: 'Acorn Ludo připravujeme pro iPhone a iPad (iOS a iPadOS 27 nebo novější). Hra je úplně zdarma, bez reklam, bez nákupů v aplikaci, bez účtu a bez sběru dat.',
+    plat: 'Acorn Ludo je pro iPhone a iPad (iOS a iPadOS 27 nebo novější). Hra je úplně zdarma, bez reklam, bez nákupů v aplikaci, bez účtu a bez sběru dat.',
     privDate: 'Platné od 28. prosince 2026',
     priv: [
       ['Žádné osobní údaje.', 'Vývojář hry Acorn Ludo: Dice Race Home neshromažďuje žádné osobní údaje. Hra nic neodesílá na servery, nemá účty ani přihlášení, reklamy, analytiku ani sledování a nepoužívá žádné služby třetích stran.'],
@@ -891,7 +890,6 @@ ludo: {
     ask: ['model zariadenia (napr. iPhone 17)', 'verziu iOS alebo iPadOS', 'stručný opis problému'],
     note: 'Snímka obrazovky veľmi pomôže.',
     faq: [
-      ['Kedy hra vyjde?', 'Hru práve pripravujeme. Keď bude v App Store, nájdete na tejto stránke aj na stránke hry odkaz na stiahnutie.'],
       ['Je hra naozaj zadarmo?', 'Áno. Hra neobsahuje žiadne reklamy ani nákupy v aplikácii a nikdy od vás nebude nič chcieť zaplatiť.'],
       ['Potrebujem účet alebo pripojenie na internet?', 'Nie. Účet nepotrebujete a hra funguje bez internetu. Na hru na viacerých zariadeniach stačí mať zapnutú Wi-Fi.'],
       ['Ako si zahráme na viacerých zariadeniach?', 'Zapnite na všetkých zariadeniach Wi-Fi a majte ich blízko seba. V menu hry otvorte „Hra na viacerých zariadeniach“. Jeden hráč ťukne na „Založiť stôl“ a povie ostatným štvormiestny kód. Tí ťuknú na „Pripojiť sa“ a kód zadajú. Hrať môžu až štyri zariadenia, voľné miesta obsadí počítač.'],
@@ -902,7 +900,7 @@ ludo: {
       ['Ako zmením jazyk hry?', 'V menu hry otvorte Nastavenia → Jazyk. Na výber je deväť jazykov.'],
       ['Pre aké zariadenia je hra?', 'Pre iPhone a iPad s iOS alebo iPadOS 27 a novším. Na iPade a iPhone Duo sa hrá na výšku aj na šírku, na ostatných iPhonoch na výšku.']
     ],
-    plat: 'Acorn Ludo pripravujeme pre iPhone a iPad (iOS a iPadOS 27 alebo novší). Hra je úplne zadarmo, bez reklám, bez nákupov v aplikácii, bez účtu a bez zberu údajov.',
+    plat: 'Acorn Ludo je pre iPhone a iPad (iOS a iPadOS 27 alebo novší). Hra je úplne zadarmo, bez reklám, bez nákupov v aplikácii, bez účtu a bez zberu údajov.',
     privDate: 'Platné od 28. decembra 2026',
     priv: [
       ['Žiadne osobné údaje.', 'Vývojár hry Acorn Ludo: Dice Race Home nezhromažďuje žiadne osobné údaje. Hra nič neodosiela na servery, nemá účty ani prihlásenie, reklamy, analytiku ani sledovanie a nepoužíva žiadne služby tretích strán.'],
@@ -920,7 +918,6 @@ ludo: {
     ask: ['das Gerätemodell (z. B. iPhone 17)', 'die iOS- oder iPadOS-Version', 'eine kurze Beschreibung des Problems'],
     note: 'Ein Screenshot hilft sehr.',
     faq: [
-      ['Wann erscheint das Spiel?', 'Das Spiel ist gerade in Entwicklung. Sobald es im App Store ist, findest du hier und auf der Seite des Spiels den Download-Link.'],
       ['Ist das Spiel wirklich kostenlos?', 'Ja. Das Spiel enthält weder Werbung noch In-App-Käufe und wird nie Geld von dir verlangen.'],
       ['Brauche ich ein Konto oder eine Internetverbindung?', 'Nein. Du brauchst kein Konto, und das Spiel funktioniert ohne Internet. Für das Spiel auf mehreren Geräten genügt eingeschaltetes WLAN.'],
       ['Wie spielen wir auf mehreren Geräten?', 'Schaltet auf allen Geräten das WLAN ein und haltet sie nah beieinander. Öffnet im Menü „Spiel auf mehreren Geräten“. Eine Person tippt auf „Tisch eröffnen“ und nennt den anderen den vierstelligen Code. Die anderen tippen auf „Mitspielen“ und geben ihn ein. Bis zu vier Geräte können mitspielen, freie Plätze übernimmt der Computer.'],
@@ -931,7 +928,7 @@ ludo: {
       ['Wie ändere ich die Sprache?', 'Öffne im Menü des Spiels Einstellungen → Sprache. Zur Auswahl stehen neun Sprachen.'],
       ['Für welche Geräte ist das Spiel?', 'Für iPhone und iPad mit iOS oder iPadOS 27 oder neuer. Auf dem iPad und dem iPhone Duo spielst du im Hoch- und Querformat, auf anderen iPhones im Hochformat.']
     ],
-    plat: 'Acorn Ludo entsteht für iPhone und iPad (iOS und iPadOS 27 oder neuer). Das Spiel ist komplett kostenlos, ohne Werbung, ohne In-App-Käufe, ohne Konto und ohne Datensammlung.',
+    plat: 'Acorn Ludo gibt es für iPhone und iPad (iOS und iPadOS 27 oder neuer). Das Spiel ist komplett kostenlos, ohne Werbung, ohne In-App-Käufe, ohne Konto und ohne Datensammlung.',
     privDate: 'Gültig ab 28. Dezember 2026',
     priv: [
       ['Keine personenbezogenen Daten.', 'Der Entwickler von Acorn Ludo: Dice Race Home erhebt keine personenbezogenen Daten. Das Spiel sendet nichts an Server, hat keine Konten oder Anmeldung, keine Werbung, keine Analyse und kein Tracking und nutzt keine Dienste von Drittanbietern.'],
@@ -949,7 +946,6 @@ ludo: {
     ask: ['il modello del dispositivo (ad es. iPhone 17)', 'la versione di iOS o iPadOS', 'una breve descrizione del problema'],
     note: 'Uno screenshot aiuta moltissimo.',
     faq: [
-      ['Quando esce il gioco?', 'Il gioco è in lavorazione. Appena sarà sull’App Store troverai il link per scaricarlo qui e sulla pagina del gioco.'],
       ['Il gioco è davvero gratis?', 'Sì. Il gioco non contiene pubblicità né acquisti in-app e non ti chiederà mai di pagare.'],
       ['Mi servono un account o una connessione a internet?', 'No. Non serve un account e il gioco funziona senza internet. Per giocare su più dispositivi basta il Wi-Fi attivo.'],
       ['Come si gioca su più dispositivi?', 'Attivate il Wi-Fi su tutti i dispositivi e teneteli vicini. Nel menu del gioco aprite “Gioca su più dispositivi”. Un giocatore tocca “Apri un tavolo” e comunica agli altri il codice di quattro cifre. Gli altri toccano “Unisciti” e lo inseriscono. Possono giocare fino a quattro dispositivi, i posti liberi li occupa il computer.'],
@@ -960,7 +956,7 @@ ludo: {
       ['Come cambio la lingua del gioco?', 'Nel menu del gioco apri Impostazioni → Lingua. Puoi scegliere fra nove lingue.'],
       ['Per quali dispositivi è il gioco?', 'Per iPhone e iPad con iOS o iPadOS 27 o successivi. Su iPad e iPhone Duo si gioca in verticale e in orizzontale, sugli altri iPhone in verticale.']
     ],
-    plat: 'Acorn Ludo è in arrivo su iPhone e iPad (iOS e iPadOS 27 o successivi). Il gioco è completamente gratis, senza pubblicità, senza acquisti in-app, senza account e senza raccolta di dati.',
+    plat: 'Acorn Ludo è per iPhone e iPad (iOS e iPadOS 27 o successivi). Il gioco è completamente gratis, senza pubblicità, senza acquisti in-app, senza account e senza raccolta di dati.',
     privDate: 'In vigore dal 28 dicembre 2026',
     priv: [
       ['Nessun dato personale.', 'Lo sviluppatore di Acorn Ludo: Dice Race Home non raccoglie dati personali. Il gioco non invia nulla a server, non ha account né login, pubblicità, analisi o tracciamento e non usa servizi di terze parti.'],
@@ -978,7 +974,6 @@ ludo: {
     ask: ['el modelo del dispositivo (p. ej., iPhone 17)', 'la versión de iOS o iPadOS', 'una breve descripción del problema'],
     note: 'Una captura de pantalla ayuda mucho.',
     faq: [
-      ['¿Cuándo sale el juego?', 'El juego está en preparación. En cuanto llegue a la App Store, encontrarás el enlace de descarga aquí y en la página del juego.'],
       ['¿El juego es realmente gratis?', 'Sí. El juego no tiene anuncios ni compras dentro de la app y nunca te pedirá que pagues nada.'],
       ['¿Necesito una cuenta o conexión a internet?', 'No. No necesitas cuenta y el juego funciona sin internet. Para jugar en varios dispositivos basta con tener activado el Wi-Fi.'],
       ['¿Cómo jugamos en varios dispositivos?', 'Activad el Wi-Fi en todos los dispositivos y mantenedlos cerca. En el menú del juego, abrid «Jugar en varios dispositivos». Un jugador toca «Abrir una mesa» y dice a los demás el código de cuatro cifras. Los demás tocan «Unirse» y lo introducen. Pueden jugar hasta cuatro dispositivos y el ordenador ocupa los puestos libres.'],
@@ -989,7 +984,7 @@ ludo: {
       ['¿Cómo cambio el idioma del juego?', 'En el menú del juego, abre Ajustes → Idioma. Puedes elegir entre nueve idiomas.'],
       ['¿Para qué dispositivos es el juego?', 'Para iPhone y iPad con iOS o iPadOS 27 o posterior. En el iPad y el iPhone Duo se juega en vertical y en horizontal; en los demás iPhone, en vertical.']
     ],
-    plat: 'Acorn Ludo llegará a iPhone y iPad (iOS y iPadOS 27 o posterior). El juego es totalmente gratis, sin anuncios, sin compras dentro de la app, sin cuenta y sin recopilar datos.',
+    plat: 'Acorn Ludo es para iPhone y iPad (iOS y iPadOS 27 o posterior). El juego es totalmente gratis, sin anuncios, sin compras dentro de la app, sin cuenta y sin recopilar datos.',
     privDate: 'Vigente desde el 28 de diciembre de 2026',
     priv: [
       ['Ningún dato personal.', 'El desarrollador de Acorn Ludo: Dice Race Home no recopila datos personales. El juego no envía nada a ningún servidor, no tiene cuentas ni inicio de sesión, anuncios, analíticas ni seguimiento, y no usa servicios de terceros.'],
@@ -1007,7 +1002,6 @@ ludo: {
     ask: ['model urządzenia (np. iPhone 17)', 'wersję iOS lub iPadOS', 'krótki opis problemu'],
     note: 'Zrzut ekranu bardzo pomoże.',
     faq: [
-      ['Kiedy gra się ukaże?', 'Gra jest w przygotowaniu. Gdy tylko pojawi się w App Store, link do pobrania znajdziesz tutaj i na stronie gry.'],
       ['Czy gra jest naprawdę darmowa?', 'Tak. Gra nie zawiera reklam ani zakupów w aplikacji i nigdy nie poprosi cię o zapłatę.'],
       ['Czy potrzebuję konta lub połączenia z internetem?', 'Nie. Konto nie jest potrzebne, a gra działa bez internetu. Do gry na kilku urządzeniach wystarczy włączone Wi-Fi.'],
       ['Jak zagrać na kilku urządzeniach?', 'Włączcie Wi-Fi na wszystkich urządzeniach i trzymajcie je blisko siebie. W menu gry otwórzcie „Gra na kilku urządzeniach”. Jedna osoba stuka „Załóż stół” i podaje pozostałym czterocyfrowy kod. Pozostali stukają „Dołącz” i wpisują kod. Grać można na maksymalnie czterech urządzeniach, a wolne miejsca zajmuje komputer.'],
@@ -1018,7 +1012,7 @@ ludo: {
       ['Jak zmienić język gry?', 'W menu gry otwórz Ustawienia → Język. Do wyboru jest dziewięć języków.'],
       ['Na jakie urządzenia jest gra?', 'Na iPhone’a i iPada z iOS lub iPadOS 27 albo nowszym. Na iPadzie i iPhonie Duo gra się w pionie i w poziomie, na pozostałych iPhone’ach w pionie.']
     ],
-    plat: 'Acorn Ludo powstaje na iPhone’a i iPada (iOS i iPadOS 27 lub nowszy). Gra jest całkowicie darmowa, bez reklam, bez zakupów w aplikacji, bez konta i bez zbierania danych.',
+    plat: 'Acorn Ludo jest dostępne na iPhone’a i iPada (iOS i iPadOS 27 lub nowszy). Gra jest całkowicie darmowa, bez reklam, bez zakupów w aplikacji, bez konta i bez zbierania danych.',
     privDate: 'Obowiązuje od 28 grudnia 2026 r.',
     priv: [
       ['Żadnych danych osobowych.', 'Twórca gry Acorn Ludo: Dice Race Home nie zbiera żadnych danych osobowych. Gra niczego nie wysyła na serwery, nie ma kont ani logowania, reklam, analityki ani śledzenia i nie korzysta z usług stron trzecich.'],
@@ -1036,7 +1030,6 @@ ludo: {
     ask: ['your device model (e.g. iPhone 17)', 'your iOS or iPadOS version', 'a short description of the problem'],
     note: 'A screenshot helps a lot.',
     faq: [
-      ['When will the game be released?', 'The game is in development. As soon as it is on the App Store, you will find the download link here and on the game’s page.'],
       ['Is the game really free?', 'Yes. The game has no ads and no in-app purchases, and it will never ask you to pay for anything.'],
       ['Do I need an account or an internet connection?', 'No. You don’t need an account, and the game works without the internet. To play on several devices, just have Wi-Fi switched on.'],
       ['How do we play on several devices?', 'Turn on Wi-Fi on all the devices and keep them close together. In the game’s menu, open “Play on Several Devices”. One player taps “Open a Table” and tells the others the four-digit code. The others tap “Join” and enter it. Up to four devices can play, and the computer takes any free seats.'],
@@ -1047,7 +1040,7 @@ ludo: {
       ['How do I change the game’s language?', 'In the game’s menu, open Settings → Language. There are nine languages to choose from.'],
       ['Which devices is the game for?', 'iPhone and iPad with iOS or iPadOS 27 or later. On iPad and iPhone Duo you can play in portrait and landscape, on other iPhones in portrait.']
     ],
-    plat: 'Acorn Ludo is coming to iPhone and iPad (iOS and iPadOS 27 or later). The game is completely free, with no ads, no in-app purchases, no account and no data collection.',
+    plat: 'Acorn Ludo is for iPhone and iPad (iOS and iPadOS 27 or later). The game is completely free, with no ads, no in-app purchases, no account and no data collection.',
     privDate: 'Effective 28 December 2026',
     priv: [
       ['No personal data.', 'The developer of Acorn Ludo: Dice Race Home does not collect any personal data. The game sends nothing to any server, has no accounts or sign-in, no ads, no analytics and no tracking, and it uses no third-party services.'],
@@ -1065,7 +1058,6 @@ ludo: {
     ask: ['o modelo do aparelho (por exemplo, iPhone 17)', 'a versão do iOS ou iPadOS', 'uma breve descrição do problema'],
     note: 'Uma captura de tela ajuda muito.',
     faq: [
-      ['Quando o jogo será lançado?', 'O jogo está em desenvolvimento. Assim que chegar à App Store, você encontrará o link para baixar aqui e na página do jogo.'],
       ['O jogo é grátis mesmo?', 'Sim. O jogo não tem anúncios nem compras no app e nunca vai pedir que você pague nada.'],
       ['Preciso de conta ou de conexão com a internet?', 'Não. Você não precisa de conta, e o jogo funciona sem internet. Para jogar em vários aparelhos, basta ligar o Wi-Fi.'],
       ['Como jogamos em vários aparelhos?', 'Liguem o Wi-Fi em todos os aparelhos e deixem-nos próximos. No menu do jogo, abram “Jogar em vários aparelhos”. Um jogador toca em “Abrir uma mesa” e diz aos outros o código de quatro dígitos. Os outros tocam em “Entrar” e digitam o código. Até quatro aparelhos podem jogar, e o computador ocupa os lugares livres.'],
@@ -1076,7 +1068,7 @@ ludo: {
       ['Como mudo o idioma do jogo?', 'No menu do jogo, abra Ajustes → Idioma. Há nove idiomas para escolher.'],
       ['Para quais aparelhos é o jogo?', 'Para iPhone e iPad com iOS ou iPadOS 27 ou posterior. No iPad e no iPhone Duo dá para jogar na vertical e na horizontal; nos outros iPhones, na vertical.']
     ],
-    plat: 'Acorn Ludo está chegando ao iPhone e ao iPad (iOS e iPadOS 27 ou posterior). O jogo é totalmente grátis, sem anúncios, sem compras no app, sem conta e sem coleta de dados.',
+    plat: 'Acorn Ludo é para iPhone e iPad (iOS e iPadOS 27 ou posterior). O jogo é totalmente grátis, sem anúncios, sem compras no app, sem conta e sem coleta de dados.',
     privDate: 'Válida a partir de 28 de dezembro de 2026',
     priv: [
       ['Nenhum dado pessoal.', 'O desenvolvedor de Acorn Ludo: Dice Race Home não coleta nenhum dado pessoal. O jogo não envia nada para servidores, não tem contas nem login, anúncios, análises ou rastreamento e não usa serviços de terceiros.'],
@@ -1094,7 +1086,6 @@ ludo: {
     ask: ['le modèle de votre appareil (par ex. iPhone 17)', 'votre version d’iOS ou d’iPadOS', 'une courte description du problème'],
     note: 'Une capture d’écran aide beaucoup.',
     faq: [
-      ['Quand le jeu sortira-t-il ?', 'Le jeu est en préparation. Dès qu’il sera sur l’App Store, vous trouverez le lien de téléchargement ici et sur la page du jeu.'],
       ['Le jeu est-il vraiment gratuit ?', 'Oui. Le jeu ne contient ni publicité ni achats intégrés et ne vous demandera jamais de payer quoi que ce soit.'],
       ['Ai-je besoin d’un compte ou d’une connexion Internet ?', 'Non. Aucun compte n’est nécessaire et le jeu fonctionne sans Internet. Pour jouer sur plusieurs appareils, il suffit d’activer le Wi-Fi.'],
       ['Comment jouer sur plusieurs appareils ?', 'Activez le Wi-Fi sur tous les appareils et gardez-les proches les uns des autres. Dans le menu du jeu, ouvrez « Jouer sur plusieurs appareils ». Un joueur touche « Ouvrir une table » et donne aux autres le code à quatre chiffres. Les autres touchent « Rejoindre » et le saisissent. Jusqu’à quatre appareils peuvent jouer, et l’ordinateur occupe les places libres.'],
@@ -1105,7 +1096,7 @@ ludo: {
       ['Comment changer la langue du jeu ?', 'Dans le menu du jeu, ouvrez Réglages → Langue. Neuf langues sont proposées.'],
       ['Sur quels appareils peut-on jouer ?', 'Sur iPhone et iPad avec iOS ou iPadOS 27 ou version ultérieure. Sur iPad et iPhone Duo, on joue en portrait et en paysage ; sur les autres iPhone, en portrait.']
     ],
-    plat: 'Acorn Ludo arrive sur iPhone et iPad (iOS et iPadOS 27 ou version ultérieure). Le jeu est entièrement gratuit, sans publicité, sans achats intégrés, sans compte et sans collecte de données.',
+    plat: 'Acorn Ludo est disponible sur iPhone et iPad (iOS et iPadOS 27 ou version ultérieure). Le jeu est entièrement gratuit, sans publicité, sans achats intégrés, sans compte et sans collecte de données.',
     privDate: 'En vigueur à compter du 28 décembre 2026',
     priv: [
       ['Aucune donnée personnelle.', 'Le développeur d’Acorn Ludo: Dice Race Home ne collecte aucune donnée personnelle. Le jeu n’envoie rien à aucun serveur, n’a ni compte ni connexion, ni publicité, ni outils d’analyse, ni suivi, et n’utilise aucun service tiers.'],
