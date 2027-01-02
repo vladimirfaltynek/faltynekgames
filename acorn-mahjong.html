@@ -98,7 +98,7 @@ section.s h2.disp:after{content:"";display:block;width:64px;height:6px;border-ra
 .points{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:22px 0 0}
 .points li{padding:7px 15px;border-radius:20px;background:#0c2416a6;border:1.5px solid #ffffff55;backdrop-filter:blur(6px);font-weight:600;font-size:14px}
 .points li:first-child{background:#ffd871;border-color:#ffd871;color:#33230f;font-weight:800}
-.keyart{rotate:1.5deg;border-radius:28px;padding:10px;background:linear-gradient(160deg,#a5642c,#5a3214);box-shadow:0 40px 70px -26px #000a,0 0 0 5px #ffffff2e;transition:rotate .4s}
+.keyart{rotate:1.5deg;border-radius:28px;padding:10px;background:#141310;box-shadow:0 40px 70px -26px #000a,0 0 0 5px #ffffff2e;transition:rotate .4s}
 .keyart:hover{rotate:0deg}
 .keyart img{border-radius:20px;width:100%}
 .wave{position:absolute;left:0;right:0;bottom:-1px;height:clamp(40px,6vw,80px);width:100%;display:block}
@@ -121,8 +121,10 @@ section.s h2.disp:after{content:"";display:block;width:64px;height:6px;border-ra
 .felt{position:relative;color:#fff;background:radial-gradient(90% 70% at 50% 34%,#1f5a37,#123a23 58%,#0a2215)}
 .felt .lead{color:#d9e8d6}
 .maps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;list-style:none;padding:0;margin:0}
-.maps li{border-radius:28px;padding:12px 12px 24px;background:linear-gradient(165deg,#a5642c,#6d3d19 60%,#532c10);box-shadow:inset 0 2px 0 #ffffff33,0 30px 50px -26px #000c}
-.maps img{width:100%;border-radius:18px;box-shadow:0 0 0 1px #0006}
+.maps li{position:relative;container-type:inline-size}
+.maps img{width:100%;border:1.5cqi solid #141310;border-radius:6.4cqi;background:#141310;box-shadow:0 0 0 1.5px #5a5853,0 30px 50px -26px #000c}
+.maps li:before{content:"";position:absolute;z-index:1;left:3cqi;top:17.8cqi;width:1.9cqi;height:12cqi;border-radius:2cqi;background:#000;box-shadow:0 0 0 1px #ffffff12}
+.maps li:after{content:"";position:absolute;left:16%;top:-4px;width:17%;height:4px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,#3a3936 53%,transparent 53% 71%,#3a3936 71%)}
 .maps .hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin:20px 12px 8px}
 .maps h3{margin:0;font-size:clamp(22px,2.2vw,28px);line-height:1.1;font-stretch:112%}
 .maps .chip{padding:5px 13px;border-radius:14px;background:#ffd871;color:#33230f;font-weight:800;font-size:14px;white-space:nowrap}

@@ -2,7 +2,7 @@
    Načítat PŘED i18n.js. */
 {
 /* ===== App Store: po vydání hry stačí sem doplnit její Apple ID (číslo z odkazu apps.apple.com/app/id…) ===== */
-const APPS = { rezi:'6829424128', zyraball:'6838043397', sudoku:'6848313660', acorn:'6849767468', ludo:'6853034376', mahjong:'', solitaire:'', driftholm:'', wickstorm:'', septarium:'' };
+const APPS = { rezi:'6829424128', zyraball:'6838043397', sudoku:'6848313660', acorn:'6849767468', ludo:'6853034376', mahjong:'', solitaire:'', saltgrid:'', driftholm:'', wickstorm:'', septarium:'' };
 const APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.8-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-3.2zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>';
 const badge = (id, cls) => '<a class="asb' + (cls ? ' ' + cls : '') + '" href="https://apps.apple.com/app/id' + id + '">' + APPLE + '<span><small data-i="as_pre">Stáhnout v</small><b>App Store</b></span></a>';
 document.querySelectorAll('[data-slot]').forEach(el => {
@@ -35,6 +35,7 @@ document.addEventListener('fg-lang', e => {
     if (md.dataset.mdLudo && window.LUDO) d = (LUDO[l] || LUDO.cs).desc;
     if (md.dataset.mdMahjong && window.MAHJONG) d = (MAHJONG[l] || MAHJONG.cs).desc;
     if (md.dataset.mdSolitaire && window.SOLITAIRE) d = (SOLITAIRE[l] || SOLITAIRE.cs).desc;
+    if (md.dataset.mdSaltgrid && window.SALTGRID) d = (SALTGRID[l] || SALTGRID.cs).desc;
     if (md.dataset.mdWick && window.WICK) d = (WICK[l] || WICK.cs).desc;
     if (md.dataset.mdGame && window.PODPORA) {
       const g = PODPORA[md.dataset.mdGame], n = g && (g[l] || g.cs).name;
@@ -50,7 +51,7 @@ document.addEventListener('fg-lang', e => {
 const schema = l => {
   const el = document.getElementById('ld'); if (!el) return;
   let d; try { d = JSON.parse(el.textContent); } catch (x) { return; }
-  const K = { rezi:'rezi_d', zyraball:'zyra_d', sudoku:'sudoku_d', acorn:'acorn_d', ludo:'ludo_d', mahjong:'mj_d', solitaire:'so_d', driftholm:'drift_d', wickstorm:'wick_d', septarium:'sept_d' };
+  const K = { rezi:'rezi_d', zyraball:'zyra_d', sudoku:'sudoku_d', acorn:'acorn_d', ludo:'ludo_d', mahjong:'mj_d', solitaire:'so_d', saltgrid:'sg_d', driftholm:'drift_d', wickstorm:'wick_d', septarium:'sept_d' };
   const site = 'https://faltynekgames.cz/', u = p => site + (FG.url ? FG.url(l, p || 'index.html').replace(/^\.\/$/, '') : p);
   d['@graph'] = d['@graph'].filter(n => n['@type'] !== 'BreadcrumbList');
   d['@graph'].forEach(n => {
@@ -67,6 +68,7 @@ const schema = l => {
   if (page === 'podpora-acorn-ludo.html' || page === 'acorn-ludo.html') C.push([FG.t('ludo_n'), page]);
   if (page === 'podpora-acorn-mahjong.html' || page === 'acorn-mahjong.html') C.push([FG.t('mj_n'), page]);
   if (page === 'podpora-acorn-special-solitaire.html' || page === 'acorn-special-solitaire.html') C.push([FG.t('so_n'), page]);
+  if (page === 'podpora-saltgrid.html' || page === 'saltgrid.html') C.push([FG.t('sg_n'), page]);
   if (page === 'podpora-wickstorm.html' || page === 'wickstorm.html') C.push([FG.t('wick_n'), page]);
   if (C.length > 1) d['@graph'].push({ '@type': 'BreadcrumbList', itemListElement: C.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c[0], item: u(c[1]) })) });
   el.textContent = JSON.stringify(d);
